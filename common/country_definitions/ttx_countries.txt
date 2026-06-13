@@ -67,3 +67,28 @@ BYZ = {
 	tertiary_unit_color = { 45 28 58 }
 }
 
+KWS = {
+	color = { 62 96 132 }
+	country_type = recognized
+	tier = principality
+
+	cultures = { korean russian kazak }
+	capital = STATE_KAZAN
+
+	primary_unit_color = { 62 96 132 }
+	secondary_unit_color = { 218 176 66 }
+	tertiary_unit_color = { 40 46 54 }
+}
+
+BIC = {
+	color = { 176 88 58 }
+	country_type = company
+	tier = principality
+
+	cultures = { japanese bengali assamese burmese }
+	capital = STATE_WEST_BENGAL
+
+	primary_unit_color = { 176 88 58 }
+	secondary_unit_color = { 245 242 235 }
+	tertiary_unit_color = { 35 35 35 }
+}

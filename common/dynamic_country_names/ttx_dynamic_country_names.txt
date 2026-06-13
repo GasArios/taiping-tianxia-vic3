@@ -17,3 +17,13 @@ BYZ = {
 		trigger = { exists = scope:actor }
 	}
 }
+
+KWS = {
+	dynamic_country_name = {
+		name = ttx_dyn_c_western_koryeo
+		adjective = ttx_dyn_c_western_koryeo_adj
+		is_main_tag_only = yes
+		priority = 10000
+		trigger = { exists = scope:actor }
+	}
+}

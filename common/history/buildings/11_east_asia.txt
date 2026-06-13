@@ -364,13 +364,13 @@ BUILDINGS={
 		}
 	}
 	s:STATE_HINGGAN={
-		region_state:CHI={
+		region_state:MGL={
 			create_building={
 				building="building_livestock_ranch"
 				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:CHI"
+						country="c:MGL"
 						levels=1
 						region="STATE_HINGGAN"
 					}
@@ -1192,12 +1192,12 @@ BUILDINGS={
 		}
 	}
 	s:STATE_JIANGSU={
-		region_state:JIN={
+		region_state:CHI={
 			create_building={
 				building="building_government_administration"
 				add_ownership={
 					country={
-						country="c:JIN"
+						country="c:CHI"
 						levels=9
 					}
 				}
@@ -1209,7 +1209,7 @@ BUILDINGS={
 				add_ownership={
 					building={
 						type="building_glassworks"
-						country="c:JIN"
+						country="c:CHI"
 						levels=5
 						region="STATE_JIANGSU"
 					}
@@ -1222,7 +1222,7 @@ BUILDINGS={
 				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:JIN"
+						country="c:CHI"
 						levels=15
 						region="STATE_JIANGSU"
 					}
@@ -1235,7 +1235,7 @@ BUILDINGS={
 				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:JIN"
+						country="c:CHI"
 						levels=8
 						region="STATE_JIANGSU"
 					}
@@ -1497,12 +1497,12 @@ BUILDINGS={
 		}
 	}
 	s:STATE_SOUTHERN_ANHUI={
-		region_state:CHI={
+		region_state:JIN={
 			create_building={
 				building="building_government_administration"
 				add_ownership={
 					country={
-						country="c:CHI"
+						country="c:JIN"
 						levels=8
 					}
 				}
@@ -1514,7 +1514,7 @@ BUILDINGS={
 				add_ownership={
 					building={
 						type="building_furniture_manufactory"
-						country="c:CHI"
+						country="c:JIN"
 						levels=10
 						region="STATE_SOUTHERN_ANHUI"
 					}
@@ -1527,7 +1527,7 @@ BUILDINGS={
 				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:CHI"
+						country="c:JIN"
 						levels=12
 						region="STATE_SOUTHERN_ANHUI"
 					}
@@ -1540,7 +1540,7 @@ BUILDINGS={
 				add_ownership={
 					building={
 						type="building_paper_mill"
-						country="c:CHI"
+						country="c:JIN"
 						levels=6
 						region="STATE_SOUTHERN_ANHUI"
 					}
@@ -1553,7 +1553,7 @@ BUILDINGS={
 				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:CHI"
+						country="c:JIN"
 						levels=10
 						region="STATE_SOUTHERN_ANHUI"
 					}
@@ -1806,13 +1806,13 @@ BUILDINGS={
 		}
 	}
 	s:STATE_FORMOSA={
-		region_state:CHI={
+		region_state:JIN={
 			create_building={
 				building="building_fishing_wharf"
 				add_ownership={
 					building={
 						type="building_fishing_wharf"
-						country="c:CHI"
+						country="c:JIN"
 						levels=5
 						region="STATE_FORMOSA"
 					}
@@ -1825,7 +1825,7 @@ BUILDINGS={
 				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:CHI"
+						country="c:JIN"
 						levels=3
 						region="STATE_FORMOSA"
 					}
@@ -1838,7 +1838,7 @@ BUILDINGS={
 				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:CHI"
+						country="c:JIN"
 						levels=5
 						region="STATE_FORMOSA"
 					}
@@ -1850,7 +1850,7 @@ BUILDINGS={
 				building="building_port"
 				add_ownership={
 					country={
-						country="c:CHI"
+						country="c:JIN"
 						levels=1
 					}
 				}
@@ -2026,13 +2026,13 @@ BUILDINGS={
 		}
 	}
 	s:STATE_ULIASTAI={
-		region_state:CHI={
+		region_state:MGL={
 			create_building={
 				building="building_livestock_ranch"
 				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:CHI"
+						country="c:MGL"
 						levels=3
 						region="STATE_ULIASTAI"
 					}
@@ -2043,13 +2043,13 @@ BUILDINGS={
 		}
 	}
 	s:STATE_URGA={
-		region_state:CHI={
+		region_state:MGL={
 			create_building={
 				building="building_livestock_ranch"
 				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:CHI"
+						country="c:MGL"
 						levels=5
 						region="STATE_URGA"
 					}
@@ -2062,7 +2062,7 @@ BUILDINGS={
 				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:CHI"
+						country="c:MGL"
 						levels=3
 						region="STATE_URGA"
 					}
@@ -2073,7 +2073,7 @@ BUILDINGS={
 		}
 	}
 	s:STATE_SAKHALIN={
-		region_state:EZO={
+		region_state:JAP={
 			create_building={
 				building="building_fishing_wharf"
 				add_ownership={
@@ -2109,7 +2109,7 @@ BUILDINGS={
 		}
 	}
 	s:STATE_HOKKAIDO={
-		region_state:EZO={
+		region_state:JAP={
 			create_building={
 				building="building_fishing_wharf"
 				add_ownership={
@@ -3843,12 +3843,12 @@ BUILDINGS={
 		}
 	}
 	s:STATE_MANDALAY={
-		region_state:BUR={
+		region_state:BIC={
 			create_building={
 				building="building_government_administration"
 				add_ownership={
 					country={
-						country="c:BUR"
+						country="c:BIC"
 						levels=2
 					}
 				}
@@ -3860,7 +3860,7 @@ BUILDINGS={
 				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:BUR"
+						country="c:BIC"
 						levels=1
 						region="STATE_MANDALAY"
 					}
@@ -3873,7 +3873,7 @@ BUILDINGS={
 				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:BUR"
+						country="c:BIC"
 						levels=2
 						region="STATE_MANDALAY"
 					}
@@ -3886,7 +3886,7 @@ BUILDINGS={
 				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:BUR"
+						country="c:BIC"
 						levels=1
 						region="STATE_MANDALAY"
 					}

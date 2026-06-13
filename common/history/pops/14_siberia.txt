@@ -1,6 +1,6 @@
 POPS = {
 	s:STATE_TOMSK = { #DONE
-		region_state:RUS = {
+		region_state:KOR = {
 			create_pop = {
 				culture = russian
 				size = 309600
@@ -29,7 +29,7 @@ POPS = {
 		}
 	}
 	s:STATE_TOBOLSK = { #DONE
-		region_state:RUS = {
+		region_state:KOR = {
 			create_pop = {
 				culture = russian
 				size = 386252
@@ -49,7 +49,7 @@ POPS = {
 		}
 	}
 	s:STATE_TUVA = { #DONE
-		region_state:CHI = {
+		region_state:MGL = {
 			create_pop = {
 				culture = tuvan
 				size = 43710
@@ -65,7 +65,7 @@ POPS = {
 		}
 	}
 	s:STATE_KRASNOYARSK = { #DONE
-		region_state:RUS = {
+		region_state:KOR = {
 			create_pop = {
 				culture = russian
 				size = 169990
@@ -81,7 +81,7 @@ POPS = {
 		}
 	}
 	s:STATE_UPPER_YENISEYSK = { #DONE
-		region_state:RUS = {
+		region_state:KOR = {
 			create_pop = {
 				culture = russian
 				size = 26550
@@ -93,7 +93,7 @@ POPS = {
 		}
 	}
 	s:STATE_BURYATIA = { #DONE
-		region_state:RUS = {
+		region_state:KOR = {
 			create_pop = {
 				culture = russian
 				size = 75555
@@ -113,7 +113,7 @@ POPS = {
 		}
 	}
 	s:STATE_IRKUTSK = { #DONE
-		region_state:RUS = {
+		region_state:KOR = {
 			create_pop = {
 				culture = russian
 				size = 172920
@@ -137,7 +137,7 @@ POPS = {
 		}
 	}
 	s:STATE_OB = { #DONE
-		region_state:RUS = {
+		region_state:KOR = {
 			create_pop = {
 				culture = ugrian
 				size = 4980
@@ -154,7 +154,7 @@ POPS = {
 	}
 
 	s:STATE_SURGUT = { #DONE
-		region_state:RUS = {
+		region_state:KOR = {
 			create_pop = {
 				culture = ugrian
 				size = 8604
@@ -171,7 +171,7 @@ POPS = {
 	}
 
 	s:STATE_CHUKOTKA = {
-		region_state:RUS = {
+		region_state:KOR = {
 			create_pop = {
 				culture = inuit
 				size = 1310
@@ -187,7 +187,7 @@ POPS = {
 		}
 	}
 	s:STATE_KAMCHATKA = {
-		region_state:RUS = {
+		region_state:KOR = {
 			create_pop = {
 				culture = siberian
 				size = 4140
@@ -200,7 +200,7 @@ POPS = {
 	}
 
 	s:STATE_OKHOTSK = {
-		region_state:RUS = {
+		region_state:KOR = {
 			create_pop = {
 				culture = siberian
 				size = 5800
@@ -218,7 +218,7 @@ POPS = {
 	}
 
 	s:STATE_YAKUTSK = { #DONE
-		region_state:RUS = {
+		region_state:KOR = {
 			create_pop = {
 				culture = yakut
 				size = 92805
@@ -240,7 +240,7 @@ POPS = {
 	}
 
 	s:STATE_KOLYMA = { #DONE
-		region_state:RUS = {
+		region_state:KOR = {
 			create_pop = {
 				culture = yakut
 				size = 21490
@@ -262,7 +262,7 @@ POPS = {
 	}
 
 	s:STATE_TRANS_BAIKAL = { #DONE
-		region_state:RUS = {
+		region_state:KOR = {
 			create_pop = {
 				culture = russian
 				size = 152455
@@ -298,7 +298,7 @@ POPS = {
 		}
 	}
 	s:STATE_AMUR = { #DONE
-		region_state:CHI = {
+		region_state:KOR = {
 			create_pop = {
 				culture = siberian
 				size = 81123
