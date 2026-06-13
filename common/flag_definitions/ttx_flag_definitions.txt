@@ -1,0 +1,45 @@
+KOR = {
+	flag_definition = {
+		coa = TTX_KOR
+		subject_canton = TTX_KOR
+		allow_overlord_canton = yes
+		priority = 10000
+	}
+}
+
+JAP = {
+	flag_definition = {
+		coa = TTX_JAP
+		subject_canton = TTX_JAP
+		allow_overlord_canton = yes
+		priority = 10000
+	}
+}
+
+JIN = {
+	flag_definition = {
+		coa = TTX_JIN
+		subject_canton = TTX_JIN
+		allow_overlord_canton = yes
+		priority = 10000
+	}
+}
+
+BEI = {
+	flag_definition = {
+		coa = TTX_BEI
+		subject_canton = TTX_BEI
+		allow_overlord_canton = yes
+		priority = 10000
+	}
+}
+
+BYZ = {
+	flag_definition = {
+		coa = TTX_BYZ
+		subject_canton = TTX_BYZ
+		allow_overlord_canton = yes
+		priority = 10000
+	}
+}
+

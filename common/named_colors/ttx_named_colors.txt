@@ -1,0 +1,9 @@
+colors = {
+	ttx_goryeo_blue = hsv360 { 222 72 38 }
+	ttx_japan_crimson = hsv360 { 355 82 62 }
+	ttx_dongjin_teal = hsv360 { 176 70 36 }
+	ttx_north_yan_gold = hsv360 { 42 78 78 }
+	ttx_rome_purple = hsv360 { 286 70 38 }
+	ttx_imperial_gold = hsv360 { 42 85 88 }
+}
+

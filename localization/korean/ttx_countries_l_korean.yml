@@ -1,0 +1,23 @@
+l_korean:
+ KOR: "고려"
+ KOR_ADJ: "고려"
+ JAP: "일본"
+ JAP_ADJ: "일본"
+ JIN: "동진"
+ JIN_ADJ: "동진"
+ BEI: "북연"
+ BEI_ADJ: "북연"
+ BYZ: "로마"
+ BYZ_ADJ: "로마"
+
+ ttx_dyn_c_goryeo: "고려"
+ ttx_dyn_c_goryeo_adj: "고려"
+ ttx_dyn_c_japan: "일본"
+ ttx_dyn_c_japan_adj: "일본"
+ ttx_dyn_c_dongjin: "동진"
+ ttx_dyn_c_dongjin_adj: "동진"
+ ttx_dyn_c_northern_yan: "북연"
+ ttx_dyn_c_northern_yan_adj: "북연"
+ ttx_dyn_c_rome: "로마"
+ ttx_dyn_c_rome_adj: "로마"
+

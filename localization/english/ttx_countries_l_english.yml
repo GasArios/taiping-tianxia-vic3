@@ -1,0 +1,23 @@
+l_english:
+ KOR: "Goryeo"
+ KOR_ADJ: "Goryeo"
+ JAP: "Japan"
+ JAP_ADJ: "Japanese"
+ JIN: "Eastern Jin"
+ JIN_ADJ: "Eastern Jin"
+ BEI: "Northern Yan"
+ BEI_ADJ: "Northern Yan"
+ BYZ: "Rome"
+ BYZ_ADJ: "Roman"
+
+ ttx_dyn_c_goryeo: "Goryeo"
+ ttx_dyn_c_goryeo_adj: "Goryeo"
+ ttx_dyn_c_japan: "Japan"
+ ttx_dyn_c_japan_adj: "Japanese"
+ ttx_dyn_c_dongjin: "Eastern Jin"
+ ttx_dyn_c_dongjin_adj: "Eastern Jin"
+ ttx_dyn_c_northern_yan: "Northern Yan"
+ ttx_dyn_c_northern_yan_adj: "Northern Yan"
+ ttx_dyn_c_rome: "Rome"
+ ttx_dyn_c_rome_adj: "Roman"
+

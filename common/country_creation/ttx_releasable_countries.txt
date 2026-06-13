@@ -1,0 +1,13 @@
+JIN = {
+	states = {
+		STATE_NANJING
+		STATE_SUZHOU
+		STATE_JIANGSU
+		STATE_ZHEJIANG
+	}
+
+	required_num_states = 2
+
+	ai_will_do = { always = no }
+}
+

@@ -1,0 +1,12 @@
+{
+  "name" : "Taiping Tianxia",
+	"id" : "",
+  "version" : "0.1.0-dev",
+  "supported_game_version" : "1.13.*",
+  "short_description" : "An alternate-history total conversion where Rome endured and China never reunified.",
+  "tags" : [ "Alternative History", "Total Conversion", "1.13" ],
+  "relationships" : [],
+  "game_custom_data" : {
+    "multiplayer_synchronized" : true
+  }
+}

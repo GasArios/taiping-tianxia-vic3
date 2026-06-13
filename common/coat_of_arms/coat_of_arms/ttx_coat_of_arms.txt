@@ -1,0 +1,84 @@
+TTX_KOR = {
+	pattern = "pattern_solid.tga"
+	color1 = "ttx_goryeo_blue"
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = "white"
+		color2 = "white"
+		instance = { position = { 0.5 0.5 } scale = { 0.62 0.62 } }
+	}
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = "red"
+		color2 = "red"
+		instance = { position = { 0.5 0.43 } scale = { 0.32 0.32 } }
+	}
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = "blue"
+		color2 = "blue"
+		instance = { position = { 0.5 0.57 } scale = { 0.32 0.32 } }
+	}
+}
+
+TTX_JAP = {
+	pattern = "pattern_solid.tga"
+	color1 = "white"
+
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = "ttx_japan_crimson"
+		color2 = "ttx_japan_crimson"
+		instance = { position = { 0.5 0.5 } scale = { 0.42 0.42 } }
+	}
+}
+
+TTX_JIN = {
+	pattern = "pattern_solid.tga"
+	color1 = "ttx_dongjin_teal"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = "ttx_imperial_gold"
+		color2 = "ttx_imperial_gold"
+		instance = { position = { 0.5 0.5 } scale = { 1.0 0.16 } }
+	}
+	colored_emblem = {
+		texture = "ce_circle.dds"
+		color1 = "white"
+		color2 = "white"
+		instance = { position = { 0.5 0.5 } scale = { 0.28 0.28 } }
+	}
+}
+
+TTX_BEI = {
+	pattern = "pattern_solid.tga"
+	color1 = "ttx_north_yan_gold"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = "black"
+		color2 = "black"
+		instance = { position = { 0.5 0.5 } scale = { 0.12 1.0 } }
+	}
+	colored_emblem = {
+		texture = "ce_star_08.dds"
+		color1 = "red"
+		color2 = "red"
+		instance = { position = { 0.5 0.5 } scale = { 0.34 0.34 } }
+	}
+}
+
+TTX_BYZ = {
+	pattern = "pattern_solid.tga"
+	color1 = "ttx_rome_purple"
+
+	colored_emblem = {
+		texture = "ce_eagle_double_headed.dds"
+		color1 = "ttx_imperial_gold"
+		color2 = "ttx_imperial_gold"
+		instance = { position = { 0.5 0.5 } scale = { 0.68 0.68 } }
+	}
+}
+
