@@ -7,6 +7,9 @@
   "tags" : [ "Alternative History", "Total Conversion", "1.13" ],
   "relationships" : [],
   "game_custom_data" : {
-    "multiplayer_synchronized" : true
+    "multiplayer_synchronized" : true,
+    "replace_paths" : [
+      "common/history/states"
+    ]
   }
 }
