@@ -1,37 +1,7 @@
-KOR = {
-	dynamic_country_name = {
-		name = ttx_dyn_c_goryeo
-		adjective = ttx_dyn_c_goryeo_adj
-		is_main_tag_only = yes
-		priority = 10000
-		trigger = { exists = scope:actor }
-	}
-}
-
-JAP = {
-	dynamic_country_name = {
-		name = ttx_dyn_c_japan
-		adjective = ttx_dyn_c_japan_adj
-		is_main_tag_only = yes
-		priority = 10000
-		trigger = { exists = scope:actor }
-	}
-}
-
 JIN = {
 	dynamic_country_name = {
 		name = ttx_dyn_c_dongjin
 		adjective = ttx_dyn_c_dongjin_adj
-		is_main_tag_only = yes
-		priority = 10000
-		trigger = { exists = scope:actor }
-	}
-}
-
-BEI = {
-	dynamic_country_name = {
-		name = ttx_dyn_c_northern_yan
-		adjective = ttx_dyn_c_northern_yan_adj
 		is_main_tag_only = yes
 		priority = 10000
 		trigger = { exists = scope:actor }
@@ -47,4 +17,3 @@ BYZ = {
 		trigger = { exists = scope:actor }
 	}
 }
-

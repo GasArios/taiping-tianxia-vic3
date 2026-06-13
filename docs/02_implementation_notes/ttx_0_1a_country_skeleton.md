@@ -31,3 +31,15 @@
 
 정식 국기 작업 시 `TTX_KOR`, `TTX_JAP`, `TTX_JIN`, `TTX_BEI`, `TTX_BYZ` 키만 교체하면 된다.
 
+## 동적 국명 방침
+
+바닐라에는 `KOR`, `JAP`, `BEI` 같은 재사용 태그에 이미 동적 국명 규칙이 붙어 있다.
+단순히 별도 파일에서 같은 태그의 `dynamic_country_name`을 추가하면 바닐라의 조선, 막부, 북양 규칙이 계속 우선 적용될 수 있다.
+
+그래서 태평천하는 `common/dynamic_country_names/00_dynamic_country_names.txt`를 바닐라에서 복사한 뒤 해당 블록을 직접 패치한다.
+
+- `KOR`: `ttx_dyn_c_goryeo`
+- `JAP`: `ttx_dyn_c_japan`
+- `BEI`: `ttx_dyn_c_northern_yan`
+
+별도 파일 `ttx_dynamic_country_names.txt`는 바닐라 동적 국명 블록과 충돌하지 않는 `JIN`, `BYZ` 같은 태그만 담당한다.
