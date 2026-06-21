@@ -1130,7 +1130,7 @@ POPS = {
 		}
 	}
 	s:STATE_CHELYABINSK = { #DONE
-		region_state:KOR = {
+		region_state:GOG = {
 			create_pop = {
 				culture = russian
 				size = 27045
@@ -1160,7 +1160,7 @@ POPS = {
 				size = 1346
 			}
 		}
-		region_state:KOR = {
+		region_state:GOG = {
 			create_pop = {
 				culture = russian
 				size = 22140
@@ -1182,7 +1182,7 @@ POPS = {
 				size = 710
 			}
 		}
-		region_state:KOR = {
+		region_state:GOG = {
 			create_pop = {
 				culture = russian
 				size = 278355
@@ -1198,7 +1198,7 @@ POPS = {
 		}
 	}
 	s:STATE_URAL = {
-		region_state:KOR = {
+		region_state:GOG = {
 			create_pop = {
 				culture = russian
 				size = 320760

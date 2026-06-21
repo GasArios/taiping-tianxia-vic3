@@ -7,6 +7,15 @@ KOR = {
 	}
 }
 
+GOG = {
+	flag_definition = {
+		coa = TTX_GOG
+		subject_canton = TTX_GOG
+		allow_overlord_canton = yes
+		priority = 10000
+	}
+}
+
 JAP = {
 	flag_definition = {
 		coa = TTX_JAP

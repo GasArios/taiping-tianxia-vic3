@@ -7,11 +7,24 @@ KOR = {
 	tier = empire
 
 	cultures = { korean manchu }
-	capital = STATE_PYONGYANG
+	capital = STATE_TTX_PYONGYANG
 
 	primary_unit_color = { 42 67 135 }
 	secondary_unit_color = { 220 220 225 }
 	tertiary_unit_color = { 150 36 42 }
+}
+
+GOG = {
+	color = { 128 36 42 }
+	country_type = recognized
+	tier = empire
+
+	cultures = { korean manchu }
+	capital = STATE_SOUTHERN_MANCHURIA
+
+	primary_unit_color = { 128 36 42 }
+	secondary_unit_color = { 35 35 35 }
+	tertiary_unit_color = { 218 176 66 }
 }
 
 JAP = {

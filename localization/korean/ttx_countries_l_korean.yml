@@ -1,6 +1,8 @@
 ﻿l_korean:
  KOR: "고려"
  KOR_ADJ: "고려"
+ GOG: "고구려"
+ GOG_ADJ: "고구려"
  JAP: "일본"
  JAP_ADJ: "일본"
  JIN: "동진"
@@ -26,6 +28,8 @@
 
  ttx_dyn_c_goryeo: "고려"
  ttx_dyn_c_goryeo_adj: "고려"
+ ttx_dyn_c_goguryeo: "고구려"
+ ttx_dyn_c_goguryeo_adj: "고구려"
  ttx_dyn_c_japan: "일본"
  ttx_dyn_c_japan_adj: "일본"
  ttx_dyn_c_dongjin: "동진"

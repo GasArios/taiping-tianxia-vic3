@@ -77,10 +77,6 @@ DIPLOMACY = {
 			type = vassal
 		}
 		create_diplomatic_pact = {
-			country = c:KOR
-			type = tributary
-		}
-		create_diplomatic_pact = {
 			country = c:LAN
 			type = tributary
 		}
@@ -647,7 +643,7 @@ DIPLOMACY = {
 			type = chartered_company
 		}
 	}
-	c:KOR ?= {
+	c:GOG ?= {
 		create_diplomatic_pact = {
 			country = c:MGL
 			type = vassal

@@ -1,6 +1,8 @@
 ﻿l_english:
  KOR: "Goryeo"
  KOR_ADJ: "Goryeo"
+ GOG: "Goguryeo"
+ GOG_ADJ: "Goguryeo"
  JAP: "Japan"
  JAP_ADJ: "Japanese"
  JIN: "Eastern Jin"
@@ -26,6 +28,8 @@
 
  ttx_dyn_c_goryeo: "Goryeo"
  ttx_dyn_c_goryeo_adj: "Goryeo"
+ ttx_dyn_c_goguryeo: "Goguryeo"
+ ttx_dyn_c_goguryeo_adj: "Goguryeo"
  ttx_dyn_c_japan: "Japan"
  ttx_dyn_c_japan_adj: "Japanese"
  ttx_dyn_c_dongjin: "Eastern Jin"

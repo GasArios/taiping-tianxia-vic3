@@ -22,6 +22,24 @@ TTX_KOR = {
 	}
 }
 
+TTX_GOG = {
+	pattern = "pattern_solid.tga"
+	color1 = "ttx_goguryeo_black"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = "ttx_goguryeo_red"
+		color2 = "ttx_goguryeo_red"
+		instance = { position = { 0.5 0.5 } scale = { 1.0 0.22 } }
+	}
+	colored_emblem = {
+		texture = "ce_star_08.dds"
+		color1 = "ttx_imperial_gold"
+		color2 = "ttx_imperial_gold"
+		instance = { position = { 0.5 0.5 } scale = { 0.34 0.34 } }
+	}
+}
+
 TTX_JAP = {
 	pattern = "pattern_solid.tga"
 	color1 = "white"
