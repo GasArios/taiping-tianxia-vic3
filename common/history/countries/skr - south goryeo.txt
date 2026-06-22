@@ -1,0 +1,66 @@
+COUNTRIES = {
+	c:SKR ?= {
+		# Taiping Tianxia: The restored South Goryeo monarchy holds real elections under wealth voting.
+		set_next_election_date = 1837.11.4
+
+		# Taiping Tianxia: South Goryeo uses France's vanilla starting technology package.
+		effect_starting_technology_tier_1_tech = yes
+
+		set_tax_level = medium
+
+		# Laws
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_merchant_navy
+		activate_law = law_type:law_no_home_affairs
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_tenant_farmers
+		activate_law = law_type:law_colonial_exploitation
+		activate_law = law_type:law_dedicated_police
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_no_health_system
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_no_workers_rights
+		activate_law = law_type:law_compulsory_primary_school
+		activate_law = law_type:law_no_womens_rights
+		activate_law = law_type:law_poor_laws
+		activate_law = law_type:law_migration_controls
+		activate_law = law_type:law_slavery_banned
+		activate_law = law_type:law_anti_strike_laws
+
+		# Institutions
+		set_institution_investment_level = {
+			institution = institution_schools
+			level = 2
+		}
+
+		set_institution_investment_level = {
+			institution = institution_police
+			level = 2
+		}
+
+		set_institution_investment_level = {
+			institution = institution_colonial_affairs
+			level = 1
+		}
+
+		set_institution_investment_level = {
+			institution = institution_social_security
+			level = 1
+		}
+
+		# The postwar reconstruction government rests on an uneasy coalition:
+		# industrial reformers, the restored aristocracy, and the revanchist army.
+		set_ruling_interest_groups = {
+			ig_industrialists
+			ig_landowners
+			ig_armed_forces
+		}
+	}
+}

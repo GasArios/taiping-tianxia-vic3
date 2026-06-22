@@ -1,7 +1,3 @@
 CHARACTERS = {
-	c:KOR ?= {
-		create_character = {
-			template = KOR_go_jin
-		}
-	}
+	# Taiping Tianxia: legacy empty override for vanilla KOR character history.
 }

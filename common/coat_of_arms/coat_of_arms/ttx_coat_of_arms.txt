@@ -1,4 +1,4 @@
-TTX_KOR = {
+TTX_SKR = {
 	pattern = "pattern_solid.tga"
 	color1 = "ttx_goryeo_blue"
 
@@ -22,14 +22,14 @@ TTX_KOR = {
 	}
 }
 
-TTX_GOG = {
+TTX_NKR = {
 	pattern = "pattern_solid.tga"
-	color1 = "ttx_goguryeo_black"
+	color1 = "ttx_north_goryeo_black"
 
 	colored_emblem = {
 		texture = "ce_solid.dds"
-		color1 = "ttx_goguryeo_red"
-		color2 = "ttx_goguryeo_red"
+		color1 = "ttx_north_goryeo_red"
+		color2 = "ttx_north_goryeo_red"
 		instance = { position = { 0.5 0.5 } scale = { 1.0 0.22 } }
 	}
 	colored_emblem = {
@@ -72,7 +72,7 @@ TTX_JIN = {
 
 TTX_BEI = {
 	pattern = "pattern_solid.tga"
-	color1 = "ttx_north_yan_gold"
+	color1 = "ttx_north_yan_red"
 
 	colored_emblem = {
 		texture = "ce_solid.dds"
@@ -82,8 +82,8 @@ TTX_BEI = {
 	}
 	colored_emblem = {
 		texture = "ce_star_08.dds"
-		color1 = "red"
-		color2 = "red"
+		color1 = "ttx_imperial_gold"
+		color2 = "ttx_imperial_gold"
 		instance = { position = { 0.5 0.5 } scale = { 0.34 0.34 } }
 	}
 }

@@ -2354,11 +2354,11 @@ BUILDINGS={
 		}
 	}
 	s:STATE_SURGUT={
-		region_state:GOG={
+		region_state:NKR={
 		}
 	}
 	s:STATE_KRASNOYARSK={
-		region_state:GOG={
+		region_state:NKR={
 		}
 	}
 	s:STATE_ALTAI={
@@ -2366,25 +2366,25 @@ BUILDINGS={
 		}
 	}
 	s:STATE_BURYATIA={
-		region_state:GOG={
+		region_state:NKR={
 		}
 	}
 	s:STATE_KOLYMA={
-		region_state:GOG={
+		region_state:NKR={
 		}
 	}
 	s:STATE_AMUR={
-		region_state:GOG={
+		region_state:NKR={
 		}
 	}
 	s:STATE_CHELYABINSK={
-		region_state:GOG={
+		region_state:NKR={
 			create_building={
 				building="building_iron_mine"
 				add_ownership={
 					building={
 						type="building_financial_district"
-						country="c:GOG"
+						country="c:NKR"
 						levels=2
 						region="STATE_CHELYABINSK"
 					}
@@ -2393,9 +2393,9 @@ BUILDINGS={
 				activate_production_methods={ "pm_picks_and_shovels_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts"  }
 			}
 		}
-		region_state:GOG={
+		region_state:NKR={
 		}
-		region_state:GOG={
+		region_state:NKR={
 		}
 	}
 	s:STATE_ELIZAVETPOL={

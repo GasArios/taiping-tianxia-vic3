@@ -1,11 +1,11 @@
 MILITARY_FORMATIONS = {
-	c:KOR ?= {
-		# Taiping Tianxia: post-war Goryeo retains a smaller but more professional army,
+	c:SKR ?= {
+		# Taiping Tianxia: post-war South Goryeo retains a smaller but more professional army,
 		# with the northern frontier and the southern navy as its two strategic pillars.
 		create_military_formation = {
 			type = army
 			hq_region = sr:region_korea
-			name = TTX_KOR_Northwestern_Field_Army
+			name = TTX_SKR_Northwestern_Field_Army
 
 			combat_unit = {
 				type = unit_type:combat_unit_type_skirmish_infantry
@@ -43,7 +43,7 @@ MILITARY_FORMATIONS = {
 		}
 
 		create_character = {
-			template = KOR_yeon_gihwan
+			template = SKR_yeon_gihwan
 			commander_rank = commander_rank_4
 			save_scope_as = ttx_kor_yeon_gihwan
 		}
@@ -55,7 +55,7 @@ MILITARY_FORMATIONS = {
 		create_military_formation = {
 			type = army
 			hq_region = sr:region_korea
-			name = TTX_KOR_Pyongyang_Guard_Army
+			name = TTX_SKR_Pyongyang_Guard_Army
 
 			combat_unit = {
 				type = unit_type:combat_unit_type_skirmish_infantry
@@ -93,7 +93,7 @@ MILITARY_FORMATIONS = {
 		}
 
 		create_character = {
-			template = KOR_go_taeho
+			template = SKR_go_taeho
 			commander_rank = commander_rank_3
 			save_scope_as = ttx_kor_go_taeho
 		}
@@ -105,7 +105,7 @@ MILITARY_FORMATIONS = {
 		create_military_formation = {
 			type = army
 			hq_region = sr:region_korea
-			name = TTX_KOR_Southern_Army
+			name = TTX_SKR_Southern_Army
 
 			combat_unit = {
 				type = unit_type:combat_unit_type_skirmish_infantry
@@ -186,7 +186,7 @@ MILITARY_FORMATIONS = {
 		}
 
 		create_character = {
-			template = KOR_han_museon
+			template = SKR_han_museon
 			commander_rank = commander_rank_2
 			save_scope_as = ttx_kor_han_museon
 		}
@@ -198,7 +198,7 @@ MILITARY_FORMATIONS = {
 		create_military_formation = {
 			type = army
 			hq_region = sr:region_south_china
-			name = TTX_KOR_East_Island_Garrison
+			name = TTX_SKR_East_Island_Garrison
 
 			combat_unit = {
 				type = unit_type:combat_unit_type_skirmish_infantry
@@ -220,7 +220,7 @@ MILITARY_FORMATIONS = {
 		}
 
 		create_character = {
-			template = KOR_min_haeryun
+			template = SKR_min_haeryun
 			commander_rank = commander_rank_1
 			save_scope_as = ttx_kor_min_haeryun
 		}
@@ -232,7 +232,7 @@ MILITARY_FORMATIONS = {
 		create_military_formation = {
 			type = army
 			hq_region = sr:region_korea
-			name = TTX_KOR_Marine_Corps
+			name = TTX_SKR_Marine_Corps
 
 			combat_unit = {
 				type = unit_type:combat_unit_type_mid_tier_marines
@@ -249,7 +249,7 @@ MILITARY_FORMATIONS = {
 		}
 
 		create_character = {
-			template = KOR_jang_sangik
+			template = SKR_jang_sangik
 			commander_rank = commander_rank_2
 			save_scope_as = ttx_kor_jang_sangik
 		}
@@ -261,7 +261,7 @@ MILITARY_FORMATIONS = {
 		create_military_formation = {
 			type = fleet
 			hq_region = sr:region_korea
-			name = TTX_KOR_Sannam_Grand_Fleet
+			name = TTX_SKR_Sannam_Grand_Fleet
 
 			ship = {
 				type = ship_type:ship_type_ship_of_the_line
@@ -276,7 +276,7 @@ MILITARY_FORMATIONS = {
 		}
 
 		create_character = {
-			template = KOR_jang_unhae
+			template = SKR_jang_unhae
 			commander_rank = commander_rank_4
 			save_scope_as = ttx_kor_jang_unhae
 		}
@@ -288,7 +288,7 @@ MILITARY_FORMATIONS = {
 		create_military_formation = {
 			type = fleet
 			hq_region = sr:region_south_china
-			name = TTX_KOR_East_Island_Squadron
+			name = TTX_SKR_East_Island_Squadron
 
 			ship = {
 				type = ship_type:ship_type_ship_of_the_line
@@ -303,7 +303,7 @@ MILITARY_FORMATIONS = {
 		}
 
 		create_character = {
-			template = KOR_yi_gyebaek
+			template = SKR_yi_gyebaek
 			commander_rank = commander_rank_2
 			save_scope_as = ttx_kor_yi_gyebaek
 		}
@@ -315,7 +315,7 @@ MILITARY_FORMATIONS = {
 		create_military_formation = {
 			type = fleet
 			hq_region = sr:region_korea
-			name = TTX_KOR_West_Sea_Fleet
+			name = TTX_SKR_West_Sea_Fleet
 
 			ship = {
 				type = ship_type:ship_type_ship_of_the_line
@@ -330,7 +330,7 @@ MILITARY_FORMATIONS = {
 		}
 
 		create_character = {
-			template = KOR_seo_dongjin
+			template = SKR_seo_dongjin
 			commander_rank = commander_rank_2
 			save_scope_as = ttx_kor_seo_dongjin
 		}

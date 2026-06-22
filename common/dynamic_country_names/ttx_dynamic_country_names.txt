@@ -8,10 +8,10 @@ JIN = {
 	}
 }
 
-GOG = {
+NKR = {
 	dynamic_country_name = {
-		name = ttx_dyn_c_goguryeo
-		adjective = ttx_dyn_c_goguryeo_adj
+		name = ttx_dyn_c_north_goryeo
+		adjective = ttx_dyn_c_north_goryeo_adj
 		is_main_tag_only = yes
 		priority = 10000
 		trigger = { exists = scope:actor }

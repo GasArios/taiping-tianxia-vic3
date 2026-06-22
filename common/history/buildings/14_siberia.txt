@@ -1,12 +1,12 @@
 BUILDINGS={
 	s:STATE_URAL={
-		region_state:GOG={
+		region_state:NKR={
 			create_building={
 				building="building_iron_mine"
 				add_ownership={
 					building={
 						type="building_financial_district"
-						country="c:GOG"
+						country="c:NKR"
 						levels=2
 						region="STATE_URAL"
 					}
@@ -19,7 +19,7 @@ BUILDINGS={
 				add_ownership={
 					building={
 						type="building_financial_district"
-						country="c:GOG"
+						country="c:NKR"
 						levels=2
 						region="STATE_URAL"
 					}
@@ -30,7 +30,7 @@ BUILDINGS={
 		}
 	}
 	s:STATE_TOMSK={
-		region_state:GOG={
+		region_state:NKR={
 		}
 	}
 	s:STATE_TUVA={
@@ -38,32 +38,32 @@ BUILDINGS={
 		}
 	}
 	s:STATE_TOBOLSK={
-		region_state:GOG={
+		region_state:NKR={
 		}
 	}
 	s:STATE_UPPER_YENISEYSK={
-		region_state:GOG={
+		region_state:NKR={
 		}
 	}
 	s:STATE_OB={
-		region_state:GOG={
+		region_state:NKR={
 		}
 	}
 	s:STATE_CHUKOTKA={
-		region_state:GOG={
+		region_state:NKR={
 		}
 	}
 	s:STATE_KAMCHATKA={
-		region_state:GOG={
+		region_state:NKR={
 		}
 	}
 	s:STATE_OKHOTSK={
-		region_state:GOG={
+		region_state:NKR={
 			create_building={
 				building="building_port"
 				add_ownership={
 					country={
-						country="c:GOG"
+						country="c:NKR"
 						levels=1
 					}
 				}
@@ -73,17 +73,17 @@ BUILDINGS={
 		}
 	}
 	s:STATE_YAKUTSK={
-		region_state:GOG={
+		region_state:NKR={
 		}
 	}
 	s:STATE_TRANS_BAIKAL={
-		region_state:GOG={
+		region_state:NKR={
 			create_building={
 				building="building_iron_mine"
 				add_ownership={
 					building={
 						type="building_financial_district"
-						country="c:GOG"
+						country="c:NKR"
 						levels=1
 						region="STATE_TRANS_BAIKAL"
 					}
@@ -94,7 +94,7 @@ BUILDINGS={
 		}
 	}
 	s:STATE_IRKUTSK={
-		region_state:GOG={
+		region_state:NKR={
 		}
 	}
 }

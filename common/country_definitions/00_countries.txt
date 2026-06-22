@@ -198,15 +198,16 @@ GRI = {
 }
 
 JAP = {
-	color = { 194 53 60 }
-	country_type = unrecognized
-
-	social_hierarchy = edo_system
-
-	tier = empire
+	color = { 196 47 57 }
+	country_type = recognized
+	tier = hegemony
 
 	cultures = { japanese }
-	capital = STATE_KYOTO
+	capital = STATE_KANTO
+
+	primary_unit_color = { 196 47 57 }
+	secondary_unit_color = { 245 242 235 }
+	tertiary_unit_color = { 35 35 35 }
 }
 
 ITA = {
@@ -1850,7 +1851,7 @@ JAV = {
 	is_named_from_capital = yes
 }
 
-KOR = {
+SKR = {
 	color = { 42 67 135 }
 	country_type = recognized
 	tier = empire
@@ -2437,16 +2438,19 @@ ISR = {
 }
 
 BYZ = {
-	color = { 147  82  173 }
+	color = { 112 64 143 }
 
-	valid_as_home_country_for_separatists = { always = no } # root = country to separate from
+	valid_as_home_country_for_separatists = { always = no }
 
 	country_type = recognized
+	tier = hegemony
 
-	tier = empire
+	cultures = { greek north_italian south_italian }
+	capital = STATE_LAZIO
 
-	cultures = { greek }
-	capital = STATE_EASTERN_THRACE
+	primary_unit_color = { 112 64 143 }
+	secondary_unit_color = { 218 176 66 }
+	tertiary_unit_color = { 45 28 58 }
 }
 
 ICL = {
@@ -2528,15 +2532,18 @@ JAN = {
 }
 
 BIC = {
-	color = { 188  113  61 }
+	color = { 176 88 58 }
 
 	country_type = company
 
 	tier = principality
-	social_hierarchy = british_indian_caste_system
 
-	cultures = { british }
+	cultures = { japanese bengali assamese burmese }
 	capital = STATE_WEST_BENGAL
+
+	primary_unit_color = { 176 88 58 }
+	secondary_unit_color = { 245 242 235 }
+	tertiary_unit_color = { 35 35 35 }
 }
 
 BRI = {
@@ -4526,16 +4533,20 @@ MAZ = { # Mazandaran
 	capital = STATE_MAZANDARAN
 }
 
-BEI = { # Beiyang
-	color = { 252 185 61 }
+BEI = { # Taiping Tianxia: Northern Yan
+	color = { 150 36 42 }
 
-	country_type = unrecognized
+	country_type = recognized
 
 	tier = kingdom
 
 	cultures = { han }
 
 	capital = STATE_BEIJING
+
+	primary_unit_color = { 150 36 42 }
+	secondary_unit_color = { 35 35 35 }
+	tertiary_unit_color = { 218 176 66 }
 }
 
 KAF = { # Kafiristan

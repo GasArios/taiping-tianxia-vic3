@@ -1,16 +1,16 @@
-KOR = {
+SKR = {
 	flag_definition = {
-		coa = TTX_KOR
-		subject_canton = TTX_KOR
+		coa = TTX_SKR
+		subject_canton = TTX_SKR
 		allow_overlord_canton = yes
 		priority = 10000
 	}
 }
 
-GOG = {
+NKR = {
 	flag_definition = {
-		coa = TTX_GOG
-		subject_canton = TTX_GOG
+		coa = TTX_NKR
+		subject_canton = TTX_NKR
 		allow_overlord_canton = yes
 		priority = 10000
 	}

@@ -353,30 +353,74 @@
 			}
 		}
 	}
-	s:STATE_SHENGJING = {
+	s:STATE_TTX_LIAOXI = {
 		region_state:BEI = {
 			create_pop = {
 				culture = han # nanfaren
-				size = 1091006
+				size = 264487
 			}
 			create_pop = {
 				culture = han # nanfaren
-				size = 201006
+				size = 48746
 				religion = mahayana
 			}
 			create_pop = {
 				culture = han # nanfaren
 				religion = sunni
-				size = 80000
+				size = 19394
 			}
 			create_pop = {
 				culture = manchu
-				size = 801994
+				size = 194404
+			}
+		}
+	}
+	s:STATE_TTX_GUANDONG = {
+		region_state:BEI = {
+			create_pop = {
+				culture = han # nanfaren
+				size = 335158
+			}
+			create_pop = {
+				culture = han # nanfaren
+				size = 61773
+				religion = mahayana
+			}
+			create_pop = {
+				culture = han # nanfaren
+				religion = sunni
+				size = 24589
+			}
+			create_pop = {
+				culture = manchu
+				size = 246351
+			}
+		}
+	}
+	s:STATE_TTX_LIAODONG = {
+		region_state:BEI = {
+			create_pop = {
+				culture = han # nanfaren
+				size = 491361
+			}
+			create_pop = {
+				culture = han # nanfaren
+				size = 90487
+				religion = mahayana
+			}
+			create_pop = {
+				culture = han # nanfaren
+				religion = sunni
+				size = 36017
+			}
+			create_pop = {
+				culture = manchu
+				size = 361239
 			}
 		}
 	}
 	s:STATE_SOUTHERN_MANCHURIA = {
-		region_state:GOG = {
+		region_state:NKR = {
 			create_pop = {
 				culture = manchu
 				size = 5210800
@@ -401,7 +445,7 @@
 		}
 	}
 	s:STATE_NORTHERN_MANCHURIA = {
-		region_state:GOG = {
+		region_state:NKR = {
 			create_pop = {
 				culture = manchu
 				size = 2821200
@@ -969,7 +1013,7 @@
 		}
 	}
 	s:STATE_FORMOSA = {
-		region_state:KOR = {
+		region_state:SKR = {
 			create_pop = { culture = korean size = 1039000 }
 			create_pop = { culture = korean religion = mahayana size = 1000000 }
 			create_pop = { culture = korean pop_type = bureaucrats size = 70000 }
@@ -1968,7 +2012,7 @@
 		}
 	}
 	s:STATE_TTX_PYONGYANG = {
-		region_state:KOR = {
+		region_state:SKR = {
 			create_pop = { culture = korean size = 670000 }
 			create_pop = { culture = korean religion = mahayana size = 510000 }
 			create_pop = { culture = korean pop_type = bureaucrats size = 120000 }
@@ -1989,7 +2033,7 @@
 		}
 	}
 	s:STATE_TTX_NAMGYEONG = {
-		region_state:KOR = {
+		region_state:SKR = {
 			create_pop = { culture = korean size = 1015000 }
 			create_pop = { culture = korean religion = mahayana size = 780000 }
 			create_pop = { culture = korean pop_type = capitalists size = 90000 }
@@ -2013,7 +2057,7 @@
 		}
 	}
 	s:STATE_TTX_SEOBUKGYE = {
-		region_state:KOR = {
+		region_state:SKR = {
 			create_pop = { culture = korean size = 735000 }
 			create_pop = { culture = korean religion = mahayana size = 570000 }
 			create_pop = { culture = korean pop_type = soldiers size = 150000 }
@@ -2032,7 +2076,7 @@
 		}
 	}
 	s:STATE_TTX_SAKBANGGYE = {
-		region_state:KOR = {
+		region_state:SKR = {
 			create_pop = { culture = korean size = 425000 }
 			create_pop = { culture = korean religion = mahayana size = 390000 }
 			create_pop = { culture = korean pop_type = soldiers size = 140000 }
@@ -2051,13 +2095,13 @@
 		}
 	}
 	s:STATE_TTX_CHAEKSEONGJU = {
-		region_state:GOG = {
+		region_state:NKR = {
 			create_pop = { culture = korean size = 500000 }
 			create_pop = { culture = korean religion = mahayana size = 250000 }
 		}
 	}
 	s:STATE_TTX_GWANNAE = {
-		region_state:KOR = {
+		region_state:SKR = {
 			create_pop = { culture = korean size = 740000 }
 			create_pop = { culture = korean religion = mahayana size = 510000 }
 			create_pop = { culture = korean pop_type = soldiers size = 40000 }
@@ -2078,7 +2122,7 @@
 		}
 	}
 	s:STATE_TTX_MYEONGJU = {
-		region_state:KOR = {
+		region_state:SKR = {
 			create_pop = { culture = korean size = 530000 }
 			create_pop = { culture = korean religion = mahayana size = 360000 }
 			create_pop = { culture = korean pop_type = laborers size = 80000 }
@@ -2096,7 +2140,7 @@
 		}
 	}
 	s:STATE_TTX_HANSAN = {
-		region_state:KOR = {
+		region_state:SKR = {
 			create_pop = { culture = korean size = 960000 }
 			create_pop = { culture = korean religion = mahayana size = 630000 }
 			create_pop = { culture = korean pop_type = farmers size = 150000 }
@@ -2117,7 +2161,7 @@
 		}
 	}
 	s:STATE_TTX_HAEYANG = {
-		region_state:KOR = {
+		region_state:SKR = {
 			create_pop = { culture = korean size = 1605000 }
 			create_pop = { culture = korean religion = mahayana size = 1020000 }
 			create_pop = { culture = korean pop_type = farmers size = 220000 }
@@ -2138,7 +2182,7 @@
 		}
 	}
 	s:STATE_TTX_SANNAM = {
-		region_state:KOR = {
+		region_state:SKR = {
 			create_pop = { culture = korean size = 890000 }
 			create_pop = { culture = korean religion = mahayana size = 705000 }
 			create_pop = { culture = korean pop_type = soldiers size = 180000 }
@@ -2159,7 +2203,7 @@
 		}
 	}
 	s:STATE_TTX_JEJU = {
-		region_state:KOR = {
+		region_state:SKR = {
 			create_pop = { culture = korean size = 122000 }
 			create_pop = { culture = korean religion = mahayana size = 75000 }
 			create_pop = { culture = korean pop_type = soldiers size = 15000 }

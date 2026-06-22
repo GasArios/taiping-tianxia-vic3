@@ -95,7 +95,7 @@
 		}
 	}
 
-	# Japan owns Korea directly
+	# Japan owns South Goryeo directly
 	complete = {
 		institution_investment_level = {
 			institution = institution_colonial_affairs
@@ -198,7 +198,7 @@
 		}
 	}
 
-	# Korea broke free from Japan control
+	# South Goryeo broke free from Japan control
 	fail = {
 		custom_tooltip = {
 			text = je_colonize_korea_fail_tt
@@ -210,15 +210,15 @@
 							count >= 5
 						}
 					}
-					c:KOR ?= {
+					c:SKR ?= {
 						NOT = {
 							is_subject_of = root
 						}
 					}
 				}
 				AND = {
-					exists = c:KOR
-					c:KOR ?= {
+					exists = c:SKR
+					c:SKR ?= {
 						NOT = {
 							is_subject_of = root
 						}

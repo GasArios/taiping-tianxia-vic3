@@ -7,7 +7,7 @@
 
 ## 구현 범위
 
-### 고려 `KOR`
+### 고려 `SKR`
 
 기존 한반도 소유권은 바닐라 고려를 유지했다.
 추가로 만주 3개 주를 고려에 배정했다.
@@ -22,7 +22,9 @@
 이번 단계에서는 화북 북부와 요동의 임시 주체로 배치했다.
 
 - `STATE_BEIJING`
-- `STATE_SHENGJING`
+- `STATE_TTX_LIAOXI`
+- `STATE_TTX_GUANDONG`
+- `STATE_TTX_LIAODONG`
 
 ### 동진 `JIN`
 

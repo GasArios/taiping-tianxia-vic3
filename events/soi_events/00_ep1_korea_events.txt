@@ -136,7 +136,7 @@ gg_korea.3 = { # Choe Je-u
 
 	immediate = {
 		create_character = {
-			template = KOR_choi_je_woo
+			template = SKR_choi_je_woo
 			save_scope_as = choi_je_woo_scope
 		}
 		random_scope_state = {
@@ -401,7 +401,7 @@ gg_korea.6 = { # Donghak Petition Failure
 	}
 }
 
-gg_korea.7 = { # Korean Uprising
+gg_korea.7 = { # South Goryeo Uprising
 	type = country_event
 	placement = ROOT
 
@@ -443,7 +443,7 @@ gg_korea.7 = { # Korean Uprising
 			triggered_desc = {
 				desc = gg_korea.7.d.china
 				trigger = {
-					c:KOR ?= {
+					c:SKR ?= {
 						is_subject_of = ROOT
 					}
 				}
@@ -466,7 +466,7 @@ gg_korea.7 = { # Korean Uprising
 	duration = 3
 
 	immediate = {
-		c:KOR ?= {
+		c:SKR ?= {
 			save_scope_as = korea_scope
 			overlord = {
 				save_scope_as = china_scope
@@ -483,7 +483,7 @@ gg_korea.7 = { # Korean Uprising
 		}
 	}
 
-	option = { # Side with the Korean government
+	option = { # Side with the South Goryeo government
 		name = gg_korea.7.a
 		default_option = yes
 		ai_chance = {
@@ -592,13 +592,13 @@ gg_korea.8 = { # Sino-Japanese War - for Japan
 	}
 
 	immediate = {
-		c:KOR ?= {
+		c:SKR ?= {
 			save_scope_as = korea_scope
 		}
 		random_country = {
 			limit = {
 				any_subject_or_below = {
-					c:KOR ?= this
+					c:SKR ?= this
 				}
 				OR = {
 					country_has_primary_culture = cu:han
@@ -607,7 +607,7 @@ gg_korea.8 = { # Sino-Japanese War - for Japan
 			}
 			save_scope_as = china_scope
 		}
-		c:KOR ?= {
+		c:SKR ?= {
 			ig:ig_industrialists ?= {
 				leader = {
 					save_scope_as = industrialists_leader_scope
@@ -840,10 +840,10 @@ korea_monarchy.1 = { # Hwan Yi dies
 			has_variable = heonjong_event_var
 		}
 		has_dlc_feature = ep1_content
-		c:KOR ?= this
+		c:SKR ?= this
 		game_date >= 1845.1.1
 		ruler = {
-			has_template = KOR_yi_hwan
+			has_template = SKR_yi_hwan
 		}
 	}
 
@@ -913,10 +913,10 @@ korea_monarchy.2 = { # Gojong
 			has_variable = gojong_event_var
 		}
 		has_dlc_feature = ep1_content
-		c:KOR ?= this
+		c:SKR ?= this
 		game_date >= 1855.1.1
 		ruler = {
-			has_template = KOR_yi_byeon
+			has_template = SKR_yi_byeon
 		}
 	}
 
@@ -928,7 +928,7 @@ korea_monarchy.2 = { # Gojong
 			kill_character = yes
 		}
 		create_character = {
-			template = KOR_yi_myongbok
+			template = SKR_yi_myongbok
 			save_scope_as = gojong_scope
 		}
 		set_variable = gojong_event_var
@@ -939,7 +939,7 @@ korea_monarchy.2 = { # Gojong
 		default_option = yes
 		show_as_tooltip = {
 			create_character = {
-				template = KOR_yi_myongbok
+				template = SKR_yi_myongbok
 			}
 		}
 	}
@@ -970,10 +970,10 @@ korea_monarchy.3 = { # Queen Myeongseong
 			has_variable = myeongseong_event_var
 		}
 		has_dlc_feature = ep1_content
-		c:KOR ?= this
+		c:SKR ?= this
 		game_date >= 1873.1.1
 		ruler = {
-			has_template = KOR_yi_myongbok
+			has_template = SKR_yi_myongbok
 		}
 	}
 
@@ -982,7 +982,7 @@ korea_monarchy.3 = { # Queen Myeongseong
 			save_scope_as = gojong_scope
 		}
 		create_character = {
-			template = KOR_empress_myeongseong
+			template = SKR_empress_myeongseong
 			save_scope_as = myeongseong_scope
 		}
 		set_variable = myeongseong_event_var
@@ -993,7 +993,7 @@ korea_monarchy.3 = { # Queen Myeongseong
 		default_option = yes
 		show_as_tooltip = {
 			create_character = {
-				template = KOR_empress_myeongseong
+				template = SKR_empress_myeongseong
 			}
 		}
 		scope:myeongseong_scope ?= {
@@ -1031,12 +1031,12 @@ korea_monarchy.4 = { # Byeon Yi
 	cooldown = { days = never_fire_again_modifier_time }
 	trigger = {
 		ruler ?= {
-			has_template = KOR_yi_hwan
+			has_template = SKR_yi_hwan
 		}
 	}
 	immediate = {
 		create_character = {
-			template = KOR_yi_byeon
+			template = SKR_yi_byeon
 		}
 	}
 }

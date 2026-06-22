@@ -4,7 +4,7 @@
 
 이 문서는 `태평천하` Victoria 3 토탈 컨버전 모드를 제3자가 이어받아도 바로 수정할 수 있도록 하기 위한 개발 매뉴얼이다.
 
-특히 고려 `KOR` 1차 완성 과정에서 실제로 겪은 문제, 크래시, 데이터 관리 실수, 밸런스 조정 흐름을 정리한다. 이후 일본, 동진, 고구려, 북연, 로마, 화북 국가를 만들 때도 이 문서를 기준 작업 절차로 삼는다.
+특히 남고려 `SKR` 1차 완성 과정에서 실제로 겪은 문제, 크래시, 데이터 관리 실수, 밸런스 조정 흐름을 정리한다. 이후 일본, 동진, 북고려, 북연, 로마, 화북 국가를 만들 때도 이 문서를 기준 작업 절차로 삼는다.
 
 ## 1. 현재 작업 환경
 
@@ -60,8 +60,8 @@ C:\Users\castl\Documents\Paradox Interactive\Victoria 3\mod\Taiping Tianxia
 
 권장 순서:
 
-1. 고려 `KOR`
-2. 고구려 `GOG`
+1. 남고려 `SKR`
+2. 북고려 `NKR`
 3. 북연 `BEI`
 4. 일본 `JAP`
 5. 동진 `JIN`
@@ -69,7 +69,7 @@ C:\Users\castl\Documents\Paradox Interactive\Victoria 3\mod\Taiping Tianxia
 7. 로마
 8. 동남아, 천축, 신대륙, 중동, 유럽 확장
 
-고려 작업에서 확인된 것처럼, 한 국가만 제대로 만들려고 해도 다음 요소가 모두 연결된다.
+남고려 작업에서 확인된 것처럼, 한 국가만 제대로 만들려고 해도 다음 요소가 모두 연결된다.
 
 - 주 소유권
 - 수도
@@ -96,8 +96,8 @@ C:\Users\castl\Documents\Paradox Interactive\Victoria 3\mod\Taiping Tianxia
 
 | 태평천하 국가 | 비교 기준 | 의도 |
 |---|---|---|
-| 고려 `KOR` | 프랑스 | 프랑스급 경제, 프랑스보다 작은 육군, 프랑스보다 강한 해군 지향 |
-| 고구려 `GOG` | 러시아 | 넓은 영토, 큰 육군, 낮은 1인당 생산성 |
+| 남고려 `SKR` | 프랑스 | 프랑스급 경제, 프랑스보다 작은 육군, 프랑스보다 강한 해군 지향 |
+| 북고려 `NKR` | 러시아 | 넓은 영토, 큰 육군, 낮은 1인당 생산성 |
 | 일본 `JAP` | 영국 | 세계 1위 해군, 해양 식민제국, 과잉확장 |
 | 동진 `JIN` | 영국+프랑스 일부 | 산업, 금융, 무역, 해운 중심 |
 | 로마 | 오스트리아+오스만+러시아 일부 | 크지만 낡은 제국, 종속국 관리 |
@@ -105,11 +105,11 @@ C:\Users\castl\Documents\Paradox Interactive\Victoria 3\mod\Taiping Tianxia
 
 기준국이 있어야 “너무 강하다/약하다”를 숫자로 말할 수 있다.
 
-고려 예시:
+남고려 예시:
 
 - 바닐라 영국 육군: 약 121대대
 - 바닐라 프랑스 육군: 약 187대대
-- 고려 초기 실험값: 320대대
+- 남고려 초기 실험값: 320대대
 - 최종 조정값: 165대대
 
 이런 식으로 비교해야 밸런스 조정이 쉬워진다.
@@ -131,7 +131,7 @@ C:\Users\castl\Documents\Paradox Interactive\Victoria 3\mod\Taiping Tianxia
 
 단, 부족하더라도 국가가 즉시 파산하거나 게임이 붕괴하면 안 된다.
 
-고려의 경우 유황 광산 상한이 낮은 것은 유지하기로 했다. 유황 부족은 후반 산업화와 군수 확장에 의미 있는 병목이 되며, 플레이어가 무역·식민지·정복·기술 발전 중 하나를 선택하도록 만든다.
+남고려의 경우 유황 광산 상한이 낮은 것은 유지하기로 했다. 유황 부족은 후반 산업화와 군수 확장에 의미 있는 병목이 되며, 플레이어가 무역·식민지·정복·기술 발전 중 하나를 선택하도록 만든다.
 
 ### 2.4 인게임 피드백을 우선한다
 
@@ -140,7 +140,7 @@ C:\Users\castl\Documents\Paradox Interactive\Victoria 3\mod\Taiping Tianxia
 예시:
 
 - 병영 건물 160개와 `military_formations` 160대대가 동시에 존재했을 때, 인게임에서는 320대대가 되었다.
-- 이론상 바닐라도 병영과 편성 파일을 같이 쓰지만, 고려 작업에서는 자동 생성 `고려육군(160)`과 커스텀 편성이 분리되어 중복 병력처럼 떴다.
+- 이론상 바닐라도 병영과 편성 파일을 같이 쓰지만, 남고려 작업에서는 자동 생성 `남고려육군(160)`과 커스텀 편성이 분리되어 중복 병력처럼 떴다.
 - 따라서 인게임에서 실제로 보이는 숫자를 기준으로 병영 건물을 제거하고, 커스텀 편성만 남겼다.
 
 모딩은 “파일이 맞다”보다 “게임이 실제로 그렇게 읽는다”가 중요하다.
@@ -164,7 +164,7 @@ C:\Users\castl\Documents\Paradox Interactive\Victoria 3\mod\Taiping Tianxia
 
 ```powershell
 rg --files
-rg -n "KOR|STATE_TTX_PYONGYANG|building_barrack"
+rg -n "SKR|STATE_TTX_PYONGYANG|building_barrack"
 git status --short
 ```
 
@@ -279,17 +279,17 @@ localization/english/map/*.yml
 
 | 주 키 | ID | 시작 소유국 |
 |---|---:|---|
-| `STATE_TTX_PYONGYANG` | 9000 | 고려 `KOR` |
-| `STATE_TTX_NAMGYEONG` | 9001 | 고려 `KOR` |
-| `STATE_TTX_SEOBUKGYE` | 9002 | 고려 `KOR` |
-| `STATE_TTX_SAKBANGGYE` | 9003 | 고려 `KOR` |
-| `STATE_TTX_CHAEKSEONGJU` | 9004 | 고구려 `GOG` |
-| `STATE_TTX_GWANNAE` | 9005 | 고려 `KOR` |
-| `STATE_TTX_MYEONGJU` | 9006 | 고려 `KOR` |
-| `STATE_TTX_HANSAN` | 9007 | 고려 `KOR` |
-| `STATE_TTX_HAEYANG` | 9008 | 고려 `KOR` |
-| `STATE_TTX_SANNAM` | 9009 | 고려 `KOR` |
-| `STATE_TTX_JEJU` | 9010 | 고려 `KOR` |
+| `STATE_TTX_PYONGYANG` | 9000 | 남고려 `SKR` |
+| `STATE_TTX_NAMGYEONG` | 9001 | 남고려 `SKR` |
+| `STATE_TTX_SEOBUKGYE` | 9002 | 남고려 `SKR` |
+| `STATE_TTX_SAKBANGGYE` | 9003 | 남고려 `SKR` |
+| `STATE_TTX_CHAEKSEONGJU` | 9004 | 북고려 `NKR` |
+| `STATE_TTX_GWANNAE` | 9005 | 남고려 `SKR` |
+| `STATE_TTX_MYEONGJU` | 9006 | 남고려 `SKR` |
+| `STATE_TTX_HANSAN` | 9007 | 남고려 `SKR` |
+| `STATE_TTX_HAEYANG` | 9008 | 남고려 `SKR` |
+| `STATE_TTX_SANNAM` | 9009 | 남고려 `SKR` |
+| `STATE_TTX_JEJU` | 9010 | 남고려 `SKR` |
 
 주의:
 
@@ -318,11 +318,11 @@ common/country_ranks/*.txt
 - 승인국 여부가 맞는가
 - 기존 바닐라 정의와 모드 정의가 충돌하지 않는가
 
-고려에서 발생한 문제:
+남고려에서 발생한 문제:
 
-- 인게임에서 고려 수도 주가 `남경`으로 뜨는 문제가 있었다.
-- 원인은 `common/country_definitions/00_countries.txt`의 `KOR` 블록이 옛 수도 정의와 어긋나 있었기 때문이다.
-- `KOR` 수도를 `STATE_TTX_PYONGYANG`으로 맞춰 해결했다.
+- 인게임에서 남고려 수도 주가 `남경`으로 뜨는 문제가 있었다.
+- 원인은 `common/country_definitions/00_countries.txt`의 `SKR` 블록이 옛 수도 정의와 어긋나 있었기 때문이다.
+- `SKR` 수도를 `STATE_TTX_PYONGYANG`으로 맞춰 해결했다.
 
 교훈:
 
@@ -353,7 +353,7 @@ common/history/buildings/11_east_asia.txt
 - 먼저 국가 성격을 만든다.
 - 그 다음 인게임 시장표를 보고 숫자를 보정한다.
 
-고려 예시:
+남고려 예시:
 
 | 항목 | 최종 방향 |
 |---|---|
@@ -383,7 +383,7 @@ common/history/buildings/11_east_asia.txt
 common/history/countries/kor - korea.txt
 ```
 
-고려 현재 방향:
+남고려 현재 방향:
 
 - 기술: 바닐라 프랑스와 같은 출발 기술 패키지
 - 통치원칙: 군주정
@@ -411,7 +411,7 @@ set_ruling_interest_groups = {
 }
 ```
 
-고려에서 처음에는 기업가만 여권에 있는 것처럼 보였고, 정통성이 크게 떨어졌다. 이후 `set_ruling_interest_groups`로 강제 지정했다.
+남고려에서 처음에는 기업가만 여권에 있는 것처럼 보였고, 정통성이 크게 떨어졌다. 이후 `set_ruling_interest_groups`로 강제 지정했다.
 
 ### 3.7 6단계: 외교와 종속국
 
@@ -432,19 +432,19 @@ common/dynamic_country_names/*.txt
 
 ALK/신부여 시행착오:
 
-처음에는 러시아 아메리카 컴퍼니 `ALK`를 고려의 신대륙 자치령 `신부여`로 바꾸려 했다. 그러나 다음 문제가 발생했다.
+처음에는 러시아 아메리카 컴퍼니 `ALK`를 남고려의 신대륙 자치령 `신부여`로 바꾸려 했다. 그러나 다음 문제가 발생했다.
 
 - `add_owned_country = c:ALK`에서 `Invalid Country in scope` 오류 발생
 - 바닐라 북미 팝/건물 히스토리가 `c:ALK`를 찾지 못하는 오류 발생
 - `Failed to scope to country by tag 'ALK'` 로그 발생
-- 신부여 순양전대는 고려가 해당 해군 HQ를 갖지 못해 생성 실패 가능성이 있었다.
+- 신부여 순양전대는 남고려가 해당 해군 HQ를 갖지 못해 생성 실패 가능성이 있었다.
 - 실제 게임 모드 폴더에 오래된 신부여 실험 파일이 남아 크래시가 재현되었다.
 
 최종 안정화:
 
 - `ALK`는 바닐라 러시아 아메리카 컴퍼니로 복구
 - `RUS -> ALK` chartered company 관계 복구
-- `KOR -> ALK` 관계 제거
+- `SKR -> ALK` 관계 제거
 - 신부여 순양전대 보류
 - 향후 신부여는 `ALK` 재활용이 아니라 신규 태그, 예: `NBY`, 로 만드는 것이 안전하다고 결론
 
@@ -478,22 +478,22 @@ localization/*/historical/*.yml
 
 시작 병력을 `military_formations`에서 만들면, 같은 국가의 `building_barrack` 시작 건물과 중복되지 않는지 반드시 확인한다.
 
-고려에서 발생한 문제:
+남고려에서 발생한 문제:
 
 - `building_barrack`으로 160대대
 - `military_formations`로 160대대
 - 인게임 총합 320대대
-- 추가로 자동 생성 `고려육군(160)`과 커스텀 서북방면군/평양근위군 등이 따로 표시됨
+- 추가로 자동 생성 `남고려육군(160)`과 커스텀 서북방면군/평양근위군 등이 따로 표시됨
 
 해결:
 
-- 고려의 KOR 소유 `building_barrack` 시작 건물을 제거
+- 남고려의 SKR 소유 `building_barrack` 시작 건물을 제거
 - `military_formations`의 커스텀 편성만 남김
 - 최종 육군 165대대
 - 최종 함대 76척
 - 해군청 `building_naval_administration`도 76으로 맞춤
 
-현재 고려 군사 기준:
+현재 남고려 군사 기준:
 
 | 편성 | 수 |
 |---|---:|
@@ -537,10 +537,10 @@ Victoria 3 로컬라이징 `.yml` 파일은 UTF-8 with BOM으로 저장해야 �
 BOM이 없으면 인게임에서 다음 문제가 생길 수 있다.
 
 - `STATE_TTX_*` 코드명이 그대로 표시됨
-- `TTX_KOR_*` 군대명이 그대로 표시됨
+- `TTX_SKR_*` 군대명이 그대로 표시됨
 - 국명 또는 주명이 번역되지 않음
 
-고려 작업에서 실제로 발생한 문제:
+남고려 작업에서 실제로 발생한 문제:
 
 - 한반도 새 주 이름이 한글로 뜨지 않고 `STATE_TTX_*` 코드명으로 표시됨
 - 원인은 로컬라이징 파일 인코딩/BOM 문제였음
@@ -579,14 +579,14 @@ BOM이 없으면 인게임에서 다음 문제가 생길 수 있다.
 예시 점검 항목:
 
 ```text
-KOR building_barrack = 0
-KOR custom army = 165
-KOR naval_administration = 76
-KOR custom fleet = 76
-KOR arms_industry = 12
-KOR munition_plant = 4
-KOR logging_camp = 28
-KOR food_industry = 5
+SKR building_barrack = 0
+SKR custom army = 165
+SKR naval_administration = 76
+SKR custom fleet = 76
+SKR arms_industry = 12
+SKR munition_plant = 4
+SKR logging_camp = 28
+SKR food_industry = 5
 ```
 
 ### 4.2 2분 테스트
@@ -604,11 +604,11 @@ KOR food_industry = 5
 - 시장 접근성이 지나치게 낮지 않은가
 - 즉시 품귀/파산이 발생하지 않는가
 
-고려 2분 테스트에서 실제로 확인한 문제:
+남고려 2분 테스트에서 실제로 확인한 문제:
 
-- 군대 이름이 `TTX_KOR_*`로 뜸
+- 군대 이름이 `TTX_SKR_*`로 뜸
 - 신부여가 러시아 아메리카 컴퍼니 이름으로 뜸
-- 자동 생성 `고려육군(160)`이 생김
+- 자동 생성 `남고려육군(160)`이 생김
 - 경제 수지가 심하게 음수
 - 목재/의복/군수품/종이/공구/차 부족
 - 여권이 기업가만으로 보임
@@ -739,7 +739,7 @@ C:\Users\castl\Documents\Paradox Interactive\Victoria 3\logs\error.log
 
 원인:
 
-- 바닐라 `ALK`를 고려 종속 회사로 바꾸는 실험이 여러 히스토리 파일과 충돌했다.
+- 바닐라 `ALK`를 남고려 종속 회사로 바꾸는 실험이 여러 히스토리 파일과 충돌했다.
 - `add_owned_country = c:ALK` 실행 시점에 `ALK`가 기대한 스코프에 없었다.
 - 북미 팝/건물 히스토리의 기존 `ALK` 참조와도 충돌했다.
 - 실제 게임 모드 폴더에 이전 실험 파일이 남아 있었다.
@@ -748,7 +748,7 @@ C:\Users\castl\Documents\Paradox Interactive\Victoria 3\logs\error.log
 
 - `ALK`를 바닐라 러시아 아메리카 컴퍼니로 복구
 - `RUS -> ALK` 관계 복구
-- `KOR -> ALK` 관계 제거
+- `SKR -> ALK` 관계 제거
 - 신부여 파일 삭제
 - 실제 게임 모드 폴더를 비운 뒤 새로 복사
 
@@ -761,7 +761,7 @@ C:\Users\castl\Documents\Paradox Interactive\Victoria 3\logs\error.log
 증상:
 
 - 주 이름이 한글로 안 뜨고 `STATE_TTX_*`로 표시
-- 군대 이름이 `TTX_KOR_*`로 표시
+- 군대 이름이 `TTX_SKR_*`로 표시
 
 원인:
 
@@ -777,23 +777,23 @@ C:\Users\castl\Documents\Paradox Interactive\Victoria 3\logs\error.log
 
 증상:
 
-- 고려 수도 주가 평양이 아니라 남경으로 표시
+- 남고려 수도 주가 평양이 아니라 남경으로 표시
 
 원인:
 
-- 국가 정의 파일에서 `KOR` 수도가 새 주 체계와 맞지 않았음
+- 국가 정의 파일에서 `SKR` 수도가 새 주 체계와 맞지 않았음
 - 한반도 주 세분화 후 기존 수도 참조를 정리해야 했음
 
 해결:
 
-- `common/country_definitions/00_countries.txt`의 `KOR` 수도를 `STATE_TTX_PYONGYANG`으로 수정
+- `common/country_definitions/00_countries.txt`의 `SKR` 수도를 `STATE_TTX_PYONGYANG`으로 수정
 
-#### 사례 4: 고려 대대 수 320
+#### 사례 4: 남고려 대대 수 320
 
 증상:
 
 - 목표는 160~165대대였는데 인게임에서 320대대
-- `고려육군(160)` 자동 편성과 커스텀 편성이 동시에 존재
+- `남고려육군(160)` 자동 편성과 커스텀 편성이 동시에 존재
 
 원인:
 
@@ -803,7 +803,7 @@ C:\Users\castl\Documents\Paradox Interactive\Victoria 3\logs\error.log
 
 해결:
 
-- KOR 소유 `building_barrack` 시작 건물 제거
+- SKR 소유 `building_barrack` 시작 건물 제거
 - 커스텀 편성만 남김
 - 최종 육군 165대대
 
@@ -917,28 +917,28 @@ docs/04_map/                  지도, 주 세분화, 프로빈스/허브/자원 
 - 시장 접근성
 - 정치 정통성
 
-고려 밸런싱에서 특히 유용했던 피드백:
+남고려 밸런싱에서 특히 유용했던 피드백:
 
 - 목재 생산 1.4k, 수요 1.9k
 - 의복 생산 470, 수요 900
 - 군사 유지 상품 -59.5k
 - 군사 임금 -55.4k
 - 주간 수지 -92k
-- 고려 대대 320, 프랑스 187, 영국 121
-- 고려 함대 93, 영국 196, 계획상 일본 214
+- 남고려 대대 320, 프랑스 187, 영국 121
+- 남고려 함대 93, 영국 196, 계획상 일본 214
 
 이런 식으로 비교값과 현재값이 있으면 바로 조정할 수 있다.
 
-## 7. 고려 현재 구현 상태 요약
+## 7. 남고려 현재 구현 상태 요약
 
-이 절은 다음 작업자가 고려를 다시 만질 때 빠르게 파악하기 위한 현황이다.
+이 절은 다음 작업자가 남고려를 다시 만질 때 빠르게 파악하기 위한 현황이다.
 
 ### 지도와 소유권
 
-- 고려는 한반도 대부분을 소유한다.
-- 책성주 `STATE_TTX_CHAEKSEONGJU`는 고구려 `GOG` 소유다.
-- 대만 `STATE_FORMOSA`는 고려 직할령, 설정상 `동도 도호부`다.
-- 알래스카/러시아 아메리카 컴퍼니 `ALK`는 현재 고려 종속국이 아니며, 바닐라처럼 러시아 쪽으로 복구되어 있다.
+- 남고려는 한반도 대부분을 소유한다.
+- 책성주 `STATE_TTX_CHAEKSEONGJU`는 북고려 `NKR` 소유다.
+- 대만 `STATE_FORMOSA`는 남고려 직할령, 설정상 `동도 도호부`다.
+- 알래스카/러시아 아메리카 컴퍼니 `ALK`는 현재 남고려 종속국이 아니며, 바닐라처럼 러시아 쪽으로 복구되어 있다.
 
 ### 정치와 법률
 
@@ -974,7 +974,7 @@ docs/04_map/                  지도, 주 세분화, 프로빈스/허브/자원 
 
 ### 경제
 
-최근 조정 후 주요 KOR 건물 기준:
+최근 조정 후 주요 SKR 건물 기준:
 
 | 건물 | 시작 수 |
 |---|---:|
@@ -993,9 +993,9 @@ docs/04_map/                  지도, 주 세분화, 프로빈스/허브/자원 
 |---|---:|
 | 커스텀 육군 총합 | 165 |
 | 커스텀 함대 총합 | 76 |
-| 자동 병영 기반 고려육군 | 없어야 함 |
+| 자동 병영 기반 남고려육군 | 없어야 함 |
 
-인게임에서 `고려육군(160)` 같은 자동 편성이 다시 보이면, 실제 게임 모드 폴더에 옛 파일이 남아 있거나 `building_barrack`이 다시 생긴 것이다.
+인게임에서 `남고려육군(160)` 같은 자동 편성이 다시 보이면, 실제 게임 모드 폴더에 옛 파일이 남아 있거나 `building_barrack`이 다시 생긴 것이다.
 
 ## 8. 신규 국가 제작용 압축 체크리스트
 
@@ -1028,7 +1028,7 @@ docs/04_map/                  지도, 주 세분화, 프로빈스/허브/자원 
 
 다음 작업을 하면 이 문서도 갱신한다.
 
-- 고구려 구현 완료
+- 북고려 구현 완료
 - 일본 구현 완료
 - 동진 구현 완료
 - 북연/화북 10국 구현 완료

@@ -12,19 +12,19 @@
 
 | 주 키 | ID | 한국어명 | 시작 소유국 | 농지 |
 |---|---:|---|---|---:|
-| `STATE_TTX_PYONGYANG` | 9000 | 상경 평양 | 고려 `KOR` | 45 |
-| `STATE_TTX_NAMGYEONG` | 9001 | 남경 | 고려 `KOR` | 82 |
-| `STATE_TTX_SEOBUKGYE` | 9002 | 서북계 | 고려 `KOR` | 86 |
-| `STATE_TTX_SAKBANGGYE` | 9003 | 삭방계 | 고려 `KOR` | 55 |
-| `STATE_TTX_CHAEKSEONGJU` | 9004 | 책성주 | 고구려 `GOG` | 51 |
-| `STATE_TTX_GWANNAE` | 9005 | 관내도 | 고려 `KOR` | 102 |
-| `STATE_TTX_MYEONGJU` | 9006 | 명주도 | 고려 `KOR` | 76 |
-| `STATE_TTX_HANSAN` | 9007 | 한산도 | 고려 `KOR` | 132 |
-| `STATE_TTX_HAEYANG` | 9008 | 해양도 | 고려 `KOR` | 287 |
-| `STATE_TTX_SANNAM` | 9009 | 산남도 | 고려 `KOR` | 142 |
-| `STATE_TTX_JEJU` | 9010 | 남해도호부 | 고려 `KOR` | 43 |
+| `STATE_TTX_PYONGYANG` | 9000 | 상경 평양 | 남고려 `SKR` | 45 |
+| `STATE_TTX_NAMGYEONG` | 9001 | 남경 | 남고려 `SKR` | 82 |
+| `STATE_TTX_SEOBUKGYE` | 9002 | 서북계 | 남고려 `SKR` | 86 |
+| `STATE_TTX_SAKBANGGYE` | 9003 | 삭방계 | 남고려 `SKR` | 55 |
+| `STATE_TTX_CHAEKSEONGJU` | 9004 | 책성주 | 북고려 `NKR` | 51 |
+| `STATE_TTX_GWANNAE` | 9005 | 관내도 | 남고려 `SKR` | 102 |
+| `STATE_TTX_MYEONGJU` | 9006 | 명주도 | 남고려 `SKR` | 76 |
+| `STATE_TTX_HANSAN` | 9007 | 한산도 | 남고려 `SKR` | 132 |
+| `STATE_TTX_HAEYANG` | 9008 | 해양도 | 남고려 `SKR` | 287 |
+| `STATE_TTX_SANNAM` | 9009 | 산남도 | 남고려 `SKR` | 142 |
+| `STATE_TTX_JEJU` | 9010 | 남해도호부 | 남고려 `SKR` | 43 |
 
-`STATE_TTX_CHAEKSEONGJU`만 한반도 내 고구려 소유 주로 두었다. 이는 사용자의 설정상 책성주가 고구려의 전진 거점/북방계 영토라는 점을 반영한 것이다.
+`STATE_TTX_CHAEKSEONGJU`만 한반도 내 북고려 소유 주로 두었다. 이는 사용자의 설정상 책성주가 북고려의 전진 거점/북방계 영토라는 점을 반영한 것이다.
 
 ## 중요한 구현 결정
 
@@ -86,7 +86,7 @@
 
 - `common/history/states/00_states.txt`
 
-고려는 책성주를 제외한 한반도 주를 소유한다. 책성주는 고구려가 소유한다.
+남고려는 책성주를 제외한 한반도 주를 소유한다. 책성주는 북고려가 소유한다.
 
 ### 시작 건물/팝
 
@@ -152,7 +152,7 @@
 
 1. `STATE_TTX_*` 키를 쓰므로 새 컨텐츠에서는 옛 `STATE_SEOUL`, `STATE_BUSAN`, `STATE_YANGHO`, `STATE_SARIWON`, `STATE_PYONGYANG`를 다시 쓰지 않는 것이 좋다.
 2. 한반도 지리 조건은 가능하면 `geographic_region_korea`를 사용한다.
-3. 책성주는 고구려 소유라는 예외가 있으므로 “고려가 한반도 전체를 소유” 같은 조건을 만들 때 주의해야 한다.
+3. 책성주는 북고려 소유라는 예외가 있으므로 “남고려가 한반도 전체를 소유” 같은 조건을 만들 때 주의해야 한다.
 4. 포트 허브는 아직 시각 검증 전이다. 특히 `STATE_TTX_MYEONGJU`, `STATE_TTX_SEOBUKGYE`, `STATE_TTX_GWANNAE`는 실제 맵에서 항구 위치가 이상하면 조정해야 한다.
 5. 현재 농지 총합은 강하게 잡혀 있다. 밸런스가 과하면 남부 3주부터 조정한다.
 6. 바닐라 호환 패치로 복사한 파일들은 나중에 DLC/게임 버전이 바뀌면 구버전 복사본이 될 수 있다. 업데이트 후에는 바닐라 변경분과 다시 비교해야 한다.

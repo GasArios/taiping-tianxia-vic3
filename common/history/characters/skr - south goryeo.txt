@@ -1,0 +1,7 @@
+CHARACTERS = {
+	c:SKR ?= {
+		create_character = {
+			template = SKR_go_jin
+		}
+	}
+}

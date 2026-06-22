@@ -563,21 +563,29 @@
 			}
 		}
 	}
-	s:STATE_SHENGJING={
+	s:STATE_TTX_LIAOXI={
+		region_state:BEI={
+		}
+	}
+	s:STATE_TTX_GUANDONG={
+		region_state:BEI={
+		}
+	}
+	s:STATE_TTX_LIAODONG={
 		region_state:BEI={
 		}
 	}
 	s:STATE_OUTER_MANCHURIA={
-		region_state:GOG={
+		region_state:NKR={
 		}
 	}
 	s:STATE_SOUTHERN_MANCHURIA={
-		region_state:GOG={
+		region_state:NKR={
 			create_building={
 				building="building_government_administration"
 				add_ownership={
 					country={
-						country="c:GOG"
+						country="c:NKR"
 						levels=4
 					}
 				}
@@ -589,7 +597,7 @@
 				add_ownership={
 					building={
 						type="building_iron_mine"
-						country="c:GOG"
+						country="c:NKR"
 						levels=4
 						region="STATE_SOUTHERN_MANCHURIA"
 					}
@@ -602,7 +610,7 @@
 				add_ownership={
 					building={
 						type="building_logging_camp"
-						country="c:GOG"
+						country="c:NKR"
 						levels=9
 						region="STATE_SOUTHERN_MANCHURIA"
 					}
@@ -615,7 +623,7 @@
 				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:GOG"
+						country="c:NKR"
 						levels=3
 						region="STATE_SOUTHERN_MANCHURIA"
 					}
@@ -626,13 +634,13 @@
 		}
 	}
 	s:STATE_NORTHERN_MANCHURIA={
-		region_state:GOG={
+		region_state:NKR={
 			create_building={
 				building="building_logging_camp"
 				add_ownership={
 					building={
 						type="building_logging_camp"
-						country="c:GOG"
+						country="c:NKR"
 						levels=8
 						region="STATE_NORTHERN_MANCHURIA"
 					}
@@ -645,7 +653,7 @@
 				add_ownership={
 					building={
 						type="building_manor_house"
-						country="c:GOG"
+						country="c:NKR"
 						levels=2
 						region="STATE_NORTHERN_MANCHURIA"
 					}
@@ -1806,17 +1814,17 @@
 		}
 	}
 	s:STATE_FORMOSA={
-		region_state:KOR={
-			create_building={ building="building_government_administration" add_ownership={ country={ country="c:KOR" levels=3 } } reserves=1 activate_production_methods={ "pm_professional_bureaucrats" "pm_religious_bureaucrats" "pm_vertical_filing_cabinets" } }
-			create_building={ building="building_port" add_ownership={ country={ country="c:KOR" levels=4 } } reserves=1 activate_production_methods={ "pm_basic_port" } }
-			create_building={ building="building_naval_administration" add_ownership={ country={ country="c:KOR" levels=14 } } reserves=1 activate_production_methods={ "pm_simple_sailor_recruitment" } }
-			create_building={ building="building_trade_center" add_ownership={ building={ type="building_financial_district" country="c:KOR" levels=2 region="STATE_FORMOSA" } } reserves=1 activate_production_methods={ "pm_trade_center_trade_quantity_normal" } }
-			create_building={ building="building_fishing_wharf" add_ownership={ building={ type="building_fishing_wharf" country="c:KOR" levels=5 region="STATE_FORMOSA" } } reserves=1 activate_production_methods={ "pm_fishing_trawlers" "pm_unrefrigerated" } }
-			create_building={ building="building_coal_mine" add_ownership={ building={ type="building_coal_mine" country="c:KOR" levels=2 region="STATE_FORMOSA" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_coal_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
-			create_building={ building="building_logging_camp" add_ownership={ building={ type="building_logging_camp" country="c:KOR" levels=4 region="STATE_FORMOSA" } } reserves=1 activate_production_methods={ "pm_saw_mills" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" } }
-			create_building={ building="building_rice_farm" add_ownership={ building={ type="building_manor_house" country="c:KOR" levels=3 region="STATE_FORMOSA" } } reserves=1 activate_production_methods={ "pm_simple_farming_building_rice_farm" "pm_no_secondary" "pm_tools_disabled" } }
-			create_building={ building="building_tea_plantation" add_ownership={ building={ type="building_manor_house" country="c:KOR" levels=12 region="STATE_FORMOSA" } } reserves=1 activate_production_methods={ "default_building_tea_plantation" "pm_road_carts" } }
-			create_building={ building="building_banana_plantation" add_ownership={ building={ type="building_manor_house" country="c:KOR" levels=5 region="STATE_FORMOSA" } } reserves=1 activate_production_methods={ "default_building_banana_plantation" "pm_road_carts" } }
+		region_state:SKR={
+			create_building={ building="building_government_administration" add_ownership={ country={ country="c:SKR" levels=3 } } reserves=1 activate_production_methods={ "pm_professional_bureaucrats" "pm_religious_bureaucrats" "pm_vertical_filing_cabinets" } }
+			create_building={ building="building_port" add_ownership={ country={ country="c:SKR" levels=4 } } reserves=1 activate_production_methods={ "pm_basic_port" } }
+			create_building={ building="building_naval_administration" add_ownership={ country={ country="c:SKR" levels=14 } } reserves=1 activate_production_methods={ "pm_simple_sailor_recruitment" } }
+			create_building={ building="building_trade_center" add_ownership={ building={ type="building_financial_district" country="c:SKR" levels=2 region="STATE_FORMOSA" } } reserves=1 activate_production_methods={ "pm_trade_center_trade_quantity_normal" } }
+			create_building={ building="building_fishing_wharf" add_ownership={ building={ type="building_fishing_wharf" country="c:SKR" levels=5 region="STATE_FORMOSA" } } reserves=1 activate_production_methods={ "pm_fishing_trawlers" "pm_unrefrigerated" } }
+			create_building={ building="building_coal_mine" add_ownership={ building={ type="building_coal_mine" country="c:SKR" levels=2 region="STATE_FORMOSA" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_coal_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
+			create_building={ building="building_logging_camp" add_ownership={ building={ type="building_logging_camp" country="c:SKR" levels=4 region="STATE_FORMOSA" } } reserves=1 activate_production_methods={ "pm_saw_mills" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" } }
+			create_building={ building="building_rice_farm" add_ownership={ building={ type="building_manor_house" country="c:SKR" levels=3 region="STATE_FORMOSA" } } reserves=1 activate_production_methods={ "pm_simple_farming_building_rice_farm" "pm_no_secondary" "pm_tools_disabled" } }
+			create_building={ building="building_tea_plantation" add_ownership={ building={ type="building_manor_house" country="c:SKR" levels=12 region="STATE_FORMOSA" } } reserves=1 activate_production_methods={ "default_building_tea_plantation" "pm_road_carts" } }
+			create_building={ building="building_banana_plantation" add_ownership={ building={ type="building_manor_house" country="c:SKR" levels=5 region="STATE_FORMOSA" } } reserves=1 activate_production_methods={ "default_building_banana_plantation" "pm_road_carts" } }
 		}
 	}
 	s:STATE_SHANDONG={
@@ -3928,167 +3936,167 @@
 		}
 	}
 	s:STATE_TTX_PYONGYANG={
-		region_state:KOR={
-			create_building={ building="building_government_administration" add_ownership={ country={ country="c:KOR" levels=12 } } reserves=1 activate_production_methods={ "pm_professional_bureaucrats" "pm_religious_bureaucrats" "pm_vertical_filing_cabinets" } }
-			create_building={ building="building_construction_sector" add_ownership={ country={ country="c:KOR" levels=2 } } reserves=1 activate_production_methods={ "pm_iron_frame_buildings" } }
-			create_building={ building="building_university" add_ownership={ country={ country="c:KOR" levels=2 } } reserves=1 activate_production_methods={ "pm_scholastic_education" "pm_religious_academia" } }
-			create_building={ building="building_trade_center" add_ownership={ building={ type="building_financial_district" country="c:KOR" levels=3 region="STATE_TTX_PYONGYANG" } } reserves=1 activate_production_methods={ "pm_trade_center_trade_quantity_normal" } }
-			create_building={ building="building_paper_mill" add_ownership={ building={ type="building_paper_mill" country="c:KOR" levels=3 region="STATE_TTX_PYONGYANG" } building={ type="building_financial_district" country="c:KOR" levels=2 region="STATE_TTX_PYONGYANG" } } reserves=1 activate_production_methods={ "pm_sulfite_pulping" "pm_automation_disabled" } }
-			create_building={ building="building_tooling_workshop" add_ownership={ building={ type="building_tooling_workshop" country="c:KOR" levels=2 region="STATE_TTX_PYONGYANG" } building={ type="building_financial_district" country="c:KOR" levels=2 region="STATE_TTX_PYONGYANG" } } reserves=1 activate_production_methods={ "pm_pig_iron" "pm_automation_disabled" } }
-			create_building={ building="building_glassworks" add_ownership={ building={ type="building_glassworks" country="c:KOR" levels=1 region="STATE_TTX_PYONGYANG" } building={ type="building_financial_district" country="c:KOR" levels=1 region="STATE_TTX_PYONGYANG" } } reserves=1 activate_production_methods={ "pm_forest_glass" "pm_manual_glassblowing" "pm_ceramics" } }
-			create_building={ building="building_arms_industry" add_ownership={ country={ country="c:KOR" levels=6 } } reserves=1 activate_production_methods={ "pm_muskets" "pm_automation_disabled" } }
-			create_building={ building="building_artillery_foundry" add_ownership={ country={ country="c:KOR" levels=1 } } reserves=1 activate_production_methods={ "pm_cannons" "pm_automation_disabled" } }
-			create_building={ building="building_munition_plant" add_ownership={ country={ country="c:KOR" levels=1 } } reserves=1 activate_production_methods={ "pm_percussion_caps" "pm_automation_disabled" } }
-			create_building={ building="building_motor_industry" add_ownership={ building={ type="building_financial_district" country="c:KOR" levels=1 region="STATE_TTX_PYONGYANG" } } reserves=1 activate_production_methods={ "pm_steam_engines" "pm_automation_disabled" } }
-			create_building={ building="building_iron_mine" add_ownership={ building={ type="building_iron_mine" country="c:KOR" levels=3 region="STATE_TTX_PYONGYANG" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
-			create_building={ building="building_coal_mine" add_ownership={ building={ type="building_coal_mine" country="c:KOR" levels=2 region="STATE_TTX_PYONGYANG" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_coal_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
-			create_building={ building="building_rice_farm" add_ownership={ building={ type="building_manor_house" country="c:KOR" levels=3 region="STATE_TTX_PYONGYANG" } } reserves=1 activate_production_methods={ "pm_simple_farming_building_rice_farm" "pm_no_secondary" "pm_tools_disabled" } }
-			create_building={ building="building_railway" add_ownership={ building={ type="building_financial_district" country="c:KOR" levels=2 region="STATE_TTX_PYONGYANG" } } reserves=1 activate_production_methods={ "pm_early_trains" "pm_wooden_passenger_carriages" } }
+		region_state:SKR={
+			create_building={ building="building_government_administration" add_ownership={ country={ country="c:SKR" levels=12 } } reserves=1 activate_production_methods={ "pm_professional_bureaucrats" "pm_religious_bureaucrats" "pm_vertical_filing_cabinets" } }
+			create_building={ building="building_construction_sector" add_ownership={ country={ country="c:SKR" levels=2 } } reserves=1 activate_production_methods={ "pm_iron_frame_buildings" } }
+			create_building={ building="building_university" add_ownership={ country={ country="c:SKR" levels=2 } } reserves=1 activate_production_methods={ "pm_scholastic_education" "pm_religious_academia" } }
+			create_building={ building="building_trade_center" add_ownership={ building={ type="building_financial_district" country="c:SKR" levels=3 region="STATE_TTX_PYONGYANG" } } reserves=1 activate_production_methods={ "pm_trade_center_trade_quantity_normal" } }
+			create_building={ building="building_paper_mill" add_ownership={ building={ type="building_paper_mill" country="c:SKR" levels=3 region="STATE_TTX_PYONGYANG" } building={ type="building_financial_district" country="c:SKR" levels=2 region="STATE_TTX_PYONGYANG" } } reserves=1 activate_production_methods={ "pm_sulfite_pulping" "pm_automation_disabled" } }
+			create_building={ building="building_tooling_workshop" add_ownership={ building={ type="building_tooling_workshop" country="c:SKR" levels=2 region="STATE_TTX_PYONGYANG" } building={ type="building_financial_district" country="c:SKR" levels=2 region="STATE_TTX_PYONGYANG" } } reserves=1 activate_production_methods={ "pm_pig_iron" "pm_automation_disabled" } }
+			create_building={ building="building_glassworks" add_ownership={ building={ type="building_glassworks" country="c:SKR" levels=1 region="STATE_TTX_PYONGYANG" } building={ type="building_financial_district" country="c:SKR" levels=1 region="STATE_TTX_PYONGYANG" } } reserves=1 activate_production_methods={ "pm_forest_glass" "pm_manual_glassblowing" "pm_ceramics" } }
+			create_building={ building="building_arms_industry" add_ownership={ country={ country="c:SKR" levels=6 } } reserves=1 activate_production_methods={ "pm_muskets" "pm_automation_disabled" } }
+			create_building={ building="building_artillery_foundry" add_ownership={ country={ country="c:SKR" levels=1 } } reserves=1 activate_production_methods={ "pm_cannons" "pm_automation_disabled" } }
+			create_building={ building="building_munition_plant" add_ownership={ country={ country="c:SKR" levels=1 } } reserves=1 activate_production_methods={ "pm_percussion_caps" "pm_automation_disabled" } }
+			create_building={ building="building_motor_industry" add_ownership={ building={ type="building_financial_district" country="c:SKR" levels=1 region="STATE_TTX_PYONGYANG" } } reserves=1 activate_production_methods={ "pm_steam_engines" "pm_automation_disabled" } }
+			create_building={ building="building_iron_mine" add_ownership={ building={ type="building_iron_mine" country="c:SKR" levels=3 region="STATE_TTX_PYONGYANG" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
+			create_building={ building="building_coal_mine" add_ownership={ building={ type="building_coal_mine" country="c:SKR" levels=2 region="STATE_TTX_PYONGYANG" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_coal_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
+			create_building={ building="building_rice_farm" add_ownership={ building={ type="building_manor_house" country="c:SKR" levels=3 region="STATE_TTX_PYONGYANG" } } reserves=1 activate_production_methods={ "pm_simple_farming_building_rice_farm" "pm_no_secondary" "pm_tools_disabled" } }
+			create_building={ building="building_railway" add_ownership={ building={ type="building_financial_district" country="c:SKR" levels=2 region="STATE_TTX_PYONGYANG" } } reserves=1 activate_production_methods={ "pm_early_trains" "pm_wooden_passenger_carriages" } }
 		}
 	}
 	s:STATE_TTX_NAMGYEONG={
-		region_state:KOR={
-			create_building={ building="building_government_administration" add_ownership={ country={ country="c:KOR" levels=8 } } reserves=1 activate_production_methods={ "pm_professional_bureaucrats" "pm_religious_bureaucrats" "pm_vertical_filing_cabinets" } }
-			create_building={ building="building_construction_sector" add_ownership={ country={ country="c:KOR" levels=3 } } reserves=1 activate_production_methods={ "pm_iron_frame_buildings" } }
-			create_building={ building="building_university" add_ownership={ country={ country="c:KOR" levels=2 } } reserves=1 activate_production_methods={ "pm_scholastic_education" "pm_religious_academia" } }
-			create_building={ building="building_port" add_ownership={ country={ country="c:KOR" levels=4 } } reserves=1 activate_production_methods={ "pm_basic_port" } }
-			create_building={ building="building_trade_center" add_ownership={ building={ type="building_financial_district" country="c:KOR" levels=8 region="STATE_TTX_NAMGYEONG" } } reserves=1 activate_production_methods={ "pm_trade_center_trade_quantity_normal" } }
-			create_building={ building="building_textile_mill" add_ownership={ building={ type="building_textile_mill" country="c:KOR" levels=4 region="STATE_TTX_NAMGYEONG" } building={ type="building_financial_district" country="c:KOR" levels=4 region="STATE_TTX_NAMGYEONG" } } reserves=1 activate_production_methods={ "pm_dye_workshops" "pm_traditional_looms" "pm_craftsman_sewing" } }
-			create_building={ building="building_furniture_manufactory" add_ownership={ building={ type="building_furniture_manufactory" country="c:KOR" levels=2 region="STATE_TTX_NAMGYEONG" } building={ type="building_financial_district" country="c:KOR" levels=1 region="STATE_TTX_NAMGYEONG" } } reserves=1 activate_production_methods={ "pm_lathe" "pm_automation_disabled" "pm_no_luxuries" } }
-			create_building={ building="building_glassworks" add_ownership={ building={ type="building_glassworks" country="c:KOR" levels=2 region="STATE_TTX_NAMGYEONG" } building={ type="building_financial_district" country="c:KOR" levels=2 region="STATE_TTX_NAMGYEONG" } } reserves=1 activate_production_methods={ "pm_forest_glass" "pm_manual_glassblowing" "pm_ceramics" } }
-			create_building={ building="building_paper_mill" add_ownership={ building={ type="building_paper_mill" country="c:KOR" levels=4 region="STATE_TTX_NAMGYEONG" } building={ type="building_financial_district" country="c:KOR" levels=4 region="STATE_TTX_NAMGYEONG" } } reserves=1 activate_production_methods={ "pm_sulfite_pulping" "pm_automation_disabled" } }
-			create_building={ building="building_chemical_plant" add_ownership={ building={ type="building_financial_district" country="c:KOR" levels=1 region="STATE_TTX_NAMGYEONG" } } reserves=1 activate_production_methods={ "pm_artificial_fertilizers" } }
-			create_building={ building="building_tooling_workshop" add_ownership={ building={ type="building_tooling_workshop" country="c:KOR" levels=2 region="STATE_TTX_NAMGYEONG" } building={ type="building_financial_district" country="c:KOR" levels=2 region="STATE_TTX_NAMGYEONG" } } reserves=1 activate_production_methods={ "pm_pig_iron" "pm_automation_disabled" } }
-			create_building={ building="building_food_industry" add_ownership={ building={ type="building_food_industry" country="c:KOR" levels=2 region="STATE_TTX_NAMGYEONG" } building={ type="building_financial_district" country="c:KOR" levels=1 region="STATE_TTX_NAMGYEONG" } } reserves=1 activate_production_methods={ "pm_pot_stills" "pm_disabled_canning" "pm_sweeteners" "pm_manual_dough_processing" } }
-			create_building={ building="building_fishing_wharf" add_ownership={ building={ type="building_fishing_wharf" country="c:KOR" levels=3 region="STATE_TTX_NAMGYEONG" } } reserves=1 activate_production_methods={ "pm_fishing_trawlers" "pm_unrefrigerated" } }
-			create_building={ building="building_rice_farm" add_ownership={ building={ type="building_manor_house" country="c:KOR" levels=4 region="STATE_TTX_NAMGYEONG" } } reserves=1 activate_production_methods={ "pm_soil_enriching_farming_building_rice_farm" "pm_fig_orchards_building_rice_farm" "pm_tools_building_rice_farm" } }
-			create_building={ building="building_silk_plantation" add_ownership={ building={ type="building_manor_house" country="c:KOR" levels=2 region="STATE_TTX_NAMGYEONG" } } reserves=1 activate_production_methods={ "default_building_silk_plantation" "pm_road_carts" } }
-			create_building={ building="building_livestock_ranch" add_ownership={ building={ type="building_manor_house" country="c:KOR" levels=2 region="STATE_TTX_NAMGYEONG" } } reserves=1 activate_production_methods={ "pm_sheep_farms" "pm_standard_fences" "pm_unrefrigerated" "pm_slaughterhouses" } }
-			create_building={ building="building_railway" add_ownership={ building={ type="building_financial_district" country="c:KOR" levels=2 region="STATE_TTX_NAMGYEONG" } } reserves=1 activate_production_methods={ "pm_early_trains" "pm_wooden_passenger_carriages" } }
+		region_state:SKR={
+			create_building={ building="building_government_administration" add_ownership={ country={ country="c:SKR" levels=8 } } reserves=1 activate_production_methods={ "pm_professional_bureaucrats" "pm_religious_bureaucrats" "pm_vertical_filing_cabinets" } }
+			create_building={ building="building_construction_sector" add_ownership={ country={ country="c:SKR" levels=3 } } reserves=1 activate_production_methods={ "pm_iron_frame_buildings" } }
+			create_building={ building="building_university" add_ownership={ country={ country="c:SKR" levels=2 } } reserves=1 activate_production_methods={ "pm_scholastic_education" "pm_religious_academia" } }
+			create_building={ building="building_port" add_ownership={ country={ country="c:SKR" levels=4 } } reserves=1 activate_production_methods={ "pm_basic_port" } }
+			create_building={ building="building_trade_center" add_ownership={ building={ type="building_financial_district" country="c:SKR" levels=8 region="STATE_TTX_NAMGYEONG" } } reserves=1 activate_production_methods={ "pm_trade_center_trade_quantity_normal" } }
+			create_building={ building="building_textile_mill" add_ownership={ building={ type="building_textile_mill" country="c:SKR" levels=4 region="STATE_TTX_NAMGYEONG" } building={ type="building_financial_district" country="c:SKR" levels=4 region="STATE_TTX_NAMGYEONG" } } reserves=1 activate_production_methods={ "pm_dye_workshops" "pm_traditional_looms" "pm_craftsman_sewing" } }
+			create_building={ building="building_furniture_manufactory" add_ownership={ building={ type="building_furniture_manufactory" country="c:SKR" levels=2 region="STATE_TTX_NAMGYEONG" } building={ type="building_financial_district" country="c:SKR" levels=1 region="STATE_TTX_NAMGYEONG" } } reserves=1 activate_production_methods={ "pm_lathe" "pm_automation_disabled" "pm_no_luxuries" } }
+			create_building={ building="building_glassworks" add_ownership={ building={ type="building_glassworks" country="c:SKR" levels=2 region="STATE_TTX_NAMGYEONG" } building={ type="building_financial_district" country="c:SKR" levels=2 region="STATE_TTX_NAMGYEONG" } } reserves=1 activate_production_methods={ "pm_forest_glass" "pm_manual_glassblowing" "pm_ceramics" } }
+			create_building={ building="building_paper_mill" add_ownership={ building={ type="building_paper_mill" country="c:SKR" levels=4 region="STATE_TTX_NAMGYEONG" } building={ type="building_financial_district" country="c:SKR" levels=4 region="STATE_TTX_NAMGYEONG" } } reserves=1 activate_production_methods={ "pm_sulfite_pulping" "pm_automation_disabled" } }
+			create_building={ building="building_chemical_plant" add_ownership={ building={ type="building_financial_district" country="c:SKR" levels=1 region="STATE_TTX_NAMGYEONG" } } reserves=1 activate_production_methods={ "pm_artificial_fertilizers" } }
+			create_building={ building="building_tooling_workshop" add_ownership={ building={ type="building_tooling_workshop" country="c:SKR" levels=2 region="STATE_TTX_NAMGYEONG" } building={ type="building_financial_district" country="c:SKR" levels=2 region="STATE_TTX_NAMGYEONG" } } reserves=1 activate_production_methods={ "pm_pig_iron" "pm_automation_disabled" } }
+			create_building={ building="building_food_industry" add_ownership={ building={ type="building_food_industry" country="c:SKR" levels=2 region="STATE_TTX_NAMGYEONG" } building={ type="building_financial_district" country="c:SKR" levels=1 region="STATE_TTX_NAMGYEONG" } } reserves=1 activate_production_methods={ "pm_pot_stills" "pm_disabled_canning" "pm_sweeteners" "pm_manual_dough_processing" } }
+			create_building={ building="building_fishing_wharf" add_ownership={ building={ type="building_fishing_wharf" country="c:SKR" levels=3 region="STATE_TTX_NAMGYEONG" } } reserves=1 activate_production_methods={ "pm_fishing_trawlers" "pm_unrefrigerated" } }
+			create_building={ building="building_rice_farm" add_ownership={ building={ type="building_manor_house" country="c:SKR" levels=4 region="STATE_TTX_NAMGYEONG" } } reserves=1 activate_production_methods={ "pm_soil_enriching_farming_building_rice_farm" "pm_fig_orchards_building_rice_farm" "pm_tools_building_rice_farm" } }
+			create_building={ building="building_silk_plantation" add_ownership={ building={ type="building_manor_house" country="c:SKR" levels=2 region="STATE_TTX_NAMGYEONG" } } reserves=1 activate_production_methods={ "default_building_silk_plantation" "pm_road_carts" } }
+			create_building={ building="building_livestock_ranch" add_ownership={ building={ type="building_manor_house" country="c:SKR" levels=2 region="STATE_TTX_NAMGYEONG" } } reserves=1 activate_production_methods={ "pm_sheep_farms" "pm_standard_fences" "pm_unrefrigerated" "pm_slaughterhouses" } }
+			create_building={ building="building_railway" add_ownership={ building={ type="building_financial_district" country="c:SKR" levels=2 region="STATE_TTX_NAMGYEONG" } } reserves=1 activate_production_methods={ "pm_early_trains" "pm_wooden_passenger_carriages" } }
 		}
 	}
 	s:STATE_TTX_SEOBUKGYE={
-		region_state:KOR={
-			create_building={ building="building_government_administration" add_ownership={ country={ country="c:KOR" levels=2 } } reserves=1 activate_production_methods={ "pm_professional_bureaucrats" "pm_religious_bureaucrats" "pm_vertical_filing_cabinets" } }
-			create_building={ building="building_construction_sector" add_ownership={ country={ country="c:KOR" levels=1 } } reserves=1 activate_production_methods={ "pm_iron_frame_buildings" } }
-			create_building={ building="building_port" add_ownership={ country={ country="c:KOR" levels=1 } } reserves=1 activate_production_methods={ "pm_basic_port" } }
-			create_building={ building="building_iron_mine" add_ownership={ building={ type="building_iron_mine" country="c:KOR" levels=6 region="STATE_TTX_SEOBUKGYE" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
-			create_building={ building="building_coal_mine" add_ownership={ building={ type="building_coal_mine" country="c:KOR" levels=5 region="STATE_TTX_SEOBUKGYE" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_coal_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
-			create_building={ building="building_lead_mine" add_ownership={ building={ type="building_lead_mine" country="c:KOR" levels=1 region="STATE_TTX_SEOBUKGYE" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_lead_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
-			create_building={ building="building_logging_camp" add_ownership={ building={ type="building_logging_camp" country="c:KOR" levels=5 region="STATE_TTX_SEOBUKGYE" } } reserves=1 activate_production_methods={ "pm_saw_mills" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" } }
-			create_building={ building="building_rice_farm" add_ownership={ building={ type="building_manor_house" country="c:KOR" levels=3 region="STATE_TTX_SEOBUKGYE" } } reserves=1 activate_production_methods={ "pm_simple_farming_building_rice_farm" "pm_no_secondary" "pm_tools_disabled" } }
-			create_building={ building="building_livestock_ranch" add_ownership={ building={ type="building_manor_house" country="c:KOR" levels=2 region="STATE_TTX_SEOBUKGYE" } } reserves=1 activate_production_methods={ "pm_sheep_farms" "pm_standard_fences" "pm_unrefrigerated" "pm_slaughterhouses" } }
-			create_building={ building="building_railway" add_ownership={ building={ type="building_financial_district" country="c:KOR" levels=2 region="STATE_TTX_SEOBUKGYE" } } reserves=1 activate_production_methods={ "pm_early_trains" "pm_wooden_passenger_carriages" } }
+		region_state:SKR={
+			create_building={ building="building_government_administration" add_ownership={ country={ country="c:SKR" levels=2 } } reserves=1 activate_production_methods={ "pm_professional_bureaucrats" "pm_religious_bureaucrats" "pm_vertical_filing_cabinets" } }
+			create_building={ building="building_construction_sector" add_ownership={ country={ country="c:SKR" levels=1 } } reserves=1 activate_production_methods={ "pm_iron_frame_buildings" } }
+			create_building={ building="building_port" add_ownership={ country={ country="c:SKR" levels=1 } } reserves=1 activate_production_methods={ "pm_basic_port" } }
+			create_building={ building="building_iron_mine" add_ownership={ building={ type="building_iron_mine" country="c:SKR" levels=6 region="STATE_TTX_SEOBUKGYE" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
+			create_building={ building="building_coal_mine" add_ownership={ building={ type="building_coal_mine" country="c:SKR" levels=5 region="STATE_TTX_SEOBUKGYE" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_coal_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
+			create_building={ building="building_lead_mine" add_ownership={ building={ type="building_lead_mine" country="c:SKR" levels=1 region="STATE_TTX_SEOBUKGYE" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_lead_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
+			create_building={ building="building_logging_camp" add_ownership={ building={ type="building_logging_camp" country="c:SKR" levels=5 region="STATE_TTX_SEOBUKGYE" } } reserves=1 activate_production_methods={ "pm_saw_mills" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" } }
+			create_building={ building="building_rice_farm" add_ownership={ building={ type="building_manor_house" country="c:SKR" levels=3 region="STATE_TTX_SEOBUKGYE" } } reserves=1 activate_production_methods={ "pm_simple_farming_building_rice_farm" "pm_no_secondary" "pm_tools_disabled" } }
+			create_building={ building="building_livestock_ranch" add_ownership={ building={ type="building_manor_house" country="c:SKR" levels=2 region="STATE_TTX_SEOBUKGYE" } } reserves=1 activate_production_methods={ "pm_sheep_farms" "pm_standard_fences" "pm_unrefrigerated" "pm_slaughterhouses" } }
+			create_building={ building="building_railway" add_ownership={ building={ type="building_financial_district" country="c:SKR" levels=2 region="STATE_TTX_SEOBUKGYE" } } reserves=1 activate_production_methods={ "pm_early_trains" "pm_wooden_passenger_carriages" } }
 		}
 	}
 	s:STATE_TTX_SAKBANGGYE={
-		region_state:KOR={
-			create_building={ building="building_government_administration" add_ownership={ country={ country="c:KOR" levels=2 } } reserves=1 activate_production_methods={ "pm_professional_bureaucrats" "pm_religious_bureaucrats" "pm_vertical_filing_cabinets" } }
-			create_building={ building="building_port" add_ownership={ country={ country="c:KOR" levels=1 } } reserves=1 activate_production_methods={ "pm_basic_port" } }
-			create_building={ building="building_iron_mine" add_ownership={ building={ type="building_iron_mine" country="c:KOR" levels=5 region="STATE_TTX_SAKBANGGYE" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
-			create_building={ building="building_coal_mine" add_ownership={ building={ type="building_coal_mine" country="c:KOR" levels=4 region="STATE_TTX_SAKBANGGYE" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_coal_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
-			create_building={ building="building_lead_mine" add_ownership={ building={ type="building_lead_mine" country="c:KOR" levels=1 region="STATE_TTX_SAKBANGGYE" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_lead_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
-			create_building={ building="building_logging_camp" add_ownership={ building={ type="building_logging_camp" country="c:KOR" levels=8 region="STATE_TTX_SAKBANGGYE" } } reserves=1 activate_production_methods={ "pm_saw_mills" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" } }
-			create_building={ building="building_rice_farm" add_ownership={ building={ type="building_manor_house" country="c:KOR" levels=2 region="STATE_TTX_SAKBANGGYE" } } reserves=1 activate_production_methods={ "pm_simple_farming_building_rice_farm" "pm_no_secondary" "pm_tools_disabled" } }
-			create_building={ building="building_livestock_ranch" add_ownership={ building={ type="building_manor_house" country="c:KOR" levels=1 region="STATE_TTX_SAKBANGGYE" } } reserves=1 activate_production_methods={ "pm_sheep_farms" "pm_standard_fences" "pm_unrefrigerated" "pm_slaughterhouses" } }
-			create_building={ building="building_railway" add_ownership={ building={ type="building_financial_district" country="c:KOR" levels=1 region="STATE_TTX_SAKBANGGYE" } } reserves=1 activate_production_methods={ "pm_early_trains" "pm_wooden_passenger_carriages" } }
+		region_state:SKR={
+			create_building={ building="building_government_administration" add_ownership={ country={ country="c:SKR" levels=2 } } reserves=1 activate_production_methods={ "pm_professional_bureaucrats" "pm_religious_bureaucrats" "pm_vertical_filing_cabinets" } }
+			create_building={ building="building_port" add_ownership={ country={ country="c:SKR" levels=1 } } reserves=1 activate_production_methods={ "pm_basic_port" } }
+			create_building={ building="building_iron_mine" add_ownership={ building={ type="building_iron_mine" country="c:SKR" levels=5 region="STATE_TTX_SAKBANGGYE" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
+			create_building={ building="building_coal_mine" add_ownership={ building={ type="building_coal_mine" country="c:SKR" levels=4 region="STATE_TTX_SAKBANGGYE" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_coal_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
+			create_building={ building="building_lead_mine" add_ownership={ building={ type="building_lead_mine" country="c:SKR" levels=1 region="STATE_TTX_SAKBANGGYE" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_lead_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
+			create_building={ building="building_logging_camp" add_ownership={ building={ type="building_logging_camp" country="c:SKR" levels=8 region="STATE_TTX_SAKBANGGYE" } } reserves=1 activate_production_methods={ "pm_saw_mills" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" } }
+			create_building={ building="building_rice_farm" add_ownership={ building={ type="building_manor_house" country="c:SKR" levels=2 region="STATE_TTX_SAKBANGGYE" } } reserves=1 activate_production_methods={ "pm_simple_farming_building_rice_farm" "pm_no_secondary" "pm_tools_disabled" } }
+			create_building={ building="building_livestock_ranch" add_ownership={ building={ type="building_manor_house" country="c:SKR" levels=1 region="STATE_TTX_SAKBANGGYE" } } reserves=1 activate_production_methods={ "pm_sheep_farms" "pm_standard_fences" "pm_unrefrigerated" "pm_slaughterhouses" } }
+			create_building={ building="building_railway" add_ownership={ building={ type="building_financial_district" country="c:SKR" levels=1 region="STATE_TTX_SAKBANGGYE" } } reserves=1 activate_production_methods={ "pm_early_trains" "pm_wooden_passenger_carriages" } }
 		}
 	}
 
 	s:STATE_TTX_CHAEKSEONGJU={
-		region_state:GOG={
-			create_building={ building="building_government_administration" add_ownership={ country={ country="c:GOG" levels=1 } } reserves=1 activate_production_methods={ "pm_horizontal_drawer_cabinets" "pm_hereditary_bureaucrats" "pm_religious_bureaucrats" } }
-			create_building={ building="building_port" add_ownership={ country={ country="c:GOG" levels=1 } } reserves=1 activate_production_methods={ "pm_basic_port" } }
-			create_building={ building="building_fishing_wharf" add_ownership={ building={ type="building_fishing_wharf" country="c:GOG" levels=1 region="STATE_TTX_CHAEKSEONGJU" } } reserves=1 activate_production_methods={ "pm_unrefrigerated" "pm_fishing_trawlers" } }
-			create_building={ building="building_logging_camp" add_ownership={ building={ type="building_logging_camp" country="c:GOG" levels=2 region="STATE_TTX_CHAEKSEONGJU" } } reserves=1 activate_production_methods={ "pm_saw_mills" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" } }
-			create_building={ building="building_iron_mine" add_ownership={ building={ type="building_iron_mine" country="c:GOG" levels=1 region="STATE_TTX_CHAEKSEONGJU" } } reserves=1 activate_production_methods={ "pm_picks_and_shovels_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
-			create_building={ building="building_barrack" add_ownership={ country={ country="c:GOG" levels=8 } } reserves=1 activate_production_methods={ "pm_no_organization" } }
+		region_state:NKR={
+			create_building={ building="building_government_administration" add_ownership={ country={ country="c:NKR" levels=1 } } reserves=1 activate_production_methods={ "pm_horizontal_drawer_cabinets" "pm_hereditary_bureaucrats" "pm_religious_bureaucrats" } }
+			create_building={ building="building_port" add_ownership={ country={ country="c:NKR" levels=1 } } reserves=1 activate_production_methods={ "pm_basic_port" } }
+			create_building={ building="building_fishing_wharf" add_ownership={ building={ type="building_fishing_wharf" country="c:NKR" levels=1 region="STATE_TTX_CHAEKSEONGJU" } } reserves=1 activate_production_methods={ "pm_unrefrigerated" "pm_fishing_trawlers" } }
+			create_building={ building="building_logging_camp" add_ownership={ building={ type="building_logging_camp" country="c:NKR" levels=2 region="STATE_TTX_CHAEKSEONGJU" } } reserves=1 activate_production_methods={ "pm_saw_mills" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" } }
+			create_building={ building="building_iron_mine" add_ownership={ building={ type="building_iron_mine" country="c:NKR" levels=1 region="STATE_TTX_CHAEKSEONGJU" } } reserves=1 activate_production_methods={ "pm_picks_and_shovels_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
+			create_building={ building="building_barrack" add_ownership={ country={ country="c:NKR" levels=8 } } reserves=1 activate_production_methods={ "pm_no_organization" } }
 		}
 	}
 	s:STATE_TTX_GWANNAE={
-		region_state:KOR={
-			create_building={ building="building_government_administration" add_ownership={ country={ country="c:KOR" levels=6 } } reserves=1 activate_production_methods={ "pm_professional_bureaucrats" "pm_religious_bureaucrats" "pm_vertical_filing_cabinets" } }
-			create_building={ building="building_construction_sector" add_ownership={ country={ country="c:KOR" levels=2 } } reserves=1 activate_production_methods={ "pm_iron_frame_buildings" } }
-			create_building={ building="building_university" add_ownership={ country={ country="c:KOR" levels=1 } } reserves=1 activate_production_methods={ "pm_scholastic_education" "pm_religious_academia" } }
-			create_building={ building="building_port" add_ownership={ country={ country="c:KOR" levels=1 } } reserves=1 activate_production_methods={ "pm_basic_port" } }
-			create_building={ building="building_tooling_workshop" add_ownership={ building={ type="building_tooling_workshop" country="c:KOR" levels=3 region="STATE_TTX_GWANNAE" } building={ type="building_financial_district" country="c:KOR" levels=3 region="STATE_TTX_GWANNAE" } } reserves=1 activate_production_methods={ "pm_pig_iron" "pm_automation_disabled" } }
-			create_building={ building="building_arms_industry" add_ownership={ country={ country="c:KOR" levels=6 } } reserves=1 activate_production_methods={ "pm_muskets" "pm_automation_disabled" } }
-			create_building={ building="building_artillery_foundry" add_ownership={ country={ country="c:KOR" levels=2 } } reserves=1 activate_production_methods={ "pm_cannons" "pm_automation_disabled" } }
-			create_building={ building="building_munition_plant" add_ownership={ country={ country="c:KOR" levels=3 } } reserves=1 activate_production_methods={ "pm_percussion_caps" "pm_automation_disabled" } }
-			create_building={ building="building_steel_mill" add_ownership={ building={ type="building_financial_district" country="c:KOR" levels=2 region="STATE_TTX_GWANNAE" } } reserves=1 activate_production_methods={ "pm_blister_steel_process" "pm_automation_disabled" } }
-			create_building={ building="building_motor_industry" add_ownership={ building={ type="building_financial_district" country="c:KOR" levels=1 region="STATE_TTX_GWANNAE" } } reserves=1 activate_production_methods={ "pm_steam_engines" "pm_automation_disabled" } }
-			create_building={ building="building_iron_mine" add_ownership={ building={ type="building_iron_mine" country="c:KOR" levels=3 region="STATE_TTX_GWANNAE" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
-			create_building={ building="building_coal_mine" add_ownership={ building={ type="building_coal_mine" country="c:KOR" levels=4 region="STATE_TTX_GWANNAE" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_coal_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
-			create_building={ building="building_lead_mine" add_ownership={ building={ type="building_lead_mine" country="c:KOR" levels=1 region="STATE_TTX_GWANNAE" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_lead_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
-			create_building={ building="building_rice_farm" add_ownership={ building={ type="building_manor_house" country="c:KOR" levels=4 region="STATE_TTX_GWANNAE" } } reserves=1 activate_production_methods={ "pm_simple_farming_building_rice_farm" "pm_no_secondary" "pm_tools_disabled" } }
-			create_building={ building="building_tobacco_plantation" add_ownership={ building={ type="building_manor_house" country="c:KOR" levels=1 region="STATE_TTX_GWANNAE" } } reserves=1 activate_production_methods={ "default_building_tobacco_plantation" "pm_road_carts" } }
-			create_building={ building="building_railway" add_ownership={ building={ type="building_financial_district" country="c:KOR" levels=2 region="STATE_TTX_GWANNAE" } } reserves=1 activate_production_methods={ "pm_early_trains" "pm_wooden_passenger_carriages" } }
+		region_state:SKR={
+			create_building={ building="building_government_administration" add_ownership={ country={ country="c:SKR" levels=6 } } reserves=1 activate_production_methods={ "pm_professional_bureaucrats" "pm_religious_bureaucrats" "pm_vertical_filing_cabinets" } }
+			create_building={ building="building_construction_sector" add_ownership={ country={ country="c:SKR" levels=2 } } reserves=1 activate_production_methods={ "pm_iron_frame_buildings" } }
+			create_building={ building="building_university" add_ownership={ country={ country="c:SKR" levels=1 } } reserves=1 activate_production_methods={ "pm_scholastic_education" "pm_religious_academia" } }
+			create_building={ building="building_port" add_ownership={ country={ country="c:SKR" levels=1 } } reserves=1 activate_production_methods={ "pm_basic_port" } }
+			create_building={ building="building_tooling_workshop" add_ownership={ building={ type="building_tooling_workshop" country="c:SKR" levels=3 region="STATE_TTX_GWANNAE" } building={ type="building_financial_district" country="c:SKR" levels=3 region="STATE_TTX_GWANNAE" } } reserves=1 activate_production_methods={ "pm_pig_iron" "pm_automation_disabled" } }
+			create_building={ building="building_arms_industry" add_ownership={ country={ country="c:SKR" levels=6 } } reserves=1 activate_production_methods={ "pm_muskets" "pm_automation_disabled" } }
+			create_building={ building="building_artillery_foundry" add_ownership={ country={ country="c:SKR" levels=2 } } reserves=1 activate_production_methods={ "pm_cannons" "pm_automation_disabled" } }
+			create_building={ building="building_munition_plant" add_ownership={ country={ country="c:SKR" levels=3 } } reserves=1 activate_production_methods={ "pm_percussion_caps" "pm_automation_disabled" } }
+			create_building={ building="building_steel_mill" add_ownership={ building={ type="building_financial_district" country="c:SKR" levels=2 region="STATE_TTX_GWANNAE" } } reserves=1 activate_production_methods={ "pm_blister_steel_process" "pm_automation_disabled" } }
+			create_building={ building="building_motor_industry" add_ownership={ building={ type="building_financial_district" country="c:SKR" levels=1 region="STATE_TTX_GWANNAE" } } reserves=1 activate_production_methods={ "pm_steam_engines" "pm_automation_disabled" } }
+			create_building={ building="building_iron_mine" add_ownership={ building={ type="building_iron_mine" country="c:SKR" levels=3 region="STATE_TTX_GWANNAE" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
+			create_building={ building="building_coal_mine" add_ownership={ building={ type="building_coal_mine" country="c:SKR" levels=4 region="STATE_TTX_GWANNAE" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_coal_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
+			create_building={ building="building_lead_mine" add_ownership={ building={ type="building_lead_mine" country="c:SKR" levels=1 region="STATE_TTX_GWANNAE" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_lead_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
+			create_building={ building="building_rice_farm" add_ownership={ building={ type="building_manor_house" country="c:SKR" levels=4 region="STATE_TTX_GWANNAE" } } reserves=1 activate_production_methods={ "pm_simple_farming_building_rice_farm" "pm_no_secondary" "pm_tools_disabled" } }
+			create_building={ building="building_tobacco_plantation" add_ownership={ building={ type="building_manor_house" country="c:SKR" levels=1 region="STATE_TTX_GWANNAE" } } reserves=1 activate_production_methods={ "default_building_tobacco_plantation" "pm_road_carts" } }
+			create_building={ building="building_railway" add_ownership={ building={ type="building_financial_district" country="c:SKR" levels=2 region="STATE_TTX_GWANNAE" } } reserves=1 activate_production_methods={ "pm_early_trains" "pm_wooden_passenger_carriages" } }
 		}
 	}
 	s:STATE_TTX_MYEONGJU={
-		region_state:KOR={
-			create_building={ building="building_port" add_ownership={ country={ country="c:KOR" levels=1 } } reserves=1 activate_production_methods={ "pm_basic_port" } }
-			create_building={ building="building_iron_mine" add_ownership={ building={ type="building_iron_mine" country="c:KOR" levels=2 region="STATE_TTX_MYEONGJU" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
-			create_building={ building="building_coal_mine" add_ownership={ building={ type="building_coal_mine" country="c:KOR" levels=2 region="STATE_TTX_MYEONGJU" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_coal_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
-			create_building={ building="building_logging_camp" add_ownership={ building={ type="building_logging_camp" country="c:KOR" levels=6 region="STATE_TTX_MYEONGJU" } } reserves=1 activate_production_methods={ "pm_saw_mills" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" } }
-			create_building={ building="building_fishing_wharf" add_ownership={ building={ type="building_fishing_wharf" country="c:KOR" levels=1 region="STATE_TTX_MYEONGJU" } } reserves=1 activate_production_methods={ "pm_fishing_trawlers" "pm_unrefrigerated" } }
-			create_building={ building="building_rice_farm" add_ownership={ building={ type="building_manor_house" country="c:KOR" levels=2 region="STATE_TTX_MYEONGJU" } } reserves=1 activate_production_methods={ "pm_simple_farming_building_rice_farm" "pm_no_secondary" "pm_tools_disabled" } }
-			create_building={ building="building_railway" add_ownership={ building={ type="building_financial_district" country="c:KOR" levels=1 region="STATE_TTX_MYEONGJU" } } reserves=1 activate_production_methods={ "pm_early_trains" "pm_wooden_passenger_carriages" } }
+		region_state:SKR={
+			create_building={ building="building_port" add_ownership={ country={ country="c:SKR" levels=1 } } reserves=1 activate_production_methods={ "pm_basic_port" } }
+			create_building={ building="building_iron_mine" add_ownership={ building={ type="building_iron_mine" country="c:SKR" levels=2 region="STATE_TTX_MYEONGJU" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
+			create_building={ building="building_coal_mine" add_ownership={ building={ type="building_coal_mine" country="c:SKR" levels=2 region="STATE_TTX_MYEONGJU" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_coal_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
+			create_building={ building="building_logging_camp" add_ownership={ building={ type="building_logging_camp" country="c:SKR" levels=6 region="STATE_TTX_MYEONGJU" } } reserves=1 activate_production_methods={ "pm_saw_mills" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" } }
+			create_building={ building="building_fishing_wharf" add_ownership={ building={ type="building_fishing_wharf" country="c:SKR" levels=1 region="STATE_TTX_MYEONGJU" } } reserves=1 activate_production_methods={ "pm_fishing_trawlers" "pm_unrefrigerated" } }
+			create_building={ building="building_rice_farm" add_ownership={ building={ type="building_manor_house" country="c:SKR" levels=2 region="STATE_TTX_MYEONGJU" } } reserves=1 activate_production_methods={ "pm_simple_farming_building_rice_farm" "pm_no_secondary" "pm_tools_disabled" } }
+			create_building={ building="building_railway" add_ownership={ building={ type="building_financial_district" country="c:SKR" levels=1 region="STATE_TTX_MYEONGJU" } } reserves=1 activate_production_methods={ "pm_early_trains" "pm_wooden_passenger_carriages" } }
 		}
 	}
 	s:STATE_TTX_HANSAN={
-		region_state:KOR={
-			create_building={ building="building_government_administration" add_ownership={ country={ country="c:KOR" levels=2 } } reserves=1 activate_production_methods={ "pm_professional_bureaucrats" "pm_religious_bureaucrats" "pm_vertical_filing_cabinets" } }
-			create_building={ building="building_textile_mill" add_ownership={ building={ type="building_textile_mill" country="c:KOR" levels=2 region="STATE_TTX_HANSAN" } building={ type="building_financial_district" country="c:KOR" levels=2 region="STATE_TTX_HANSAN" } } reserves=1 activate_production_methods={ "pm_dye_workshops" "pm_traditional_looms" "pm_craftsman_sewing" } }
-			create_building={ building="building_food_industry" add_ownership={ building={ type="building_food_industry" country="c:KOR" levels=1 region="STATE_TTX_HANSAN" } building={ type="building_financial_district" country="c:KOR" levels=1 region="STATE_TTX_HANSAN" } } reserves=1 activate_production_methods={ "pm_pot_stills" "pm_disabled_canning" "pm_sweeteners" "pm_manual_dough_processing" } }
-			create_building={ building="building_rice_farm" add_ownership={ building={ type="building_manor_house" country="c:KOR" levels=4 region="STATE_TTX_HANSAN" } } reserves=1 activate_production_methods={ "pm_simple_farming_building_rice_farm" "pm_no_secondary" "pm_tools_disabled" } }
-			create_building={ building="building_silk_plantation" add_ownership={ building={ type="building_manor_house" country="c:KOR" levels=3 region="STATE_TTX_HANSAN" } } reserves=1 activate_production_methods={ "default_building_silk_plantation" "pm_road_carts" } }
-			create_building={ building="building_tobacco_plantation" add_ownership={ building={ type="building_manor_house" country="c:KOR" levels=2 region="STATE_TTX_HANSAN" } } reserves=1 activate_production_methods={ "default_building_tobacco_plantation" "pm_road_carts" } }
-			create_building={ building="building_tea_plantation" add_ownership={ building={ type="building_manor_house" country="c:KOR" levels=4 region="STATE_TTX_HANSAN" } } reserves=1 activate_production_methods={ "default_building_tea_plantation" "pm_road_carts" } }
-			create_building={ building="building_railway" add_ownership={ building={ type="building_financial_district" country="c:KOR" levels=1 region="STATE_TTX_HANSAN" } } reserves=1 activate_production_methods={ "pm_early_trains" "pm_wooden_passenger_carriages" } }
+		region_state:SKR={
+			create_building={ building="building_government_administration" add_ownership={ country={ country="c:SKR" levels=2 } } reserves=1 activate_production_methods={ "pm_professional_bureaucrats" "pm_religious_bureaucrats" "pm_vertical_filing_cabinets" } }
+			create_building={ building="building_textile_mill" add_ownership={ building={ type="building_textile_mill" country="c:SKR" levels=2 region="STATE_TTX_HANSAN" } building={ type="building_financial_district" country="c:SKR" levels=2 region="STATE_TTX_HANSAN" } } reserves=1 activate_production_methods={ "pm_dye_workshops" "pm_traditional_looms" "pm_craftsman_sewing" } }
+			create_building={ building="building_food_industry" add_ownership={ building={ type="building_food_industry" country="c:SKR" levels=1 region="STATE_TTX_HANSAN" } building={ type="building_financial_district" country="c:SKR" levels=1 region="STATE_TTX_HANSAN" } } reserves=1 activate_production_methods={ "pm_pot_stills" "pm_disabled_canning" "pm_sweeteners" "pm_manual_dough_processing" } }
+			create_building={ building="building_rice_farm" add_ownership={ building={ type="building_manor_house" country="c:SKR" levels=4 region="STATE_TTX_HANSAN" } } reserves=1 activate_production_methods={ "pm_simple_farming_building_rice_farm" "pm_no_secondary" "pm_tools_disabled" } }
+			create_building={ building="building_silk_plantation" add_ownership={ building={ type="building_manor_house" country="c:SKR" levels=3 region="STATE_TTX_HANSAN" } } reserves=1 activate_production_methods={ "default_building_silk_plantation" "pm_road_carts" } }
+			create_building={ building="building_tobacco_plantation" add_ownership={ building={ type="building_manor_house" country="c:SKR" levels=2 region="STATE_TTX_HANSAN" } } reserves=1 activate_production_methods={ "default_building_tobacco_plantation" "pm_road_carts" } }
+			create_building={ building="building_tea_plantation" add_ownership={ building={ type="building_manor_house" country="c:SKR" levels=4 region="STATE_TTX_HANSAN" } } reserves=1 activate_production_methods={ "default_building_tea_plantation" "pm_road_carts" } }
+			create_building={ building="building_railway" add_ownership={ building={ type="building_financial_district" country="c:SKR" levels=1 region="STATE_TTX_HANSAN" } } reserves=1 activate_production_methods={ "pm_early_trains" "pm_wooden_passenger_carriages" } }
 		}
 	}
 	s:STATE_TTX_HAEYANG={
-		region_state:KOR={
-			create_building={ building="building_government_administration" add_ownership={ country={ country="c:KOR" levels=3 } } reserves=1 activate_production_methods={ "pm_professional_bureaucrats" "pm_religious_bureaucrats" "pm_vertical_filing_cabinets" } }
-			create_building={ building="building_port" add_ownership={ country={ country="c:KOR" levels=2 } } reserves=1 activate_production_methods={ "pm_basic_port" } }
-			create_building={ building="building_textile_mill" add_ownership={ building={ type="building_textile_mill" country="c:KOR" levels=2 region="STATE_TTX_HAEYANG" } building={ type="building_financial_district" country="c:KOR" levels=2 region="STATE_TTX_HAEYANG" } } reserves=1 activate_production_methods={ "pm_dye_workshops" "pm_traditional_looms" "pm_craftsman_sewing" } }
-			create_building={ building="building_food_industry" add_ownership={ building={ type="building_food_industry" country="c:KOR" levels=2 region="STATE_TTX_HAEYANG" } building={ type="building_financial_district" country="c:KOR" levels=1 region="STATE_TTX_HAEYANG" } } reserves=1 activate_production_methods={ "pm_pot_stills" "pm_disabled_canning" "pm_sweeteners" "pm_manual_dough_processing" } }
-			create_building={ building="building_coal_mine" add_ownership={ building={ type="building_coal_mine" country="c:KOR" levels=2 region="STATE_TTX_HAEYANG" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_coal_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
-			create_building={ building="building_sulfur_mine" add_ownership={ building={ type="building_sulfur_mine" country="c:KOR" levels=5 region="STATE_TTX_HAEYANG" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_sulfur_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
-			create_building={ building="building_logging_camp" add_ownership={ building={ type="building_logging_camp" country="c:KOR" levels=5 region="STATE_TTX_HAEYANG" } } reserves=1 activate_production_methods={ "pm_saw_mills" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" } }
-			create_building={ building="building_fishing_wharf" add_ownership={ building={ type="building_fishing_wharf" country="c:KOR" levels=4 region="STATE_TTX_HAEYANG" } } reserves=1 activate_production_methods={ "pm_fishing_trawlers" "pm_unrefrigerated" } }
-			create_building={ building="building_rice_farm" add_ownership={ building={ type="building_manor_house" country="c:KOR" levels=5 region="STATE_TTX_HAEYANG" } } reserves=1 activate_production_methods={ "pm_soil_enriching_farming_building_rice_farm" "pm_fig_orchards_building_rice_farm" "pm_tools_building_rice_farm" } }
-			create_building={ building="building_silk_plantation" add_ownership={ building={ type="building_manor_house" country="c:KOR" levels=4 region="STATE_TTX_HAEYANG" } } reserves=1 activate_production_methods={ "default_building_silk_plantation" "pm_road_carts" } }
-			create_building={ building="building_tea_plantation" add_ownership={ building={ type="building_manor_house" country="c:KOR" levels=8 region="STATE_TTX_HAEYANG" } } reserves=1 activate_production_methods={ "default_building_tea_plantation" "pm_road_carts" } }
-			create_building={ building="building_railway" add_ownership={ building={ type="building_financial_district" country="c:KOR" levels=1 region="STATE_TTX_HAEYANG" } } reserves=1 activate_production_methods={ "pm_early_trains" "pm_wooden_passenger_carriages" } }
+		region_state:SKR={
+			create_building={ building="building_government_administration" add_ownership={ country={ country="c:SKR" levels=3 } } reserves=1 activate_production_methods={ "pm_professional_bureaucrats" "pm_religious_bureaucrats" "pm_vertical_filing_cabinets" } }
+			create_building={ building="building_port" add_ownership={ country={ country="c:SKR" levels=2 } } reserves=1 activate_production_methods={ "pm_basic_port" } }
+			create_building={ building="building_textile_mill" add_ownership={ building={ type="building_textile_mill" country="c:SKR" levels=2 region="STATE_TTX_HAEYANG" } building={ type="building_financial_district" country="c:SKR" levels=2 region="STATE_TTX_HAEYANG" } } reserves=1 activate_production_methods={ "pm_dye_workshops" "pm_traditional_looms" "pm_craftsman_sewing" } }
+			create_building={ building="building_food_industry" add_ownership={ building={ type="building_food_industry" country="c:SKR" levels=2 region="STATE_TTX_HAEYANG" } building={ type="building_financial_district" country="c:SKR" levels=1 region="STATE_TTX_HAEYANG" } } reserves=1 activate_production_methods={ "pm_pot_stills" "pm_disabled_canning" "pm_sweeteners" "pm_manual_dough_processing" } }
+			create_building={ building="building_coal_mine" add_ownership={ building={ type="building_coal_mine" country="c:SKR" levels=2 region="STATE_TTX_HAEYANG" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_coal_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
+			create_building={ building="building_sulfur_mine" add_ownership={ building={ type="building_sulfur_mine" country="c:SKR" levels=5 region="STATE_TTX_HAEYANG" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_sulfur_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
+			create_building={ building="building_logging_camp" add_ownership={ building={ type="building_logging_camp" country="c:SKR" levels=5 region="STATE_TTX_HAEYANG" } } reserves=1 activate_production_methods={ "pm_saw_mills" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" } }
+			create_building={ building="building_fishing_wharf" add_ownership={ building={ type="building_fishing_wharf" country="c:SKR" levels=4 region="STATE_TTX_HAEYANG" } } reserves=1 activate_production_methods={ "pm_fishing_trawlers" "pm_unrefrigerated" } }
+			create_building={ building="building_rice_farm" add_ownership={ building={ type="building_manor_house" country="c:SKR" levels=5 region="STATE_TTX_HAEYANG" } } reserves=1 activate_production_methods={ "pm_soil_enriching_farming_building_rice_farm" "pm_fig_orchards_building_rice_farm" "pm_tools_building_rice_farm" } }
+			create_building={ building="building_silk_plantation" add_ownership={ building={ type="building_manor_house" country="c:SKR" levels=4 region="STATE_TTX_HAEYANG" } } reserves=1 activate_production_methods={ "default_building_silk_plantation" "pm_road_carts" } }
+			create_building={ building="building_tea_plantation" add_ownership={ building={ type="building_manor_house" country="c:SKR" levels=8 region="STATE_TTX_HAEYANG" } } reserves=1 activate_production_methods={ "default_building_tea_plantation" "pm_road_carts" } }
+			create_building={ building="building_railway" add_ownership={ building={ type="building_financial_district" country="c:SKR" levels=1 region="STATE_TTX_HAEYANG" } } reserves=1 activate_production_methods={ "pm_early_trains" "pm_wooden_passenger_carriages" } }
 		}
 	}
 	s:STATE_TTX_SANNAM={
-		region_state:KOR={
-			create_building={ building="building_government_administration" add_ownership={ country={ country="c:KOR" levels=4 } } reserves=1 activate_production_methods={ "pm_professional_bureaucrats" "pm_religious_bureaucrats" "pm_vertical_filing_cabinets" } }
-			create_building={ building="building_construction_sector" add_ownership={ country={ country="c:KOR" levels=1 } } reserves=1 activate_production_methods={ "pm_iron_frame_buildings" } }
-			create_building={ building="building_port" add_ownership={ country={ country="c:KOR" levels=5 } } reserves=1 activate_production_methods={ "pm_basic_port" } }
-			create_building={ building="building_naval_administration" add_ownership={ country={ country="c:KOR" levels=54 } } reserves=1 activate_production_methods={ "pm_simple_sailor_recruitment" } }
-			create_building={ building="building_shipyard" add_ownership={ building={ type="building_shipyard" country="c:KOR" levels=7 region="STATE_TTX_SANNAM" } } reserves=1 activate_production_methods={ "pm_basic_shipbuilding" } }
-			create_building={ building="building_trade_center" add_ownership={ building={ type="building_financial_district" country="c:KOR" levels=3 region="STATE_TTX_SANNAM" } } reserves=1 activate_production_methods={ "pm_trade_center_trade_quantity_normal" } }
-			create_building={ building="building_tooling_workshop" add_ownership={ building={ type="building_tooling_workshop" country="c:KOR" levels=1 region="STATE_TTX_SANNAM" } building={ type="building_financial_district" country="c:KOR" levels=2 region="STATE_TTX_SANNAM" } } reserves=1 activate_production_methods={ "pm_pig_iron" "pm_automation_disabled" } }
-			create_building={ building="building_iron_mine" add_ownership={ building={ type="building_iron_mine" country="c:KOR" levels=1 region="STATE_TTX_SANNAM" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
-			create_building={ building="building_coal_mine" add_ownership={ building={ type="building_coal_mine" country="c:KOR" levels=3 region="STATE_TTX_SANNAM" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_coal_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
-			create_building={ building="building_fishing_wharf" add_ownership={ building={ type="building_fishing_wharf" country="c:KOR" levels=5 region="STATE_TTX_SANNAM" } } reserves=1 activate_production_methods={ "pm_fishing_trawlers" "pm_unrefrigerated" } }
-			create_building={ building="building_rice_farm" add_ownership={ building={ type="building_manor_house" country="c:KOR" levels=3 region="STATE_TTX_SANNAM" } } reserves=1 activate_production_methods={ "pm_simple_farming_building_rice_farm" "pm_no_secondary" "pm_tools_disabled" } }
-			create_building={ building="building_silk_plantation" add_ownership={ building={ type="building_manor_house" country="c:KOR" levels=2 region="STATE_TTX_SANNAM" } } reserves=1 activate_production_methods={ "default_building_silk_plantation" "pm_road_carts" } }
-			create_building={ building="building_tobacco_plantation" add_ownership={ building={ type="building_manor_house" country="c:KOR" levels=2 region="STATE_TTX_SANNAM" } } reserves=1 activate_production_methods={ "default_building_tobacco_plantation" "pm_road_carts" } }
-			create_building={ building="building_railway" add_ownership={ building={ type="building_financial_district" country="c:KOR" levels=1 region="STATE_TTX_SANNAM" } } reserves=1 activate_production_methods={ "pm_early_trains" "pm_wooden_passenger_carriages" } }
+		region_state:SKR={
+			create_building={ building="building_government_administration" add_ownership={ country={ country="c:SKR" levels=4 } } reserves=1 activate_production_methods={ "pm_professional_bureaucrats" "pm_religious_bureaucrats" "pm_vertical_filing_cabinets" } }
+			create_building={ building="building_construction_sector" add_ownership={ country={ country="c:SKR" levels=1 } } reserves=1 activate_production_methods={ "pm_iron_frame_buildings" } }
+			create_building={ building="building_port" add_ownership={ country={ country="c:SKR" levels=5 } } reserves=1 activate_production_methods={ "pm_basic_port" } }
+			create_building={ building="building_naval_administration" add_ownership={ country={ country="c:SKR" levels=54 } } reserves=1 activate_production_methods={ "pm_simple_sailor_recruitment" } }
+			create_building={ building="building_shipyard" add_ownership={ building={ type="building_shipyard" country="c:SKR" levels=7 region="STATE_TTX_SANNAM" } } reserves=1 activate_production_methods={ "pm_basic_shipbuilding" } }
+			create_building={ building="building_trade_center" add_ownership={ building={ type="building_financial_district" country="c:SKR" levels=3 region="STATE_TTX_SANNAM" } } reserves=1 activate_production_methods={ "pm_trade_center_trade_quantity_normal" } }
+			create_building={ building="building_tooling_workshop" add_ownership={ building={ type="building_tooling_workshop" country="c:SKR" levels=1 region="STATE_TTX_SANNAM" } building={ type="building_financial_district" country="c:SKR" levels=2 region="STATE_TTX_SANNAM" } } reserves=1 activate_production_methods={ "pm_pig_iron" "pm_automation_disabled" } }
+			create_building={ building="building_iron_mine" add_ownership={ building={ type="building_iron_mine" country="c:SKR" levels=1 region="STATE_TTX_SANNAM" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
+			create_building={ building="building_coal_mine" add_ownership={ building={ type="building_coal_mine" country="c:SKR" levels=3 region="STATE_TTX_SANNAM" } } reserves=1 activate_production_methods={ "pm_atmospheric_engine_pump_building_coal_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
+			create_building={ building="building_fishing_wharf" add_ownership={ building={ type="building_fishing_wharf" country="c:SKR" levels=5 region="STATE_TTX_SANNAM" } } reserves=1 activate_production_methods={ "pm_fishing_trawlers" "pm_unrefrigerated" } }
+			create_building={ building="building_rice_farm" add_ownership={ building={ type="building_manor_house" country="c:SKR" levels=3 region="STATE_TTX_SANNAM" } } reserves=1 activate_production_methods={ "pm_simple_farming_building_rice_farm" "pm_no_secondary" "pm_tools_disabled" } }
+			create_building={ building="building_silk_plantation" add_ownership={ building={ type="building_manor_house" country="c:SKR" levels=2 region="STATE_TTX_SANNAM" } } reserves=1 activate_production_methods={ "default_building_silk_plantation" "pm_road_carts" } }
+			create_building={ building="building_tobacco_plantation" add_ownership={ building={ type="building_manor_house" country="c:SKR" levels=2 region="STATE_TTX_SANNAM" } } reserves=1 activate_production_methods={ "default_building_tobacco_plantation" "pm_road_carts" } }
+			create_building={ building="building_railway" add_ownership={ building={ type="building_financial_district" country="c:SKR" levels=1 region="STATE_TTX_SANNAM" } } reserves=1 activate_production_methods={ "pm_early_trains" "pm_wooden_passenger_carriages" } }
 		}
 	}
 	s:STATE_TTX_JEJU={
-		region_state:KOR={
-			create_building={ building="building_port" add_ownership={ country={ country="c:KOR" levels=2 } } reserves=1 activate_production_methods={ "pm_basic_port" } }
-			create_building={ building="building_naval_administration" add_ownership={ country={ country="c:KOR" levels=8 } } reserves=1 activate_production_methods={ "pm_simple_sailor_recruitment" } }
-			create_building={ building="building_fishing_wharf" add_ownership={ building={ type="building_fishing_wharf" country="c:KOR" levels=2 region="STATE_TTX_JEJU" } } reserves=1 activate_production_methods={ "pm_fishing_trawlers" "pm_unrefrigerated" } }
-			create_building={ building="building_livestock_ranch" add_ownership={ building={ type="building_manor_house" country="c:KOR" levels=1 region="STATE_TTX_JEJU" } } reserves=1 activate_production_methods={ "pm_sheep_farms" "pm_standard_fences" "pm_unrefrigerated" "pm_slaughterhouses" } }
-			create_building={ building="building_railway" add_ownership={ building={ type="building_financial_district" country="c:KOR" levels=1 region="STATE_TTX_JEJU" } } reserves=1 activate_production_methods={ "pm_early_trains" "pm_wooden_passenger_carriages" } }
+		region_state:SKR={
+			create_building={ building="building_port" add_ownership={ country={ country="c:SKR" levels=2 } } reserves=1 activate_production_methods={ "pm_basic_port" } }
+			create_building={ building="building_naval_administration" add_ownership={ country={ country="c:SKR" levels=8 } } reserves=1 activate_production_methods={ "pm_simple_sailor_recruitment" } }
+			create_building={ building="building_fishing_wharf" add_ownership={ building={ type="building_fishing_wharf" country="c:SKR" levels=2 region="STATE_TTX_JEJU" } } reserves=1 activate_production_methods={ "pm_fishing_trawlers" "pm_unrefrigerated" } }
+			create_building={ building="building_livestock_ranch" add_ownership={ building={ type="building_manor_house" country="c:SKR" levels=1 region="STATE_TTX_JEJU" } } reserves=1 activate_production_methods={ "pm_sheep_farms" "pm_standard_fences" "pm_unrefrigerated" "pm_slaughterhouses" } }
+			create_building={ building="building_railway" add_ownership={ building={ type="building_financial_district" country="c:SKR" levels=1 region="STATE_TTX_JEJU" } } reserves=1 activate_production_methods={ "pm_early_trains" "pm_wooden_passenger_carriages" } }
 		}
 	}
 }

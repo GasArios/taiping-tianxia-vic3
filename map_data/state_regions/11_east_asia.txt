@@ -182,30 +182,77 @@ STATE_BEIJING = {
     naval_exit_id = 3138
 }
 
-STATE_SHENGJING = {
-    id = 680
+STATE_TTX_LIAOXI = {
+    id = 9020
     subsistence_building = "building_subsistence_rice_farm"
-    provinces = { "x04FCF3" "x167EE8" "x169772" "x20E6F2" "x311D9E" "x474AF5" "x5C7F26" "x5DC943" "x61D001" "x6707A1" "x68FAEC" "x709001" "x7E008D" "x7F79DA" "x8D1556" "x955331" "x964A4F" "xA202E9" "xB75C7A" "xC7B981" "xCD72A9" "xCEB565" "xCF4570" "xD0B789" "xD7F9BA" "xE01101" "xE05101" "xE7363A" "xE9E896" "xE9FEDB" "xEFCA02" "xF6155A" }
-    traits = { "state_trait_dalian_bay" }
-    city = "xA202E9"
-    port = "x709001"
-    farm = "x474AF5"
-    mine = "xD7F9BA"
-    wood = "xE9FEDB"
-    arable_land = 75
+    provinces = { "xE05101" "x04FCF3" "x6707A1" "x8D1556" "xD7F9BA" "x955331" "x68FAEC" "x20E6F2" "xB75C7A" "xE01101" }
+    city = "xE05101"
+    port = "xE05101"
+    farm = "xD7F9BA"
+    mine = "x8D1556"
+    wood = "x68FAEC"
+    arable_land = 56
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_cotton_plantation" "building_silk_plantation" "building_tobacco_plantation" }
     capped_resources = {
-        building_coal_mine = 97
-        building_lead_mine = 68
-        building_iron_mine = 104
-        building_logging_camp = 12
-        building_fishing_wharf = 3
+        building_coal_mine = 54
+        building_lead_mine = 32
+        building_iron_mine = 51
+        building_logging_camp = 5
+        building_fishing_wharf = 2
     }
     resource = {
         type = "building_oil_rig"
-        undiscovered_amount = 20
+        undiscovered_amount = 11
     }
     naval_exit_id = 3138
+}
+
+STATE_TTX_GUANDONG = {
+    id = 9021
+    subsistence_building = "building_subsistence_rice_farm"
+    provinces = { "x5DC943" "xE9FEDB" "xC7B981" "x964A4F" "xCF4570" "x709001" "x61D001" "xE7363A" "xCEB565" "xF6155A" }
+    traits = { "state_trait_dalian_bay" }
+    city = "x709001"
+    port = "x709001"
+    farm = "xE7363A"
+    mine = "xC7B981"
+    wood = "xF6155A"
+    arable_land = 71
+    arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_cotton_plantation" "building_silk_plantation" "building_tobacco_plantation" }
+    capped_resources = {
+        building_coal_mine = 43
+        building_lead_mine = 24
+        building_iron_mine = 42
+        building_logging_camp = 7
+        building_fishing_wharf = 4
+    }
+    resource = {
+        type = "building_oil_rig"
+        undiscovered_amount = 11
+    }
+    naval_exit_id = 3138
+}
+
+STATE_TTX_LIAODONG = {
+    id = 9022
+    subsistence_building = "building_subsistence_rice_farm"
+    provinces = { "xCD72A9" "x7E008D" "x167EE8" "xE9E896" "x7F79DA" "x311D9E" "xD0B789" "xEFCA02" "xA202E9" "x169772" "x474AF5" "x5C7F26" }
+    city = "x474AF5"
+    farm = "x7E008D"
+    mine = "x169772"
+    wood = "x169772"
+    arable_land = 104
+    arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_cotton_plantation" "building_silk_plantation" "building_tobacco_plantation" }
+    capped_resources = {
+        building_coal_mine = 68
+        building_lead_mine = 35
+        building_iron_mine = 63
+        building_logging_camp = 9
+    }
+    resource = {
+        type = "building_oil_rig"
+        undiscovered_amount = 16
+    }
 }
 
 STATE_OUTER_MANCHURIA = {

@@ -1,0 +1,381 @@
+﻿### South Goryeo character template file ###
+
+SKR_go_jin = {
+	# Taiping Tianxia: Emperor Go Jin, the young restoration monarch rebuilding South Goryeo after the Revolutionary War.
+	first_name = TTX_Go_Jin
+	historical = yes
+	culture = primary_culture
+	role = character_role_ruler
+	birth_date = 1801.1.1
+	interest_group = ig_industrialists
+	ideology = ideology_reformer
+	home_region = STATE_TTX_PYONGYANG
+	traits = {
+		innovative
+		basic_political_operator
+	}
+	trait_generation = { }
+}
+
+SKR_queen_sunwon = {
+	# Queen Sunwon - starting Regent
+	first_name = "Myeonggyeong"
+	last_name = "Kim"
+	historical = yes
+	culture = primary_culture
+	ruler = yes
+	female = yes
+	birth_date = 1789.6.8
+	interest_group = ig_landowners
+	ideology = ideology_moderate
+	home_region = STATE_TTX_NAMGYEONG
+	traits = {
+		experienced_political_operator # Reasonably political powerful as Regent
+	}
+}
+
+SKR_yi_hwan = {
+	# Heonjong of Joseon
+	first_name = "Hwan"
+	last_name = "Yi"
+	historical = yes
+	culture = primary_culture
+	heir = yes
+	birth_date = 1827.9.8
+	dna = dna_king_heonjong
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	home_region = STATE_TTX_NAMGYEONG
+	traits = {
+		trait_child
+		sickly
+	}
+}
+
+SKR_yi_byeon = {
+	# Cheoljong of Joseon
+	first_name = "Byeon"
+	last_name = "Yi"
+	historical = yes
+	culture = primary_culture
+	heir = yes
+	birth_date = 1831.7.25
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	home_region = STATE_TTX_NAMGYEONG
+	traits = {
+		trait_child
+		sickly
+	}
+}
+
+SKR_yi_myongbok = {
+	first_name = Myongbok
+	last_name = Yi
+	historical = yes
+	culture = primary_culture
+	birth_date = 1852.9.8
+	heir = yes
+	interest_group = ig_industrialists
+	ideology = ideology_jingoist_leader
+	home_region = STATE_TTX_NAMGYEONG
+	traits = {
+		basic_political_operator
+		erudite
+	}
+}
+
+### Interest Group Leaders ###
+
+SKR_yi_sang_hwang = {
+	# Yi Sang-Hwang, served as Yeonguijeong (Chief State Councilor) 1833–1834 and 1837–1838
+	first_name = Sang-hwang
+	last_name = Yi
+	historical = yes
+	culture = primary_culture
+	birth_date = 1763.6.1 # Only birth year known
+	ig_leader = yes
+	interest_group = ig_landowners
+	ideology = ideology_traditionalist
+	traits = {
+		experienced_political_operator
+		meticulous
+	}
+}
+
+SKR_gim_jeong_hui = {
+	# Gim Jeong-hui, famous scholar, poet, calligrapher and offical
+	first_name = Jeong-hui
+	last_name = Gim
+	historical = yes
+	culture = primary_culture
+	birth_date = 1786.6.3
+	ig_leader = yes
+	interest_group = ig_intelligentsia
+	ideology = ideology_reformer
+	home_region = STATE_TTX_NAMGYEONG
+	traits = {
+		meticulous
+		romantic
+		basic_diplomat
+	}
+}
+
+SKR_jo_in_young = {
+	# Jo In-young, served as Yeonguijeong (Chief State Councilor) 1841–1844 and in 1850. Armed forces loose fit.
+	first_name = In-young
+	last_name = Jo
+	historical = yes
+	culture = primary_culture
+	birth_date = 1782.5.23 # Only birth year known
+	ig_leader = yes
+	interest_group = ig_armed_forces
+	ideology = ideology_traditionalist
+	traits = {
+		experienced_political_operator
+		cruel
+	}
+}
+
+SKR_im_sang_ok = {
+	# Im Sang-ok, famous trader and poet
+	first_name = Sang-ok
+	last_name = Im
+	historical = yes
+	culture = primary_culture
+	birth_date = 1779.12.12 # Only birth year known
+	ig_leader = yes
+	interest_group = ig_petty_bourgeoisie
+	ideology = ideology_reformer
+	home_region = STATE_TTX_PYONGYANG
+	traits = {
+		charismatic
+		romantic
+		basic_political_operator
+	}
+}
+
+SKR_namgung_ok = {
+	# Namgung Ok
+	is_general = yes
+	first_name = Ok
+	last_name = Namgung
+	historical = yes
+	culture = primary_culture
+	birth_date = 1803.7.8 # Only birth year known
+	interest_group = ig_landowners
+	ideology = ideology_moderate
+	traits = {
+	}
+}
+
+SKR_empress_myeongseong = {
+	first_name = Ja-young
+	last_name = Min
+	historical = yes
+	culture = primary_culture
+	birth_date = 1851.11.17
+	female = yes
+	dna = dna_myeongseong
+	interest_group = ig_industrialists
+	ideology = ideology_moderate
+	home_region = STATE_TTX_NAMGYEONG
+	traits = {
+		experienced_political_operator
+		reserved
+	}
+}
+
+SKR_kim_okgyun = {
+	# Gaehwa reformer
+	historical = no
+	culture = primary_culture
+	heir = no
+	role = general
+	is_agitator = no
+	age = 25
+	#dna = dna_generic_elite
+	#interest_group = ig_landowners
+	ideology = ideology_reformer
+	traits = {
+		experienced_political_operator
+		inspirational_orator
+	}
+}
+
+### Taiping Tianxia Starting Commanders ###
+
+SKR_yeon_gihwan = {
+	# Northern frontier commander, shaped by the defeat and the loss of Liaodong.
+	first_name = TTX_SKR_Yeon_Gihwan
+	historical = yes
+	culture = primary_culture
+	role = general
+	commander_rank = default
+	birth_date = 1782.3.12
+	interest_group = ig_armed_forces
+	ideology = ideology_jingoist_leader
+	home_region = STATE_TTX_SEOBUKGYE
+	traits = {
+		experienced_defensive_strategist
+		mountain_commander
+		brave
+	}
+}
+
+SKR_go_taeho = {
+	# Royalist guard commander responsible for the capital and the restored court.
+	first_name = TTX_SKR_Go_Taeho
+	historical = yes
+	culture = primary_culture
+	role = general
+	commander_rank = default
+	birth_date = 1789.11.4
+	interest_group = ig_armed_forces
+	ideology = ideology_moderate
+	home_region = STATE_TTX_PYONGYANG
+	traits = {
+		stalwart_defender
+		cautious
+		basic_political_operator
+	}
+}
+
+SKR_han_museon = {
+	# Industrial army reformer, close to the new arsenals around Gwannae and Pyongyang.
+	first_name = TTX_SKR_Han_Museon
+	historical = yes
+	culture = primary_culture
+	role = general
+	commander_rank = default
+	birth_date = 1796.5.22
+	interest_group = ig_armed_forces
+	ideology = ideology_reformer
+	home_region = STATE_TTX_GWANNAE
+	traits = {
+		basic_artillery_commander
+		meticulous
+	}
+}
+
+SKR_min_haeryun = {
+	# East Island garrison commander balancing colonial administration and coastal defense.
+	first_name = TTX_SKR_Min_Haeryun
+	historical = yes
+	culture = primary_culture
+	role = general
+	commander_rank = default
+	birth_date = 1792.8.17
+	interest_group = ig_armed_forces
+	ideology = ideology_moderate
+	home_region = STATE_FORMOSA
+	traits = {
+		surveyor
+		cautious
+	}
+}
+
+SKR_jang_sangik = {
+	# Marine commander from the southern naval provinces.
+	first_name = TTX_SKR_Jang_Sangik
+	historical = yes
+	culture = primary_culture
+	role = general
+	commander_rank = default
+	birth_date = 1799.2.9
+	interest_group = ig_armed_forces
+	ideology = ideology_jingoist_leader
+	home_region = STATE_TTX_SANNAM
+	traits = {
+		experienced_offensive_planner
+		brave
+	}
+}
+
+SKR_jang_unhae = {
+	# Commander of the Sannam Grand Fleet, the visible remnant of South Goryeo's maritime age.
+	first_name = TTX_SKR_Jang_Unhae
+	historical = yes
+	culture = primary_culture
+	role = admiral
+	commander_rank = default
+	birth_date = 1787.6.1
+	interest_group = ig_armed_forces
+	ideology = ideology_moderate
+	home_region = STATE_TTX_SANNAM
+	traits = {
+		experienced_naval_commander
+		cautious
+	}
+}
+
+SKR_yi_gyebaek = {
+	# Admiral watching the sea lanes around the East Island Protectorate.
+	first_name = TTX_SKR_Yi_Gyebaek
+	historical = yes
+	culture = primary_culture
+	role = admiral
+	commander_rank = default
+	birth_date = 1795.9.25
+	interest_group = ig_armed_forces
+	ideology = ideology_jingoist_leader
+	home_region = STATE_FORMOSA
+	traits = {
+		basic_naval_commander
+		convoy_raider_commander
+	}
+}
+
+SKR_seo_dongjin = {
+	# West Sea admiral tasked with protecting trade and the capital's approaches.
+	first_name = TTX_SKR_Seo_Dongjin
+	historical = yes
+	culture = primary_culture
+	role = admiral
+	commander_rank = default
+	birth_date = 1793.4.3
+	interest_group = ig_armed_forces
+	ideology = ideology_reformer
+	home_region = STATE_TTX_NAMGYEONG
+	traits = {
+		basic_naval_commander
+		meticulous
+	}
+}
+
+SKR_choe_hangmu = {
+	# Cruiser officer on the New Buyeo station, more explorer than court politician.
+	first_name = TTX_SKR_Choe_Hangmu
+	historical = yes
+	culture = primary_culture
+	role = admiral
+	commander_rank = default
+	birth_date = 1802.12.11
+	interest_group = ig_armed_forces
+	ideology = ideology_moderate
+	home_region = STATE_ALASKA
+	traits = {
+		explorer
+		convoy_raider_commander
+	}
+}
+
+### Agitators ###
+
+SKR_choi_je_woo = {
+	first_name = Je-u
+	last_name = Choe
+	historical = yes
+	culture = cu:korean
+	religion = rel:confucian
+	female = no
+    is_agitator = yes
+	interest_group = ig_rural_folk
+	ideology = ideology_land_reformer
+	home_region = STATE_TTX_SANNAM
+	birth_date = 1824.12.18
+	traits = {
+		inspirational_orator
+		pious
+	}
+}

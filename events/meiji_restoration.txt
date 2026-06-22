@@ -1338,9 +1338,9 @@ meiji.12 = {
 			}
 		}
 		if = {
-			limit = { exists = c:KOR }
+			limit = { exists = c:SKR }
 			change_relations = {
-				country = c:KOR
+				country = c:SKR
 				value = -20
 			}
 		}
@@ -1373,9 +1373,9 @@ meiji.12 = {
 			}
 		}
 		if = {
-			limit = { exists = c:KOR }
+			limit = { exists = c:SKR }
 			change_relations = {
-				country = c:KOR
+				country = c:SKR
 				value = 15
 			}
 		}

@@ -87,6 +87,20 @@ geographic_region_china = {
 	}
 }
 
+geographic_region_manchuria = {
+	short_key = "manchuria"
+
+	state_regions = {
+		STATE_TTX_LIAOXI
+		STATE_TTX_GUANDONG
+		STATE_TTX_LIAODONG
+		STATE_SOUTHERN_MANCHURIA
+		STATE_NORTHERN_MANCHURIA
+		STATE_OUTER_MANCHURIA
+		STATE_AMUR
+	}
+}
+
 geographic_region_greater_khorasan = {
 	short_key = "greater_khorasan"
 
@@ -219,7 +233,9 @@ geographic_region_han_homelands = {
 		STATE_GUANGXI
 		STATE_GUANGDONG
 		STATE_BEIJING
-		STATE_SHENGJING
+		STATE_TTX_LIAOXI
+		STATE_TTX_GUANDONG
+		STATE_TTX_LIAODONG
 		STATE_SHANXI
 		STATE_NINGXIA
 		STATE_GANSU

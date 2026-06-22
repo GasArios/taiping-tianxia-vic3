@@ -643,7 +643,7 @@ DIPLOMACY = {
 			type = chartered_company
 		}
 	}
-	c:GOG ?= {
+	c:NKR ?= {
 		create_diplomatic_pact = {
 			country = c:MGL
 			type = vassal

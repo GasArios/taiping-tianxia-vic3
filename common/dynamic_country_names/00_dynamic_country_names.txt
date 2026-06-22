@@ -1634,10 +1634,10 @@ KTI = { # Kutai
 	}
 }
 
-KOR = { # Taiping Tianxia: Goryeo
+SKR = { # Taiping Tianxia: South Goryeo
 	dynamic_country_name = {
-		name = ttx_dyn_c_goryeo
-		adjective = ttx_dyn_c_goryeo_adj
+		name = ttx_dyn_c_south_goryeo
+		adjective = ttx_dyn_c_south_goryeo_adj
 		is_main_tag_only = yes
 		priority = 10000
 		trigger = {
@@ -3750,7 +3750,11 @@ MCH = {
 			has_global_variable = china_shatters
 			scope:actor ?= {
 				any_scope_state = {
-					state_region = s:STATE_SHENGJING
+					OR = {
+						state_region = s:STATE_TTX_LIAOXI
+						state_region = s:STATE_TTX_GUANDONG
+						state_region = s:STATE_TTX_LIAODONG
+					}
 				}
 				has_government_type = gov_warlord_state
 			}
