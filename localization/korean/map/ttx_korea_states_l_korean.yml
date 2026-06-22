@@ -10,6 +10,7 @@
  STATE_TTX_HAEYANG: "해양도"
  STATE_TTX_SANNAM: "산남도"
  STATE_TTX_JEJU: "남해도호부"
+ STATE_FORMOSA: "동도 도호부"
  STATE_TTX_NAMGYEONG_japanese: "게이키고겐"
  STATE_TTX_SANNAM_japanese: "게이쇼"
  STATE_TTX_SAKBANGGYE_japanese: "간쿄"

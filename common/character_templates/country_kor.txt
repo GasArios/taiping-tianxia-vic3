@@ -1,5 +1,22 @@
 ﻿### Korea character template file ###
 
+KOR_go_jin = {
+	# Taiping Tianxia: Emperor Go Jin, the young restoration monarch rebuilding Goryeo after the Revolutionary War.
+	first_name = TTX_Go_Jin
+	historical = yes
+	culture = primary_culture
+	role = character_role_ruler
+	birth_date = 1801.1.1
+	interest_group = ig_industrialists
+	ideology = ideology_reformer
+	home_region = STATE_TTX_PYONGYANG
+	traits = {
+		innovative
+		basic_political_operator
+	}
+	trait_generation = { }
+}
+
 KOR_queen_sunwon = {
 	# Queen Sunwon - starting Regent
 	first_name = "Myeonggyeong"
@@ -183,6 +200,163 @@ KOR_kim_okgyun = {
 	traits = {
 		experienced_political_operator
 		inspirational_orator
+	}
+}
+
+### Taiping Tianxia Starting Commanders ###
+
+KOR_yeon_gihwan = {
+	# Northern frontier commander, shaped by the defeat and the loss of Liaodong.
+	first_name = TTX_KOR_Yeon_Gihwan
+	historical = yes
+	culture = primary_culture
+	role = general
+	commander_rank = default
+	birth_date = 1782.3.12
+	interest_group = ig_armed_forces
+	ideology = ideology_jingoist_leader
+	home_region = STATE_TTX_SEOBUKGYE
+	traits = {
+		experienced_defensive_strategist
+		mountain_commander
+		brave
+	}
+}
+
+KOR_go_taeho = {
+	# Royalist guard commander responsible for the capital and the restored court.
+	first_name = TTX_KOR_Go_Taeho
+	historical = yes
+	culture = primary_culture
+	role = general
+	commander_rank = default
+	birth_date = 1789.11.4
+	interest_group = ig_armed_forces
+	ideology = ideology_moderate
+	home_region = STATE_TTX_PYONGYANG
+	traits = {
+		stalwart_defender
+		cautious
+		basic_political_operator
+	}
+}
+
+KOR_han_museon = {
+	# Industrial army reformer, close to the new arsenals around Gwannae and Pyongyang.
+	first_name = TTX_KOR_Han_Museon
+	historical = yes
+	culture = primary_culture
+	role = general
+	commander_rank = default
+	birth_date = 1796.5.22
+	interest_group = ig_armed_forces
+	ideology = ideology_reformer
+	home_region = STATE_TTX_GWANNAE
+	traits = {
+		basic_artillery_commander
+		meticulous
+	}
+}
+
+KOR_min_haeryun = {
+	# East Island garrison commander balancing colonial administration and coastal defense.
+	first_name = TTX_KOR_Min_Haeryun
+	historical = yes
+	culture = primary_culture
+	role = general
+	commander_rank = default
+	birth_date = 1792.8.17
+	interest_group = ig_armed_forces
+	ideology = ideology_moderate
+	home_region = STATE_FORMOSA
+	traits = {
+		surveyor
+		cautious
+	}
+}
+
+KOR_jang_sangik = {
+	# Marine commander from the southern naval provinces.
+	first_name = TTX_KOR_Jang_Sangik
+	historical = yes
+	culture = primary_culture
+	role = general
+	commander_rank = default
+	birth_date = 1799.2.9
+	interest_group = ig_armed_forces
+	ideology = ideology_jingoist_leader
+	home_region = STATE_TTX_SANNAM
+	traits = {
+		experienced_offensive_planner
+		brave
+	}
+}
+
+KOR_jang_unhae = {
+	# Commander of the Sannam Grand Fleet, the visible remnant of Goryeo's maritime age.
+	first_name = TTX_KOR_Jang_Unhae
+	historical = yes
+	culture = primary_culture
+	role = admiral
+	commander_rank = default
+	birth_date = 1787.6.1
+	interest_group = ig_armed_forces
+	ideology = ideology_moderate
+	home_region = STATE_TTX_SANNAM
+	traits = {
+		experienced_naval_commander
+		cautious
+	}
+}
+
+KOR_yi_gyebaek = {
+	# Admiral watching the sea lanes around the East Island Protectorate.
+	first_name = TTX_KOR_Yi_Gyebaek
+	historical = yes
+	culture = primary_culture
+	role = admiral
+	commander_rank = default
+	birth_date = 1795.9.25
+	interest_group = ig_armed_forces
+	ideology = ideology_jingoist_leader
+	home_region = STATE_FORMOSA
+	traits = {
+		basic_naval_commander
+		convoy_raider_commander
+	}
+}
+
+KOR_seo_dongjin = {
+	# West Sea admiral tasked with protecting trade and the capital's approaches.
+	first_name = TTX_KOR_Seo_Dongjin
+	historical = yes
+	culture = primary_culture
+	role = admiral
+	commander_rank = default
+	birth_date = 1793.4.3
+	interest_group = ig_armed_forces
+	ideology = ideology_reformer
+	home_region = STATE_TTX_NAMGYEONG
+	traits = {
+		basic_naval_commander
+		meticulous
+	}
+}
+
+KOR_choe_hangmu = {
+	# Cruiser officer on the New Buyeo station, more explorer than court politician.
+	first_name = TTX_KOR_Choe_Hangmu
+	historical = yes
+	culture = primary_culture
+	role = admiral
+	commander_rank = default
+	birth_date = 1802.12.11
+	interest_group = ig_armed_forces
+	ideology = ideology_moderate
+	home_region = STATE_ALASKA
+	traits = {
+		explorer
+		convoy_raider_commander
 	}
 }
 

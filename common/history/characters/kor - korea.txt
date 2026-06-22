@@ -1,0 +1,7 @@
+CHARACTERS = {
+	c:KOR ?= {
+		create_character = {
+			template = KOR_go_jin
+		}
+	}
+}

@@ -1851,14 +1851,16 @@ JAV = {
 }
 
 KOR = {
-	color = { 157  144  97 }
+	color = { 42 67 135 }
+	country_type = recognized
+	tier = empire
 
-	country_type = unrecognized
+	cultures = { korean manchu }
+	capital = STATE_TTX_PYONGYANG
 
-	tier = kingdom
-
-	cultures = { korean }
-	capital = STATE_TTX_NAMGYEONG
+	primary_unit_color = { 42 67 135 }
+	secondary_unit_color = { 220 220 225 }
+	tertiary_unit_color = { 150 36 42 }
 }
 
 LAO = {

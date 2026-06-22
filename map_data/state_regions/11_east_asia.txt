@@ -631,7 +631,7 @@ STATE_FORMOSA = {
     arable_land = 80
     arable_resources = { "building_rice_farm" "building_livestock_ranch" "building_cotton_plantation" "building_tea_plantation" "building_tobacco_plantation" "building_banana_plantation" }
     capped_resources = {
-        building_coal_mine = 6
+        building_coal_mine = 10
         building_logging_camp = 7
         building_fishing_wharf = 13
     }
@@ -1191,10 +1191,10 @@ STATE_SHIKOKU = {
     arable_land = 56
     arable_resources = { "building_rice_farm" "building_livestock_ranch" "building_cotton_plantation" "building_silk_plantation" "building_dye_plantation" "building_tea_plantation" "building_tobacco_plantation" }
     capped_resources = {
-        building_iron_mine = 4
-        building_lead_mine = 38
-        building_logging_camp = 11
-        building_fishing_wharf = 9
+        building_iron_mine = 8
+        building_lead_mine = 84
+        building_logging_camp = 33
+        building_fishing_wharf = 16
     }
     naval_exit_id = 3086
 }
@@ -1211,9 +1211,9 @@ STATE_TTX_PYONGYANG = {
     arable_land = 45
     arable_resources = { "building_rice_farm" "building_livestock_ranch" "building_cotton_plantation" "building_silk_plantation" "building_tobacco_plantation" }
     capped_resources = {
-        building_coal_mine = 2
-        building_iron_mine = 2
-        building_logging_camp = 1
+        building_coal_mine = 9
+        building_iron_mine = 8
+        building_logging_camp = 3
     }
 }
 
@@ -1230,11 +1230,11 @@ STATE_TTX_NAMGYEONG = {
     arable_land = 82
     arable_resources = { "building_rice_farm" "building_livestock_ranch" "building_cotton_plantation" "building_silk_plantation" "building_tobacco_plantation" }
     capped_resources = {
-        building_iron_mine = 4
-        building_coal_mine = 4
-        building_lead_mine = 6
-        building_logging_camp = 5
-        building_fishing_wharf = 4
+        building_iron_mine = 14
+        building_coal_mine = 16
+        building_lead_mine = 13
+        building_logging_camp = 15
+        building_fishing_wharf = 7
     }
     naval_exit_id = 3057
 }
@@ -1252,12 +1252,12 @@ STATE_TTX_SEOBUKGYE = {
     arable_land = 86
     arable_resources = { "building_rice_farm" "building_livestock_ranch" "building_cotton_plantation" "building_silk_plantation" "building_tobacco_plantation" }
     capped_resources = {
-        building_coal_mine = 10
-        building_gold_mine = 2
-        building_iron_mine = 18
-        building_lead_mine = 8
-        building_logging_camp = 4
-        building_fishing_wharf = 4
+        building_coal_mine = 39
+        building_gold_mine = 3
+        building_iron_mine = 62
+        building_lead_mine = 18
+        building_logging_camp = 12
+        building_fishing_wharf = 7
     }
     naval_exit_id = 3057
 }
@@ -1275,12 +1275,12 @@ STATE_TTX_SAKBANGGYE = {
     arable_land = 55
     arable_resources = { "building_rice_farm" "building_livestock_ranch" "building_cotton_plantation" "building_silk_plantation" "building_tobacco_plantation" }
     capped_resources = {
-        building_coal_mine = 8
-        building_iron_mine = 24
-        building_lead_mine = 12
-        building_logging_camp = 12
-        building_fishing_wharf = 6
-        building_gold_mine = 1
+        building_coal_mine = 32
+        building_iron_mine = 82
+        building_lead_mine = 26
+        building_logging_camp = 36
+        building_fishing_wharf = 11
+        building_gold_mine = 2
     }
     naval_exit_id = 3059
 }
@@ -1298,12 +1298,12 @@ STATE_TTX_CHAEKSEONGJU = {
     arable_land = 51
     arable_resources = { "building_rice_farm" "building_livestock_ranch" "building_cotton_plantation" "building_silk_plantation" "building_tobacco_plantation" }
     capped_resources = {
-        building_coal_mine = 5
-        building_iron_mine = 21
-        building_lead_mine = 12
-        building_logging_camp = 10
-        building_fishing_wharf = 8
-        building_gold_mine = 1
+        building_coal_mine = 12
+        building_iron_mine = 42
+        building_lead_mine = 26
+        building_logging_camp = 30
+        building_fishing_wharf = 14
+        building_gold_mine = 2
     }
     naval_exit_id = 3059
 }
@@ -1321,11 +1321,11 @@ STATE_TTX_GWANNAE = {
     arable_land = 102
     arable_resources = { "building_rice_farm" "building_livestock_ranch" "building_cotton_plantation" "building_silk_plantation" "building_tobacco_plantation" }
     capped_resources = {
-        building_iron_mine = 5
-        building_coal_mine = 5
-        building_lead_mine = 8
-        building_logging_camp = 7
-        building_fishing_wharf = 4
+        building_iron_mine = 18
+        building_coal_mine = 21
+        building_lead_mine = 18
+        building_logging_camp = 21
+        building_fishing_wharf = 7
     }
     naval_exit_id = 3057
 }
@@ -1343,13 +1343,13 @@ STATE_TTX_MYEONGJU = {
     arable_land = 76
     arable_resources = { "building_rice_farm" "building_livestock_ranch" "building_cotton_plantation" "building_silk_plantation" "building_tobacco_plantation" }
     capped_resources = {
-        building_iron_mine = 6
-        building_coal_mine = 5
-        building_lead_mine = 8
-        building_logging_camp = 7
-        building_fishing_wharf = 2
+        building_iron_mine = 22
+        building_coal_mine = 21
+        building_lead_mine = 18
+        building_logging_camp = 21
+        building_fishing_wharf = 4
         building_whaling_station = 1
-        building_gold_mine = 1
+        building_gold_mine = 2
     }
     naval_exit_id = 3057
 }
@@ -1367,9 +1367,9 @@ STATE_TTX_HANSAN = {
     arable_land = 132
     arable_resources = { "building_rice_farm" "building_livestock_ranch" "building_cotton_plantation" "building_silk_plantation" "building_tea_plantation" "building_tobacco_plantation" "building_dye_plantation" }
     capped_resources = {
-        building_lead_mine = 3
-        building_logging_camp = 2
-        building_fishing_wharf = 3
+        building_lead_mine = 7
+        building_logging_camp = 6
+        building_fishing_wharf = 5
     }
     naval_exit_id = 3057
 }
@@ -1387,12 +1387,12 @@ STATE_TTX_HAEYANG = {
     arable_land = 287
     arable_resources = { "building_rice_farm" "building_livestock_ranch" "building_cotton_plantation" "building_silk_plantation" "building_tea_plantation" "building_tobacco_plantation" "building_dye_plantation" }
     capped_resources = {
-        building_coal_mine = 4
+        building_coal_mine = 16
         building_sulfur_mine = 5
-        building_lead_mine = 8
-        building_logging_camp = 5
+        building_lead_mine = 18
+        building_logging_camp = 15
         building_whaling_station = 1
-        building_fishing_wharf = 6
+        building_fishing_wharf = 11
     }
     naval_exit_id = 3058
 }
@@ -1410,12 +1410,12 @@ STATE_TTX_SANNAM = {
     arable_land = 142
     arable_resources = { "building_rice_farm" "building_livestock_ranch" "building_cotton_plantation" "building_silk_plantation" "building_tea_plantation" "building_tobacco_plantation" "building_dye_plantation" }
     capped_resources = {
-        building_iron_mine = 5
-        building_coal_mine = 6
-        building_lead_mine = 12
-        building_logging_camp = 7
+        building_iron_mine = 18
+        building_coal_mine = 23
+        building_lead_mine = 26
+        building_logging_camp = 21
         building_whaling_station = 7
-        building_fishing_wharf = 11
+        building_fishing_wharf = 20
     }
     naval_exit_id = 3058
 }
@@ -1433,9 +1433,9 @@ STATE_TTX_JEJU = {
     arable_land = 43
     arable_resources = { "building_rice_farm" "building_livestock_ranch" "building_tea_plantation" "building_tobacco_plantation" "building_dye_plantation" }
     capped_resources = {
-        building_fishing_wharf = 4
+        building_fishing_wharf = 7
         building_whaling_station = 1
-        building_logging_camp = 1
+        building_logging_camp = 3
     }
     naval_exit_id = 3058
 }

@@ -2384,9 +2384,9 @@ BUILDINGS={
 				add_ownership={
 					building={
 						type="building_financial_district"
-						country="c:KOR"
+						country="c:GOG"
 						levels=2
-						region="STATE_INGRIA"
+						region="STATE_CHELYABINSK"
 					}
 				}
 				reserves=1

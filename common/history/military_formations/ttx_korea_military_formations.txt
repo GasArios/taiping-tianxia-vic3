@@ -1,0 +1,347 @@
+MILITARY_FORMATIONS = {
+	c:KOR ?= {
+		# Taiping Tianxia: post-war Goryeo retains a smaller but more professional army,
+		# with the northern frontier and the southern navy as its two strategic pillars.
+		create_military_formation = {
+			type = army
+			hq_region = sr:region_korea
+			name = TTX_KOR_Northwestern_Field_Army
+
+			combat_unit = {
+				type = unit_type:combat_unit_type_skirmish_infantry
+				state_region = s:STATE_TTX_SEOBUKGYE
+				count = 21
+			}
+			combat_unit = {
+				type = unit_type:combat_unit_type_lancers
+				state_region = s:STATE_TTX_SEOBUKGYE
+				count = 6
+			}
+			combat_unit = {
+				type = unit_type:combat_unit_type_mobile_artillery
+				state_region = s:STATE_TTX_SEOBUKGYE
+				count = 6
+			}
+
+			combat_unit = {
+				type = unit_type:combat_unit_type_skirmish_infantry
+				state_region = s:STATE_TTX_SAKBANGGYE
+				count = 19
+			}
+			combat_unit = {
+				type = unit_type:combat_unit_type_lancers
+				state_region = s:STATE_TTX_SAKBANGGYE
+				count = 5
+			}
+			combat_unit = {
+				type = unit_type:combat_unit_type_mobile_artillery
+				state_region = s:STATE_TTX_SAKBANGGYE
+				count = 5
+			}
+
+			save_scope_as = ttx_kor_northwestern_field_army
+		}
+
+		create_character = {
+			template = KOR_yeon_gihwan
+			commander_rank = commander_rank_4
+			save_scope_as = ttx_kor_yeon_gihwan
+		}
+
+		scope:ttx_kor_yeon_gihwan = {
+			transfer_to_formation = scope:ttx_kor_northwestern_field_army
+		}
+
+		create_military_formation = {
+			type = army
+			hq_region = sr:region_korea
+			name = TTX_KOR_Pyongyang_Guard_Army
+
+			combat_unit = {
+				type = unit_type:combat_unit_type_skirmish_infantry
+				state_region = s:STATE_TTX_PYONGYANG
+				count = 17
+			}
+			combat_unit = {
+				type = unit_type:combat_unit_type_lancers
+				state_region = s:STATE_TTX_PYONGYANG
+				count = 4
+			}
+			combat_unit = {
+				type = unit_type:combat_unit_type_mobile_artillery
+				state_region = s:STATE_TTX_PYONGYANG
+				count = 5
+			}
+
+			combat_unit = {
+				type = unit_type:combat_unit_type_skirmish_infantry
+				state_region = s:STATE_TTX_GWANNAE
+				count = 11
+			}
+			combat_unit = {
+				type = unit_type:combat_unit_type_lancers
+				state_region = s:STATE_TTX_GWANNAE
+				count = 4
+			}
+			combat_unit = {
+				type = unit_type:combat_unit_type_mobile_artillery
+				state_region = s:STATE_TTX_GWANNAE
+				count = 5
+			}
+
+			save_scope_as = ttx_kor_pyongyang_guard_army
+		}
+
+		create_character = {
+			template = KOR_go_taeho
+			commander_rank = commander_rank_3
+			save_scope_as = ttx_kor_go_taeho
+		}
+
+		scope:ttx_kor_go_taeho = {
+			transfer_to_formation = scope:ttx_kor_pyongyang_guard_army
+		}
+
+		create_military_formation = {
+			type = army
+			hq_region = sr:region_korea
+			name = TTX_KOR_Southern_Army
+
+			combat_unit = {
+				type = unit_type:combat_unit_type_skirmish_infantry
+				state_region = s:STATE_TTX_NAMGYEONG
+				count = 8
+			}
+			combat_unit = {
+				type = unit_type:combat_unit_type_lancers
+				state_region = s:STATE_TTX_NAMGYEONG
+				count = 1
+			}
+			combat_unit = {
+				type = unit_type:combat_unit_type_mobile_artillery
+				state_region = s:STATE_TTX_NAMGYEONG
+				count = 2
+			}
+
+			combat_unit = {
+				type = unit_type:combat_unit_type_skirmish_infantry
+				state_region = s:STATE_TTX_MYEONGJU
+				count = 3
+			}
+			combat_unit = {
+				type = unit_type:combat_unit_type_lancers
+				state_region = s:STATE_TTX_MYEONGJU
+				count = 1
+			}
+			combat_unit = {
+				type = unit_type:combat_unit_type_mobile_artillery
+				state_region = s:STATE_TTX_MYEONGJU
+				count = 1
+			}
+
+			combat_unit = {
+				type = unit_type:combat_unit_type_skirmish_infantry
+				state_region = s:STATE_TTX_HANSAN
+				count = 3
+			}
+			combat_unit = {
+				type = unit_type:combat_unit_type_lancers
+				state_region = s:STATE_TTX_HANSAN
+				count = 1
+			}
+			combat_unit = {
+				type = unit_type:combat_unit_type_mobile_artillery
+				state_region = s:STATE_TTX_HANSAN
+				count = 1
+			}
+
+			combat_unit = {
+				type = unit_type:combat_unit_type_skirmish_infantry
+				state_region = s:STATE_TTX_HAEYANG
+				count = 5
+			}
+			combat_unit = {
+				type = unit_type:combat_unit_type_lancers
+				state_region = s:STATE_TTX_HAEYANG
+				count = 1
+			}
+			combat_unit = {
+				type = unit_type:combat_unit_type_mobile_artillery
+				state_region = s:STATE_TTX_HAEYANG
+				count = 1
+			}
+
+			combat_unit = {
+				type = unit_type:combat_unit_type_skirmish_infantry
+				state_region = s:STATE_TTX_SANNAM
+				count = 2
+			}
+			combat_unit = {
+				type = unit_type:combat_unit_type_mobile_artillery
+				state_region = s:STATE_TTX_SANNAM
+				count = 1
+			}
+
+			save_scope_as = ttx_kor_southern_army
+		}
+
+		create_character = {
+			template = KOR_han_museon
+			commander_rank = commander_rank_2
+			save_scope_as = ttx_kor_han_museon
+		}
+
+		scope:ttx_kor_han_museon = {
+			transfer_to_formation = scope:ttx_kor_southern_army
+		}
+
+		create_military_formation = {
+			type = army
+			hq_region = sr:region_south_china
+			name = TTX_KOR_East_Island_Garrison
+
+			combat_unit = {
+				type = unit_type:combat_unit_type_skirmish_infantry
+				state_region = s:STATE_FORMOSA
+				count = 11
+			}
+			combat_unit = {
+				type = unit_type:combat_unit_type_lancers
+				state_region = s:STATE_FORMOSA
+				count = 2
+			}
+			combat_unit = {
+				type = unit_type:combat_unit_type_mobile_artillery
+				state_region = s:STATE_FORMOSA
+				count = 3
+			}
+
+			save_scope_as = ttx_kor_east_island_garrison
+		}
+
+		create_character = {
+			template = KOR_min_haeryun
+			commander_rank = commander_rank_1
+			save_scope_as = ttx_kor_min_haeryun
+		}
+
+		scope:ttx_kor_min_haeryun = {
+			transfer_to_formation = scope:ttx_kor_east_island_garrison
+		}
+
+		create_military_formation = {
+			type = army
+			hq_region = sr:region_korea
+			name = TTX_KOR_Marine_Corps
+
+			combat_unit = {
+				type = unit_type:combat_unit_type_mid_tier_marines
+				state_region = s:STATE_TTX_SANNAM
+				count = 8
+			}
+			combat_unit = {
+				type = unit_type:combat_unit_type_mid_tier_marines
+				state_region = s:STATE_TTX_JEJU
+				count = 2
+			}
+
+			save_scope_as = ttx_kor_marine_corps
+		}
+
+		create_character = {
+			template = KOR_jang_sangik
+			commander_rank = commander_rank_2
+			save_scope_as = ttx_kor_jang_sangik
+		}
+
+		scope:ttx_kor_jang_sangik = {
+			transfer_to_formation = scope:ttx_kor_marine_corps
+		}
+
+		create_military_formation = {
+			type = fleet
+			hq_region = sr:region_korea
+			name = TTX_KOR_Sannam_Grand_Fleet
+
+			ship = {
+				type = ship_type:ship_type_ship_of_the_line
+				count = 22
+			}
+			ship = {
+				type = ship_type:ship_type_frigate
+				count = 32
+			}
+
+			save_scope_as = ttx_kor_sannam_grand_fleet
+		}
+
+		create_character = {
+			template = KOR_jang_unhae
+			commander_rank = commander_rank_4
+			save_scope_as = ttx_kor_jang_unhae
+		}
+
+		scope:ttx_kor_jang_unhae = {
+			transfer_to_formation = scope:ttx_kor_sannam_grand_fleet
+		}
+
+		create_military_formation = {
+			type = fleet
+			hq_region = sr:region_south_china
+			name = TTX_KOR_East_Island_Squadron
+
+			ship = {
+				type = ship_type:ship_type_ship_of_the_line
+				count = 4
+			}
+			ship = {
+				type = ship_type:ship_type_frigate
+				count = 10
+			}
+
+			save_scope_as = ttx_kor_east_island_squadron
+		}
+
+		create_character = {
+			template = KOR_yi_gyebaek
+			commander_rank = commander_rank_2
+			save_scope_as = ttx_kor_yi_gyebaek
+		}
+
+		scope:ttx_kor_yi_gyebaek = {
+			transfer_to_formation = scope:ttx_kor_east_island_squadron
+		}
+
+		create_military_formation = {
+			type = fleet
+			hq_region = sr:region_korea
+			name = TTX_KOR_West_Sea_Fleet
+
+			ship = {
+				type = ship_type:ship_type_ship_of_the_line
+				count = 2
+			}
+			ship = {
+				type = ship_type:ship_type_frigate
+				count = 6
+			}
+
+			save_scope_as = ttx_kor_west_sea_fleet
+		}
+
+		create_character = {
+			template = KOR_seo_dongjin
+			commander_rank = commander_rank_2
+			save_scope_as = ttx_kor_seo_dongjin
+		}
+
+		scope:ttx_kor_seo_dongjin = {
+			transfer_to_formation = scope:ttx_kor_west_sea_fleet
+		}
+
+		activate_production_method = {
+			building_type = building_barrack
+			production_method = pm_general_training
+		}
+	}
+}

@@ -6,7 +6,7 @@ BUILDINGS={
 				add_ownership={
 					building={
 						type="building_financial_district"
-						country="c:KOR"
+						country="c:GOG"
 						levels=2
 						region="STATE_URAL"
 					}
@@ -19,7 +19,7 @@ BUILDINGS={
 				add_ownership={
 					building={
 						type="building_financial_district"
-						country="c:KOR"
+						country="c:GOG"
 						levels=2
 						region="STATE_URAL"
 					}
@@ -62,9 +62,8 @@ BUILDINGS={
 			create_building={
 				building="building_port"
 				add_ownership={
-					company={
-						type = company_russian_american_company
-						country="c:KOR"
+					country={
+						country="c:GOG"
 						levels=1
 					}
 				}
@@ -84,9 +83,9 @@ BUILDINGS={
 				add_ownership={
 					building={
 						type="building_financial_district"
-						country="c:KOR"
+						country="c:GOG"
 						levels=1
-						region="STATE_INGRIA"
+						region="STATE_TRANS_BAIKAL"
 					}
 				}
 				reserves=1

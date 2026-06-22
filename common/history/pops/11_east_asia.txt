@@ -969,33 +969,28 @@
 		}
 	}
 	s:STATE_FORMOSA = {
-		region_state:JIN = {
-			create_pop = {
-				culture = min
-				size = 1000000
-			}
-			create_pop = {
-				culture = min
-				religion = mahayana
-				size = 480000
-			}
-			create_pop = {
-				culture = manchu
-				size = 492
-			}
-			create_pop = {
-				culture = han # nanfaren
-				size = 605504
-			}
-			create_pop = {
-				culture = han # nanfaren
-				religion = mahayana
-				size = 215504
-			}
-			create_pop = {
-				culture = yuanzhumin
-				size = 600000
-			}
+		region_state:KOR = {
+			create_pop = { culture = korean size = 1039000 }
+			create_pop = { culture = korean religion = mahayana size = 1000000 }
+			create_pop = { culture = korean pop_type = bureaucrats size = 70000 }
+			create_pop = { culture = korean pop_type = soldiers size = 90000 }
+			create_pop = { culture = korean pop_type = officers size = 15000 }
+			create_pop = { culture = korean pop_type = shopkeepers size = 70000 }
+			create_pop = { culture = korean pop_type = capitalists size = 30000 }
+			create_pop = { culture = korean pop_type = clerks size = 30000 }
+			create_pop = { culture = korean pop_type = laborers size = 80000 }
+			create_pop = { culture = korean pop_type = farmers size = 100000 }
+			create_pop = { culture = korean pop_type = aristocrats size = 30000 }
+			create_pop = { culture = korean pop_type = academics size = 10000 }
+			create_pop = { culture = korean pop_type = machinists size = 15000 }
+			create_pop = { culture = korean pop_type = engineers size = 5000 }
+			create_pop = { culture = yuanzhumin size = 500000 }
+			create_pop = { culture = yuanzhumin religion = mahayana size = 100000 }
+			create_pop = { culture = yuanzhumin pop_type = farmers size = 70000 }
+			create_pop = { culture = yuanzhumin pop_type = laborers size = 44000 }
+			create_pop = { culture = japanese pop_type = shopkeepers size = 50000 }
+			create_pop = { culture = min pop_type = shopkeepers size = 30000 }
+			create_pop = { culture = han pop_type = shopkeepers size = 22000 }
 		}
 	}
 	s:STATE_SHANDONG = {
@@ -1725,7 +1720,7 @@
 				size = 486
 			}
 		}
-		region_state:ALK = {
+		region_state:JAP = {
 			create_pop = {
 				culture = ainu
 				religion = orthodox
@@ -1974,26 +1969,85 @@
 	}
 	s:STATE_TTX_PYONGYANG = {
 		region_state:KOR = {
-			create_pop = { culture = korean size = 780000 }
-			create_pop = { culture = korean religion = mahayana size = 431000 }
+			create_pop = { culture = korean size = 670000 }
+			create_pop = { culture = korean religion = mahayana size = 510000 }
+			create_pop = { culture = korean pop_type = bureaucrats size = 120000 }
+			create_pop = { culture = korean pop_type = academics size = 50000 }
+			create_pop = { culture = korean pop_type = officers size = 20000 }
+			create_pop = { culture = korean pop_type = soldiers size = 60000 }
+			create_pop = { culture = korean pop_type = capitalists size = 30000 }
+			create_pop = { culture = korean pop_type = clerks size = 35000 }
+			create_pop = { culture = korean pop_type = machinists size = 30000 }
+			create_pop = { culture = korean pop_type = engineers size = 10000 }
+			create_pop = { culture = korean pop_type = laborers size = 30000 }
+			create_pop = { culture = korean pop_type = aristocrats size = 30000 }
+			create_pop = { culture = japanese pop_type = shopkeepers size = 10000 }
+			create_pop = { culture = han pop_type = shopkeepers size = 20000 }
+			create_pop = { culture = min pop_type = shopkeepers size = 10000 }
+			create_pop = { culture = manchu pop_type = soldiers size = 25000 }
+			create_pop = { culture = mongol pop_type = laborers size = 40000 }
 		}
 	}
 	s:STATE_TTX_NAMGYEONG = {
 		region_state:KOR = {
-			create_pop = { culture = korean size = 1300000 }
-			create_pop = { culture = korean religion = mahayana size = 700000 }
+			create_pop = { culture = korean size = 1015000 }
+			create_pop = { culture = korean religion = mahayana size = 780000 }
+			create_pop = { culture = korean pop_type = capitalists size = 90000 }
+			create_pop = { culture = korean pop_type = shopkeepers size = 90000 }
+			create_pop = { culture = korean pop_type = clerks size = 90000 }
+			create_pop = { culture = korean pop_type = bureaucrats size = 70000 }
+			create_pop = { culture = korean pop_type = academics size = 40000 }
+			create_pop = { culture = korean pop_type = machinists size = 60000 }
+			create_pop = { culture = korean pop_type = engineers size = 20000 }
+			create_pop = { culture = korean pop_type = laborers size = 70000 }
+			create_pop = { culture = korean pop_type = aristocrats size = 40000 }
+			create_pop = { culture = korean pop_type = soldiers size = 20000 }
+			create_pop = { culture = korean pop_type = officers size = 10000 }
+			create_pop = { culture = japanese pop_type = shopkeepers size = 50000 }
+			create_pop = { culture = japanese pop_type = capitalists size = 20000 }
+			create_pop = { culture = han pop_type = shopkeepers size = 40000 }
+			create_pop = { culture = han pop_type = clerks size = 20000 }
+			create_pop = { culture = min pop_type = shopkeepers size = 50000 }
+			create_pop = { culture = min pop_type = clerks size = 20000 }
+			create_pop = { culture = manchu pop_type = laborers size = 5000 }
 		}
 	}
 	s:STATE_TTX_SEOBUKGYE = {
 		region_state:KOR = {
-			create_pop = { culture = korean size = 1000000 }
-			create_pop = { culture = korean religion = mahayana size = 520000 }
+			create_pop = { culture = korean size = 735000 }
+			create_pop = { culture = korean religion = mahayana size = 570000 }
+			create_pop = { culture = korean pop_type = soldiers size = 150000 }
+			create_pop = { culture = korean pop_type = officers size = 25000 }
+			create_pop = { culture = korean pop_type = laborers size = 80000 }
+			create_pop = { culture = korean pop_type = farmers size = 60000 }
+			create_pop = { culture = korean pop_type = aristocrats size = 50000 }
+			create_pop = { culture = korean pop_type = bureaucrats size = 20000 }
+			create_pop = { culture = korean pop_type = machinists size = 20000 }
+			create_pop = { culture = korean pop_type = engineers size = 5000 }
+			create_pop = { culture = han pop_type = shopkeepers size = 5000 }
+			create_pop = { culture = manchu pop_type = soldiers size = 40000 }
+			create_pop = { culture = manchu pop_type = farmers size = 30000 }
+			create_pop = { culture = mongol pop_type = farmers size = 70000 }
+			create_pop = { culture = mongol pop_type = laborers size = 40000 }
 		}
 	}
 	s:STATE_TTX_SAKBANGGYE = {
 		region_state:KOR = {
-			create_pop = { culture = korean size = 600000 }
-			create_pop = { culture = korean religion = mahayana size = 300000 }
+			create_pop = { culture = korean size = 425000 }
+			create_pop = { culture = korean religion = mahayana size = 390000 }
+			create_pop = { culture = korean pop_type = soldiers size = 140000 }
+			create_pop = { culture = korean pop_type = officers size = 20000 }
+			create_pop = { culture = korean pop_type = laborers size = 70000 }
+			create_pop = { culture = korean pop_type = farmers size = 40000 }
+			create_pop = { culture = korean pop_type = aristocrats size = 40000 }
+			create_pop = { culture = korean pop_type = bureaucrats size = 15000 }
+			create_pop = { culture = korean pop_type = machinists size = 10000 }
+			create_pop = { culture = korean pop_type = engineers size = 5000 }
+			create_pop = { culture = han pop_type = shopkeepers size = 5000 }
+			create_pop = { culture = manchu pop_type = soldiers size = 30000 }
+			create_pop = { culture = manchu pop_type = farmers size = 20000 }
+			create_pop = { culture = mongol pop_type = farmers size = 60000 }
+			create_pop = { culture = mongol pop_type = laborers size = 30000 }
 		}
 	}
 	s:STATE_TTX_CHAEKSEONGJU = {
@@ -2004,39 +2058,117 @@
 	}
 	s:STATE_TTX_GWANNAE = {
 		region_state:KOR = {
-			create_pop = { culture = korean size = 750000 }
-			create_pop = { culture = korean religion = mahayana size = 420000 }
+			create_pop = { culture = korean size = 740000 }
+			create_pop = { culture = korean religion = mahayana size = 510000 }
+			create_pop = { culture = korean pop_type = soldiers size = 40000 }
+			create_pop = { culture = korean pop_type = officers size = 10000 }
+			create_pop = { culture = korean pop_type = laborers size = 80000 }
+			create_pop = { culture = korean pop_type = machinists size = 45000 }
+			create_pop = { culture = korean pop_type = engineers size = 20000 }
+			create_pop = { culture = korean pop_type = bureaucrats size = 45000 }
+			create_pop = { culture = korean pop_type = clerks size = 35000 }
+			create_pop = { culture = korean pop_type = capitalists size = 35000 }
+			create_pop = { culture = korean pop_type = aristocrats size = 35000 }
+			create_pop = { culture = korean pop_type = academics size = 15000 }
+			create_pop = { culture = japanese pop_type = shopkeepers size = 10000 }
+			create_pop = { culture = han pop_type = shopkeepers size = 20000 }
+			create_pop = { culture = min pop_type = shopkeepers size = 15000 }
+			create_pop = { culture = manchu pop_type = laborers size = 15000 }
+			create_pop = { culture = mongol pop_type = laborers size = 30000 }
 		}
 	}
 	s:STATE_TTX_MYEONGJU = {
 		region_state:KOR = {
-			create_pop = { culture = korean size = 620000 }
-			create_pop = { culture = korean religion = mahayana size = 330000 }
+			create_pop = { culture = korean size = 530000 }
+			create_pop = { culture = korean religion = mahayana size = 360000 }
+			create_pop = { culture = korean pop_type = laborers size = 80000 }
+			create_pop = { culture = korean pop_type = farmers size = 50000 }
+			create_pop = { culture = korean pop_type = soldiers size = 35000 }
+			create_pop = { culture = korean pop_type = officers size = 5000 }
+			create_pop = { culture = korean pop_type = aristocrats size = 30000 }
+			create_pop = { culture = korean pop_type = shopkeepers size = 20000 }
+			create_pop = { culture = korean pop_type = machinists size = 10000 }
+			create_pop = { culture = japanese pop_type = shopkeepers size = 5000 }
+			create_pop = { culture = han pop_type = shopkeepers size = 5000 }
+			create_pop = { culture = min pop_type = shopkeepers size = 5000 }
+			create_pop = { culture = manchu pop_type = farmers size = 15000 }
+			create_pop = { culture = mongol pop_type = farmers size = 50000 }
 		}
 	}
 	s:STATE_TTX_HANSAN = {
 		region_state:KOR = {
-			create_pop = { culture = korean size = 1100000 }
-			create_pop = { culture = korean religion = mahayana size = 650000 }
+			create_pop = { culture = korean size = 960000 }
+			create_pop = { culture = korean religion = mahayana size = 630000 }
+			create_pop = { culture = korean pop_type = farmers size = 150000 }
+			create_pop = { culture = korean pop_type = aristocrats size = 60000 }
+			create_pop = { culture = korean pop_type = laborers size = 90000 }
+			create_pop = { culture = korean pop_type = shopkeepers size = 45000 }
+			create_pop = { culture = korean pop_type = clerks size = 25000 }
+			create_pop = { culture = korean pop_type = capitalists size = 25000 }
+			create_pop = { culture = korean pop_type = machinists size = 15000 }
+			create_pop = { culture = korean pop_type = bureaucrats size = 20000 }
+			create_pop = { culture = korean pop_type = soldiers size = 20000 }
+			create_pop = { culture = korean pop_type = officers size = 5000 }
+			create_pop = { culture = japanese pop_type = shopkeepers size = 5000 }
+			create_pop = { culture = han pop_type = shopkeepers size = 15000 }
+			create_pop = { culture = min pop_type = shopkeepers size = 10000 }
+			create_pop = { culture = manchu pop_type = farmers size = 5000 }
+			create_pop = { culture = mongol pop_type = farmers size = 20000 }
 		}
 	}
 	s:STATE_TTX_HAEYANG = {
 		region_state:KOR = {
-			create_pop = { culture = korean size = 1900000 }
-			create_pop = { culture = korean religion = mahayana size = 1250000 }
+			create_pop = { culture = korean size = 1605000 }
+			create_pop = { culture = korean religion = mahayana size = 1020000 }
+			create_pop = { culture = korean pop_type = farmers size = 220000 }
+			create_pop = { culture = korean pop_type = aristocrats size = 90000 }
+			create_pop = { culture = korean pop_type = laborers size = 120000 }
+			create_pop = { culture = korean pop_type = shopkeepers size = 70000 }
+			create_pop = { culture = korean pop_type = clerks size = 35000 }
+			create_pop = { culture = korean pop_type = capitalists size = 40000 }
+			create_pop = { culture = korean pop_type = machinists size = 20000 }
+			create_pop = { culture = korean pop_type = engineers size = 5000 }
+			create_pop = { culture = korean pop_type = bureaucrats size = 35000 }
+			create_pop = { culture = korean pop_type = soldiers size = 25000 }
+			create_pop = { culture = korean pop_type = officers size = 5000 }
+			create_pop = { culture = japanese pop_type = shopkeepers size = 25000 }
+			create_pop = { culture = han pop_type = shopkeepers size = 30000 }
+			create_pop = { culture = min pop_type = shopkeepers size = 35000 }
+			create_pop = { culture = mongol pop_type = farmers size = 20000 }
 		}
 	}
 	s:STATE_TTX_SANNAM = {
 		region_state:KOR = {
-			create_pop = { culture = korean size = 1550000 }
-			create_pop = { culture = japanese pop_type = shopkeepers size = 1210 }
-			create_pop = { culture = korean religion = mahayana size = 1000000 }
+			create_pop = { culture = korean size = 890000 }
+			create_pop = { culture = korean religion = mahayana size = 705000 }
+			create_pop = { culture = korean pop_type = soldiers size = 180000 }
+			create_pop = { culture = korean pop_type = officers size = 30000 }
+			create_pop = { culture = korean pop_type = machinists size = 60000 }
+			create_pop = { culture = korean pop_type = engineers size = 25000 }
+			create_pop = { culture = korean pop_type = laborers size = 100000 }
+			create_pop = { culture = korean pop_type = shopkeepers size = 55000 }
+			create_pop = { culture = korean pop_type = clerks size = 45000 }
+			create_pop = { culture = korean pop_type = capitalists size = 45000 }
+			create_pop = { culture = korean pop_type = bureaucrats size = 40000 }
+			create_pop = { culture = korean pop_type = academics size = 20000 }
+			create_pop = { culture = korean pop_type = aristocrats size = 30000 }
+			create_pop = { culture = japanese pop_type = shopkeepers size = 55000 }
+			create_pop = { culture = han pop_type = shopkeepers size = 25000 }
+			create_pop = { culture = min pop_type = shopkeepers size = 35000 }
+			create_pop = { culture = mongol pop_type = laborers size = 10000 }
 		}
 	}
 	s:STATE_TTX_JEJU = {
 		region_state:KOR = {
-			create_pop = { culture = korean size = 160000 }
-			create_pop = { culture = korean religion = mahayana size = 90000 }
+			create_pop = { culture = korean size = 122000 }
+			create_pop = { culture = korean religion = mahayana size = 75000 }
+			create_pop = { culture = korean pop_type = soldiers size = 15000 }
+			create_pop = { culture = korean pop_type = officers size = 3000 }
+			create_pop = { culture = korean pop_type = laborers size = 10000 }
+			create_pop = { culture = korean pop_type = farmers size = 10000 }
+			create_pop = { culture = korean pop_type = shopkeepers size = 5000 }
+			create_pop = { culture = japanese pop_type = shopkeepers size = 5000 }
+			create_pop = { culture = min pop_type = shopkeepers size = 5000 }
 		}
 	}
 }

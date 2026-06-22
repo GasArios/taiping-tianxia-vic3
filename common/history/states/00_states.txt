@@ -6963,14 +6963,7 @@ STATES = {
 		create_state = {
 			country = c:JAP
 			owned_provinces = {
-				x1E5261 x5B9D2D x7F67EF
-			}
-			state_type = unincorporated
-		}
-		create_state = {
-			country = c:ALK
-			owned_provinces = {
-				x601140 xA060DF
+				x1E5261 x5B9D2D x7F67EF x601140 xA060DF
 			}
 			state_type = unincorporated
 		}
@@ -7441,7 +7434,7 @@ STATES = {
 	}
 	s:STATE_FORMOSA = {
 		create_state = {
-			country = c:JIN
+			country = c:KOR
 			owned_provinces = { x44797F x9A5066 xE73B31 x6645CF x6DAB21 xAEA2D8 x7070E0 }
 		}
 
