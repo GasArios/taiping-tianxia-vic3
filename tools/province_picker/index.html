@@ -1,0 +1,1144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Province Picker</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f5f2eb;
+      --panel: #fffaf0;
+      --line: #cfc6b8;
+      --text: #1f2528;
+      --muted: #657074;
+      --accent: #2f6f73;
+      --accent-2: #9c4d3f;
+      --shadow: rgba(31, 37, 40, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      overflow: hidden;
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background: var(--bg);
+    }
+
+    body {
+      display: grid;
+      grid-template-columns: minmax(280px, 360px) minmax(0, 1fr);
+    }
+
+    aside {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-width: 0;
+      height: 100vh;
+      padding: 14px;
+      border-right: 1px solid var(--line);
+      background: var(--panel);
+      box-shadow: 2px 0 18px var(--shadow);
+      z-index: 2;
+    }
+
+    main {
+      position: relative;
+      min-width: 0;
+      height: 100vh;
+      overflow: hidden;
+      background:
+        linear-gradient(90deg, rgba(0,0,0,0.045) 1px, transparent 1px),
+        linear-gradient(0deg, rgba(0,0,0,0.045) 1px, transparent 1px),
+        #ebe6dc;
+      background-size: 24px 24px;
+    }
+
+    h1 {
+      margin: 0 0 2px;
+      font-size: 18px;
+      font-weight: 720;
+    }
+
+    .subtle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.4;
+    }
+
+    .group {
+      display: grid;
+      gap: 8px;
+      padding: 10px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      background: #fffdf8;
+    }
+
+    .group-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 720;
+      text-transform: uppercase;
+    }
+
+    label {
+      display: grid;
+      gap: 4px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 620;
+    }
+
+    input[type="file"],
+    select,
+    textarea,
+    input[type="color"] {
+      width: 100%;
+      max-width: 100%;
+    }
+
+    input[type="file"],
+    select,
+    textarea {
+      border: 1px solid var(--line);
+      border-radius: 5px;
+      background: white;
+      color: var(--text);
+      font: inherit;
+      font-size: 12px;
+    }
+
+    input[type="file"],
+    select {
+      min-height: 32px;
+      padding: 5px;
+    }
+
+    textarea {
+      min-height: 134px;
+      resize: vertical;
+      padding: 8px;
+      font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+      font-size: 12px;
+      line-height: 1.45;
+      white-space: pre-wrap;
+    }
+
+    .row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      align-items: end;
+    }
+
+    .row-3 {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 8px;
+      align-items: end;
+    }
+
+    .layer-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .layer-button {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      min-width: 0;
+      padding: 5px 7px;
+      border-color: var(--line);
+      background: #fffdf8;
+      color: var(--text);
+    }
+
+    .layer-button.active {
+      border-color: #1f5559;
+      box-shadow: 0 0 0 2px rgba(47, 111, 115, 0.22);
+    }
+
+    .layer-name {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .swatch {
+      width: 14px;
+      height: 14px;
+      flex: 0 0 auto;
+      border: 1px solid rgba(0, 0, 0, 0.25);
+      border-radius: 50%;
+    }
+
+    .control-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .control-row input[type="range"] {
+      flex: 1;
+      min-width: 0;
+    }
+
+    button {
+      min-height: 32px;
+      border: 1px solid #9eb3b5;
+      border-radius: 5px;
+      background: #eef7f7;
+      color: #153b3f;
+      font: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #e1f0f1;
+    }
+
+    button.primary {
+      border-color: #1f5559;
+      background: var(--accent);
+      color: white;
+    }
+
+    button.primary:hover {
+      background: #285f63;
+    }
+
+    button.warn {
+      border-color: #b88b7a;
+      background: #fff0e9;
+      color: #743625;
+    }
+
+    button.warn:hover {
+      background: #ffe4d8;
+    }
+
+    #viewport {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      cursor: crosshair;
+    }
+
+    #viewport.panning {
+      cursor: grabbing;
+    }
+
+    .status {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 4px;
+      padding: 8px;
+      border: 1px solid var(--line);
+      border-radius: 5px;
+      background: #f7fbfb;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.35;
+      min-height: 46px;
+    }
+
+    .status strong {
+      color: var(--text);
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 28px;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: #e4eceb;
+      color: #24484a;
+      font-size: 11px;
+      font-weight: 720;
+    }
+
+    .mini {
+      font-size: 11px;
+      color: var(--muted);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .bottom {
+      margin-top: auto;
+    }
+  </style>
+</head>
+<body>
+  <aside>
+    <header>
+      <h1>Province Picker</h1>
+      <p class="subtle">Vic3 province color sampler</p>
+    </header>
+
+    <section class="group">
+      <div class="group-title">Images <span id="imageSize" class="pill">none</span></div>
+      <label>
+        Province PNG
+        <input id="provinceInput" type="file" accept="image/png,image/bmp,image/jpeg">
+      </label>
+      <label>
+        State / border PNG
+        <input id="overlayInput" type="file" accept="image/png,image/bmp,image/jpeg">
+      </label>
+      <label>
+        State region folder
+        <input id="stateFolderInput" type="file" accept=".txt" webkitdirectory multiple>
+      </label>
+    </section>
+
+    <section class="group">
+      <div class="group-title">View</div>
+      <div class="row">
+        <label>
+          Overlay
+          <select id="overlayMode">
+            <option value="outline">Outline</option>
+            <option value="raw">Raw PNG</option>
+            <option value="off">Off</option>
+          </select>
+        </label>
+        <label>
+          Line width
+          <select id="lineWidth">
+            <option value="1">1 px</option>
+            <option value="2" selected>2 px</option>
+            <option value="3">3 px</option>
+          </select>
+        </label>
+      </div>
+      <div class="row">
+        <label>
+          Line color
+          <input id="lineColor" type="color" value="#ffffff">
+        </label>
+        <label>
+          Active color
+          <input id="selectColor" type="color" value="#ff4d4d">
+        </label>
+      </div>
+      <label>
+        Overlay opacity
+        <div class="control-row">
+          <input id="overlayOpacity" type="range" min="0" max="100" value="90">
+          <span id="overlayOpacityText" class="pill">90</span>
+        </div>
+      </label>
+      <label>
+        Selection opacity
+        <div class="control-row">
+          <input id="selectionOpacity" type="range" min="0" max="100" value="55">
+          <span id="selectionOpacityText" class="pill">55</span>
+        </div>
+      </label>
+      <div class="row-3">
+        <button id="fitButton" type="button">Fit</button>
+        <button id="oneButton" type="button">100%</button>
+        <button id="rebuildButton" type="button">Rebuild</button>
+      </div>
+    </section>
+
+    <section class="group">
+      <div class="group-title">Selection <span id="countPill" class="pill">0</span></div>
+      <div id="layerGrid" class="layer-grid"></div>
+      <div class="row">
+        <label>
+          Format
+          <select id="formatSelect">
+            <option value="quoted" selected>"xABCDEF"</option>
+            <option value="x">xABCDEF</option>
+            <option value="bare">ABCDEF</option>
+            <option value="yaml">[abcdef]</option>
+          </select>
+        </label>
+        <label>
+          Export
+          <select id="exportScope">
+            <option value="active" selected>Active layer</option>
+            <option value="all">All layers</option>
+          </select>
+        </label>
+      </div>
+      <div class="row">
+        <button id="copyButton" type="button" class="primary">Export</button>
+        <button id="clearButton" type="button" class="warn">Clear Layer</button>
+      </div>
+      <textarea id="output" spellcheck="false" readonly></textarea>
+      <div class="row">
+        <button id="clearAllButton" type="button" class="warn">Clear All</button>
+        <button id="invertButton" type="button">Reverse</button>
+      </div>
+    </section>
+
+    <section class="status bottom">
+      <div id="cursorStatus"><strong>Hex</strong> none</div>
+      <div id="workStatus">Ready</div>
+    </section>
+  </aside>
+
+  <main id="stage">
+    <canvas id="viewport"></canvas>
+  </main>
+
+  <script>
+    const stage = document.getElementById("stage");
+    const canvas = document.getElementById("viewport");
+    const ctx = canvas.getContext("2d");
+
+    const provinceInput = document.getElementById("provinceInput");
+    const overlayInput = document.getElementById("overlayInput");
+    const stateFolderInput = document.getElementById("stateFolderInput");
+    const overlayMode = document.getElementById("overlayMode");
+    const lineWidthInput = document.getElementById("lineWidth");
+    const lineColorInput = document.getElementById("lineColor");
+    const selectColorInput = document.getElementById("selectColor");
+    const overlayOpacity = document.getElementById("overlayOpacity");
+    const selectionOpacity = document.getElementById("selectionOpacity");
+    const overlayOpacityText = document.getElementById("overlayOpacityText");
+    const selectionOpacityText = document.getElementById("selectionOpacityText");
+    const fitButton = document.getElementById("fitButton");
+    const oneButton = document.getElementById("oneButton");
+    const rebuildButton = document.getElementById("rebuildButton");
+    const formatSelect = document.getElementById("formatSelect");
+    const exportScope = document.getElementById("exportScope");
+    const layerGrid = document.getElementById("layerGrid");
+    const copyButton = document.getElementById("copyButton");
+    const clearButton = document.getElementById("clearButton");
+    const clearAllButton = document.getElementById("clearAllButton");
+    const invertButton = document.getElementById("invertButton");
+    const output = document.getElementById("output");
+    const imageSize = document.getElementById("imageSize");
+    const countPill = document.getElementById("countPill");
+    const cursorStatus = document.getElementById("cursorStatus");
+    const workStatus = document.getElementById("workStatus");
+
+    const state = {
+      provinceCanvas: null,
+      provinceCtx: null,
+      provinceData: null,
+      rawOverlayCanvas: null,
+      outlineCanvas: null,
+      selectionCanvas: null,
+      selectionCtx: null,
+      layers: [
+        { name: "1 Red", color: "#ff4d4d", selected: new Set() },
+        { name: "2 Blue", color: "#3d7bff", selected: new Set() },
+        { name: "3 Yellow", color: "#ffd84d", selected: new Set() },
+        { name: "4 Green", color: "#33b36b", selected: new Set() }
+      ],
+      activeLayerIndex: 0,
+      stateRegionTexts: [],
+      width: 0,
+      height: 0,
+      viewX: 0,
+      viewY: 0,
+      scale: 1,
+      dpr: window.devicePixelRatio || 1,
+      panning: false,
+      pointerMoved: false,
+      lastPointerX: 0,
+      lastPointerY: 0,
+      spaceDown: false
+    };
+
+    function setStatus(text) {
+      workStatus.textContent = text;
+    }
+
+    function clamp(n, min, max) {
+      return Math.max(min, Math.min(max, n));
+    }
+
+    function rgbToHex(r, g, b) {
+      return [r, g, b].map(v => v.toString(16).padStart(2, "0")).join("").toUpperCase();
+    }
+
+    function hexToRgb(hex) {
+      const clean = hex.replace("#", "");
+      return {
+        r: parseInt(clean.slice(0, 2), 16),
+        g: parseInt(clean.slice(2, 4), 16),
+        b: parseInt(clean.slice(4, 6), 16)
+      };
+    }
+
+    function hexToKey(hex) {
+      return parseInt(hex, 16);
+    }
+
+    function keyFromData(data, idx) {
+      return (data[idx] << 16) | (data[idx + 1] << 8) | data[idx + 2];
+    }
+
+    function makeCanvas(width, height) {
+      const c = document.createElement("canvas");
+      c.width = width;
+      c.height = height;
+      return c;
+    }
+
+    function resizeCanvas() {
+      const rect = stage.getBoundingClientRect();
+      state.dpr = window.devicePixelRatio || 1;
+      canvas.width = Math.max(1, Math.floor(rect.width * state.dpr));
+      canvas.height = Math.max(1, Math.floor(rect.height * state.dpr));
+      render();
+    }
+
+    function fitToView() {
+      if (!state.width || !state.height) return;
+      const rect = stage.getBoundingClientRect();
+      const scale = Math.min(rect.width / state.width, rect.height / state.height);
+      state.scale = scale;
+      state.viewX = (rect.width - state.width * scale) / 2;
+      state.viewY = (rect.height - state.height * scale) / 2;
+      render();
+    }
+
+    function setOneToOne() {
+      if (!state.width || !state.height) return;
+      const rect = stage.getBoundingClientRect();
+      state.scale = 1;
+      state.viewX = (rect.width - state.width) / 2;
+      state.viewY = (rect.height - state.height) / 2;
+      render();
+    }
+
+    function screenToImage(clientX, clientY) {
+      const rect = canvas.getBoundingClientRect();
+      const x = (clientX - rect.left - state.viewX) / state.scale;
+      const y = (clientY - rect.top - state.viewY) / state.scale;
+      return {
+        x: Math.floor(x),
+        y: Math.floor(y)
+      };
+    }
+
+    function isInsideImage(x, y) {
+      return x >= 0 && y >= 0 && x < state.width && y < state.height;
+    }
+
+    function getHexAt(x, y) {
+      if (!state.provinceData || !isInsideImage(x, y)) return null;
+      const idx = (y * state.width + x) * 4;
+      const data = state.provinceData.data;
+      if (data[idx + 3] === 0) return null;
+      return rgbToHex(data[idx], data[idx + 1], data[idx + 2]);
+    }
+
+    function activeLayer() {
+      return state.layers[state.activeLayerIndex];
+    }
+
+    function allSelectedCount() {
+      return state.layers.reduce((sum, layer) => sum + layer.selected.size, 0);
+    }
+
+    function getLayerForHex(hex) {
+      return state.layers.findIndex(layer => layer.selected.has(hex));
+    }
+
+    function formatValues(values) {
+      if (formatSelect.value === "quoted") {
+        return values.map(hex => `"x${hex}"`).join(" ");
+      }
+      if (formatSelect.value === "x") {
+        return values.map(hex => `x${hex}`).join(" ");
+      }
+      if (formatSelect.value === "bare") {
+        return values.join(" ");
+      }
+      return `[${values.map(hex => hex.toLowerCase()).join(", ")}]`;
+    }
+
+    function formatSelection() {
+      if (exportScope.value === "all") {
+        const sections = state.layers
+          .filter(layer => layer.selected.size)
+          .map(layer => {
+            const values = Array.from(layer.selected);
+            return `# ${layer.name}\n${formatValues(values)}`;
+          });
+        return sections.join("\n\n");
+      }
+      return formatValues(Array.from(activeLayer().selected));
+    }
+
+    function updateLayerControls() {
+      layerGrid.innerHTML = "";
+      state.layers.forEach((layer, index) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = `layer-button${index === state.activeLayerIndex ? " active" : ""}`;
+        button.dataset.layer = String(index);
+        button.innerHTML = `
+          <span class="layer-name">
+            <span class="swatch" style="background: ${layer.color}"></span>
+            <span>${layer.name}</span>
+          </span>
+          <span class="pill">${layer.selected.size}</span>
+        `;
+        button.addEventListener("click", () => setActiveLayer(index));
+        layerGrid.appendChild(button);
+      });
+      selectColorInput.value = activeLayer().color;
+    }
+
+    function updateOutput() {
+      output.value = formatSelection();
+      countPill.textContent = `${activeLayer().selected.size}/${allSelectedCount()}`;
+      updateLayerControls();
+    }
+
+    function updateSelectionMaskForHex(hex, layerIndex) {
+      if (!state.provinceData || !state.selectionCanvas) return;
+      const target = hexToKey(hex);
+      const color = layerIndex === -1 ? null : hexToRgb(state.layers[layerIndex].color);
+      const w = state.width;
+      const h = state.height;
+      const src = state.provinceData.data;
+      const image = state.selectionCtx.getImageData(0, 0, w, h);
+      const dst = image.data;
+      const alpha = layerIndex === -1 ? 0 : 255;
+
+      for (let i = 0; i < src.length; i += 4) {
+        if (((src[i] << 16) | (src[i + 1] << 8) | src[i + 2]) === target) {
+          dst[i] = color ? color.r : 0;
+          dst[i + 1] = color ? color.g : 0;
+          dst[i + 2] = color ? color.b : 0;
+          dst[i + 3] = alpha;
+        }
+      }
+
+      state.selectionCtx.putImageData(image, 0, 0);
+    }
+
+    function rebuildSelectionMask() {
+      if (!state.selectionCanvas || !state.provinceData) return;
+      const w = state.width;
+      const h = state.height;
+      const src = state.provinceData.data;
+      const image = state.selectionCtx.createImageData(w, h);
+      const dst = image.data;
+      const selectedByKey = new Map();
+      const colors = state.layers.map(layer => hexToRgb(layer.color));
+
+      state.layers.forEach((layer, index) => {
+        for (const hex of layer.selected) {
+          selectedByKey.set(hexToKey(hex), index);
+        }
+      });
+
+      for (let i = 0; i < src.length; i += 4) {
+        const layerIndex = selectedByKey.get((src[i] << 16) | (src[i + 1] << 8) | src[i + 2]);
+        if (layerIndex === undefined) continue;
+        const color = colors[layerIndex];
+        dst[i] = color.r;
+        dst[i + 1] = color.g;
+        dst[i + 2] = color.b;
+        dst[i + 3] = 255;
+      }
+
+      state.selectionCtx.putImageData(image, 0, 0);
+      render();
+    }
+
+    function clearLayer(index = state.activeLayerIndex) {
+      state.layers[index].selected.clear();
+      rebuildSelectionMask();
+      updateOutput();
+    }
+
+    function clearAllSelection() {
+      for (const layer of state.layers) {
+        layer.selected.clear();
+      }
+      if (state.selectionCtx) {
+        state.selectionCtx.clearRect(0, 0, state.width, state.height);
+      }
+      updateOutput();
+      render();
+    }
+
+    function setActiveLayer(index) {
+      state.activeLayerIndex = index;
+      updateOutput();
+      setStatus(`Active layer: ${activeLayer().name}`);
+    }
+
+    function setHexLayer(hex, layerIndex) {
+      for (const layer of state.layers) {
+        layer.selected.delete(hex);
+      }
+      if (layerIndex !== -1) {
+        state.layers[layerIndex].selected.add(hex);
+      }
+      updateSelectionMaskForHex(hex, layerIndex);
+    }
+
+    function selectHex(hex, additive) {
+      if (!hex) return;
+      if (!additive) {
+        activeLayer().selected.clear();
+      }
+      const currentLayerIndex = getLayerForHex(hex);
+      if (additive && currentLayerIndex === state.activeLayerIndex) {
+        setHexLayer(hex, -1);
+      } else {
+        setHexLayer(hex, state.activeLayerIndex);
+      }
+      if (!additive) rebuildSelectionMask();
+      updateOutput();
+      render();
+    }
+
+    function drawImageLayer(source, alpha) {
+      if (!source) return;
+      ctx.globalAlpha = alpha;
+      ctx.drawImage(source, 0, 0, state.width, state.height);
+      ctx.globalAlpha = 1;
+    }
+
+    function render() {
+      const rect = stage.getBoundingClientRect();
+      const cssWidth = rect.width;
+      const cssHeight = rect.height;
+      ctx.setTransform(state.dpr, 0, 0, state.dpr, 0, 0);
+      ctx.clearRect(0, 0, cssWidth, cssHeight);
+
+      if (!state.provinceCanvas) {
+        ctx.fillStyle = "#ebe6dc";
+        ctx.fillRect(0, 0, cssWidth, cssHeight);
+        return;
+      }
+
+      ctx.save();
+      ctx.imageSmoothingEnabled = false;
+      ctx.translate(state.viewX, state.viewY);
+      ctx.scale(state.scale, state.scale);
+      ctx.drawImage(state.provinceCanvas, 0, 0);
+
+      if (overlayMode.value === "raw") {
+        drawImageLayer(state.rawOverlayCanvas, Number(overlayOpacity.value) / 100);
+      } else if (overlayMode.value === "outline") {
+        drawImageLayer(state.outlineCanvas, Number(overlayOpacity.value) / 100);
+      }
+
+      drawImageLayer(state.selectionCanvas, Number(selectionOpacity.value) / 100);
+      ctx.restore();
+    }
+
+    async function loadImageFile(file) {
+      return new Promise((resolve, reject) => {
+        const url = URL.createObjectURL(file);
+        const image = new Image();
+        image.onload = () => {
+          URL.revokeObjectURL(url);
+          resolve(image);
+        };
+        image.onerror = () => {
+          URL.revokeObjectURL(url);
+          reject(new Error(`Could not load ${file.name}`));
+        };
+        image.src = url;
+      });
+    }
+
+    async function loadProvincePng(file) {
+      setStatus(`Loading ${file.name}`);
+      const image = await loadImageFile(file);
+      state.width = image.naturalWidth;
+      state.height = image.naturalHeight;
+
+      state.provinceCanvas = makeCanvas(state.width, state.height);
+      state.provinceCtx = state.provinceCanvas.getContext("2d", { willReadFrequently: true });
+      state.provinceCtx.imageSmoothingEnabled = false;
+      state.provinceCtx.drawImage(image, 0, 0);
+      state.provinceData = state.provinceCtx.getImageData(0, 0, state.width, state.height);
+
+      state.selectionCanvas = makeCanvas(state.width, state.height);
+      state.selectionCtx = state.selectionCanvas.getContext("2d", { willReadFrequently: true });
+      state.rawOverlayCanvas = null;
+      state.outlineCanvas = null;
+      for (const layer of state.layers) {
+        layer.selected.clear();
+      }
+
+      imageSize.textContent = `${state.width}x${state.height}`;
+      updateOutput();
+      fitToView();
+      setStatus("Province PNG loaded");
+
+      if (state.stateRegionTexts.length) {
+        setTimeout(buildStateRegionOutline, 30);
+      }
+    }
+
+    async function loadOverlayPng(file) {
+      if (!state.provinceCanvas) {
+        setStatus("Load Province PNG first");
+        return;
+      }
+      setStatus(`Loading ${file.name}`);
+      const image = await loadImageFile(file);
+      const c = makeCanvas(state.width, state.height);
+      const cctx = c.getContext("2d", { willReadFrequently: true });
+      cctx.imageSmoothingEnabled = false;
+      cctx.drawImage(image, 0, 0, state.width, state.height);
+      state.rawOverlayCanvas = c;
+      state.outlineCanvas = buildEdgeCanvasFromCanvas(c);
+      overlayMode.value = "outline";
+      setStatus("Overlay PNG loaded");
+      render();
+    }
+
+    function parseStateRegions(texts) {
+      const mapping = new Map();
+      const statePattern = /^\s*(STATE_[A-Za-z0-9_]+)\s*=\s*\{[\s\S]*?provinces\s*=\s*\{([^}]*)\}/gm;
+      const hexPattern = /"?x([0-9A-Fa-f]{6})"?/g;
+      let stateIndex = 1;
+      let states = 0;
+      let provinces = 0;
+
+      for (const text of texts) {
+        let match;
+        while ((match = statePattern.exec(text)) !== null) {
+          const stateName = match[1];
+          const block = match[2];
+          let hexMatch;
+          let found = false;
+          while ((hexMatch = hexPattern.exec(block)) !== null) {
+            mapping.set(parseInt(hexMatch[1], 16), stateIndex);
+            provinces += 1;
+            found = true;
+          }
+          if (found) {
+            stateIndex += 1;
+            states += 1;
+          }
+        }
+      }
+
+      return { mapping, states, provinces };
+    }
+
+    function setOutlinePixel(data, width, height, x, y, color, radius) {
+      for (let dy = -radius; dy <= radius; dy += 1) {
+        const yy = y + dy;
+        if (yy < 0 || yy >= height) continue;
+        for (let dx = -radius; dx <= radius; dx += 1) {
+          const xx = x + dx;
+          if (xx < 0 || xx >= width) continue;
+          const idx = (yy * width + xx) * 4;
+          data[idx] = color.r;
+          data[idx + 1] = color.g;
+          data[idx + 2] = color.b;
+          data[idx + 3] = 255;
+        }
+      }
+    }
+
+    function buildStateRegionOutline() {
+      if (!state.provinceData || !state.stateRegionTexts.length) return;
+      setStatus("Building state outline");
+      const parsed = parseStateRegions(state.stateRegionTexts);
+      const w = state.width;
+      const h = state.height;
+      const src = state.provinceData.data;
+      const out = makeCanvas(w, h);
+      const outCtx = out.getContext("2d", { willReadFrequently: true });
+      const image = outCtx.createImageData(w, h);
+      const dst = image.data;
+      const color = hexToRgb(lineColorInput.value);
+      const radius = Math.max(0, Number(lineWidthInput.value) - 1);
+
+      for (let y = 0; y < h; y += 1) {
+        const row = y * w;
+        for (let x = 0; x < w; x += 1) {
+          const idx = (row + x) * 4;
+          const key = keyFromData(src, idx);
+          const current = parsed.mapping.get(key) || 0;
+          let edge = false;
+
+          if (x + 1 < w) {
+            const rightKey = keyFromData(src, idx + 4);
+            const right = parsed.mapping.get(rightKey) || 0;
+            edge = edge || current !== right;
+          }
+          if (y + 1 < h) {
+            const downIdx = ((y + 1) * w + x) * 4;
+            const downKey = keyFromData(src, downIdx);
+            const down = parsed.mapping.get(downKey) || 0;
+            edge = edge || current !== down;
+          }
+
+          if (edge && current !== 0) {
+            setOutlinePixel(dst, w, h, x, y, color, radius);
+          }
+        }
+      }
+
+      outCtx.putImageData(image, 0, 0);
+      state.outlineCanvas = out;
+      overlayMode.value = "outline";
+      setStatus(`Outline: ${parsed.states} states, ${parsed.provinces} province refs`);
+      render();
+    }
+
+    function buildEdgeCanvasFromCanvas(sourceCanvas) {
+      const w = sourceCanvas.width;
+      const h = sourceCanvas.height;
+      const sourceCtx = sourceCanvas.getContext("2d", { willReadFrequently: true });
+      const src = sourceCtx.getImageData(0, 0, w, h).data;
+      const out = makeCanvas(w, h);
+      const outCtx = out.getContext("2d", { willReadFrequently: true });
+      const image = outCtx.createImageData(w, h);
+      const dst = image.data;
+      const color = hexToRgb(lineColorInput.value);
+      const radius = Math.max(0, Number(lineWidthInput.value) - 1);
+      const threshold = 22;
+
+      function diffAt(a, b) {
+        return Math.abs(src[a] - src[b]) + Math.abs(src[a + 1] - src[b + 1]) + Math.abs(src[a + 2] - src[b + 2]);
+      }
+
+      for (let y = 0; y < h; y += 1) {
+        const row = y * w;
+        for (let x = 0; x < w; x += 1) {
+          const idx = (row + x) * 4;
+          let edge = false;
+          if (x + 1 < w) edge = edge || diffAt(idx, idx + 4) > threshold;
+          if (y + 1 < h) edge = edge || diffAt(idx, ((y + 1) * w + x) * 4) > threshold;
+          if (edge) setOutlinePixel(dst, w, h, x, y, color, radius);
+        }
+      }
+
+      outCtx.putImageData(image, 0, 0);
+      return out;
+    }
+
+    async function loadStateRegionFolder(files) {
+      const txtFiles = Array.from(files).filter(file => file.name.toLowerCase().endsWith(".txt"));
+      if (!txtFiles.length) {
+        setStatus("No .txt files found");
+        return;
+      }
+      setStatus(`Reading ${txtFiles.length} files`);
+      state.stateRegionTexts = await Promise.all(txtFiles.map(file => file.text()));
+      setStatus(`State region files loaded: ${txtFiles.length}`);
+      if (state.provinceData) {
+        setTimeout(buildStateRegionOutline, 30);
+      }
+    }
+
+    async function copyExport() {
+      updateOutput();
+      output.focus();
+      output.select();
+      const text = output.value;
+      const count = exportScope.value === "all" ? allSelectedCount() : activeLayer().selected.size;
+      try {
+        await navigator.clipboard.writeText(text);
+        setStatus(`Copied ${count} hex values`);
+      } catch (error) {
+        document.execCommand("copy");
+        setStatus(`Selected ${count} hex values`);
+      }
+    }
+
+    provinceInput.addEventListener("change", event => {
+      const file = event.target.files && event.target.files[0];
+      if (file) loadProvincePng(file).catch(error => setStatus(error.message));
+    });
+
+    overlayInput.addEventListener("change", event => {
+      const file = event.target.files && event.target.files[0];
+      if (file) loadOverlayPng(file).catch(error => setStatus(error.message));
+    });
+
+    stateFolderInput.addEventListener("change", event => {
+      if (event.target.files) loadStateRegionFolder(event.target.files).catch(error => setStatus(error.message));
+    });
+
+    overlayOpacity.addEventListener("input", () => {
+      overlayOpacityText.textContent = overlayOpacity.value;
+      render();
+    });
+
+    selectionOpacity.addEventListener("input", () => {
+      selectionOpacityText.textContent = selectionOpacity.value;
+      render();
+    });
+
+    overlayMode.addEventListener("change", render);
+    formatSelect.addEventListener("change", updateOutput);
+    exportScope.addEventListener("change", updateOutput);
+
+    lineColorInput.addEventListener("input", () => {
+      if (state.stateRegionTexts.length && state.provinceData) {
+        buildStateRegionOutline();
+      } else if (state.rawOverlayCanvas) {
+        state.outlineCanvas = buildEdgeCanvasFromCanvas(state.rawOverlayCanvas);
+        render();
+      }
+    });
+
+    lineWidthInput.addEventListener("change", () => {
+      if (state.stateRegionTexts.length && state.provinceData) {
+        buildStateRegionOutline();
+      } else if (state.rawOverlayCanvas) {
+        state.outlineCanvas = buildEdgeCanvasFromCanvas(state.rawOverlayCanvas);
+        render();
+      }
+    });
+
+    selectColorInput.addEventListener("input", () => {
+      activeLayer().color = selectColorInput.value;
+      updateOutput();
+      rebuildSelectionMask();
+    });
+    fitButton.addEventListener("click", fitToView);
+    oneButton.addEventListener("click", setOneToOne);
+    rebuildButton.addEventListener("click", () => {
+      if (state.stateRegionTexts.length && state.provinceData) {
+        buildStateRegionOutline();
+      } else if (state.rawOverlayCanvas) {
+        state.outlineCanvas = buildEdgeCanvasFromCanvas(state.rawOverlayCanvas);
+        render();
+      }
+    });
+    copyButton.addEventListener("click", copyExport);
+    clearButton.addEventListener("click", () => clearLayer());
+    clearAllButton.addEventListener("click", clearAllSelection);
+    invertButton.addEventListener("click", () => {
+      output.value = output.value.split(/\s+/).filter(Boolean).reverse().join(" ");
+      output.focus();
+      output.select();
+      document.execCommand("copy");
+      setStatus("Output order reversed");
+    });
+
+    canvas.addEventListener("contextmenu", event => event.preventDefault());
+
+    canvas.addEventListener("pointerdown", event => {
+      state.pointerMoved = false;
+      const panButton = event.button === 1 || event.button === 2 || state.spaceDown;
+      if (panButton) {
+        state.panning = true;
+        state.lastPointerX = event.clientX;
+        state.lastPointerY = event.clientY;
+        canvas.classList.add("panning");
+        canvas.setPointerCapture(event.pointerId);
+      }
+    });
+
+    canvas.addEventListener("pointermove", event => {
+      const pos = screenToImage(event.clientX, event.clientY);
+      const hex = getHexAt(pos.x, pos.y);
+      cursorStatus.innerHTML = `<strong>Hex</strong> ${hex ? `x${hex}` : "none"} (${pos.x}, ${pos.y})`;
+
+      if (state.panning) {
+        const dx = event.clientX - state.lastPointerX;
+        const dy = event.clientY - state.lastPointerY;
+        if (Math.abs(dx) + Math.abs(dy) > 1) state.pointerMoved = true;
+        state.viewX += dx;
+        state.viewY += dy;
+        state.lastPointerX = event.clientX;
+        state.lastPointerY = event.clientY;
+        render();
+      }
+    });
+
+    canvas.addEventListener("pointerup", event => {
+      if (state.panning) {
+        state.panning = false;
+        canvas.classList.remove("panning");
+        canvas.releasePointerCapture(event.pointerId);
+      }
+    });
+
+    canvas.addEventListener("click", event => {
+      if (state.pointerMoved) return;
+      const pos = screenToImage(event.clientX, event.clientY);
+      const hex = getHexAt(pos.x, pos.y);
+      if (!hex) return;
+      selectHex(hex, event.ctrlKey || event.metaKey);
+    });
+
+    canvas.addEventListener("wheel", event => {
+      if (!state.provinceCanvas) return;
+      event.preventDefault();
+      const rect = canvas.getBoundingClientRect();
+      const mx = event.clientX - rect.left;
+      const my = event.clientY - rect.top;
+      const beforeX = (mx - state.viewX) / state.scale;
+      const beforeY = (my - state.viewY) / state.scale;
+      const zoom = Math.exp(-event.deltaY * 0.001);
+      state.scale = clamp(state.scale * zoom, 0.02, 64);
+      state.viewX = mx - beforeX * state.scale;
+      state.viewY = my - beforeY * state.scale;
+      render();
+    }, { passive: false });
+
+    window.addEventListener("keydown", event => {
+      if (event.code === "Space") {
+        state.spaceDown = true;
+        event.preventDefault();
+      }
+      if (event.key === "Escape") {
+        clearLayer();
+      }
+      if (/^[1-4]$/.test(event.key)) {
+        setActiveLayer(Number(event.key) - 1);
+      }
+      if (event.key === "f" || event.key === "F") {
+        fitToView();
+      }
+    });
+
+    window.addEventListener("keyup", event => {
+      if (event.code === "Space") {
+        state.spaceDown = false;
+      }
+    });
+
+    window.addEventListener("resize", resizeCanvas);
+    updateOutput();
+    resizeCanvas();
+  </script>
+</body>
+</html>

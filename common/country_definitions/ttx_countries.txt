@@ -7,7 +7,7 @@ NKR = {
 	tier = empire
 
 	cultures = { korean manchu }
-	capital = STATE_SOUTHERN_MANCHURIA
+	capital = STATE_TTX_GUNGNAE
 
 	primary_unit_color = { 128 36 42 }
 	secondary_unit_color = { 35 35 35 }

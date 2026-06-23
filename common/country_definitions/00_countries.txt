@@ -1996,7 +1996,7 @@ MCH = {
 	tier = kingdom
 
 	cultures = { manchu }
-	capital = STATE_SOUTHERN_MANCHURIA
+	capital = STATE_TTX_BUYEO
 	is_named_from_capital = yes
 }
 

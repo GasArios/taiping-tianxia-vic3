@@ -1,4 +1,4 @@
-﻿POPS = {
+POPS = {
 	s:STATE_DZUNGARIA = {
 		region_state:CHI = {
 			# Based off estimates by James Millward and Wang Xilong
@@ -419,44 +419,155 @@
 			}
 		}
 	}
-	s:STATE_SOUTHERN_MANCHURIA = {
+	s:STATE_TTX_GUNGNAE = {
 		region_state:NKR = {
 			create_pop = {
 				culture = manchu
-				size = 5210800
+				size = 313613
 			}
 			create_pop = {
 				culture = han # nanfaren
-				size = 2511992
+				size = 151185
 			}
 			create_pop = {
 				culture = han # nanfaren
-				size = 511992
+				size = 30814
 				religion = mahayana
 			}
 			create_pop = {
 				culture = korean
-				size = 504000
+				size = 30333
 			}
 			create_pop = {
 				culture = mongol
-				size = 80412
+				size = 4840
 			}
 		}
 	}
-	s:STATE_NORTHERN_MANCHURIA = {
+	s:STATE_TTX_JEONGSEO = {
 		region_state:NKR = {
 			create_pop = {
 				culture = manchu
-				size = 2821200
+				size = 904653
 			}
 			create_pop = {
-				culture = siberian
-				size = 32000
+				culture = han # nanfaren
+				size = 436110
+			}
+			create_pop = {
+				culture = han # nanfaren
+				size = 88888
+				religion = mahayana
+			}
+			create_pop = {
+				culture = korean
+				size = 87500
 			}
 			create_pop = {
 				culture = mongol
-				size = 236404
+				size = 13960
+			}
+		}
+	}
+	s:STATE_TTX_BUYEO = {
+		region_state:NKR = {
+			create_pop = {
+				culture = manchu
+				size = 2593338
+			}
+			create_pop = {
+				culture = han # nanfaren
+				size = 1250181
+			}
+			create_pop = {
+				culture = han # nanfaren
+				size = 254811
+				religion = mahayana
+			}
+			create_pop = {
+				culture = korean
+				size = 250834
+			}
+			create_pop = {
+				culture = mongol
+				size = 40020
+			}
+		}
+	}
+	s:STATE_TTX_HEUKSU = {
+		region_state:NKR = {
+			create_pop = {
+				culture = manchu
+				size = 1407396
+			}
+			create_pop = {
+				culture = han # nanfaren
+				size = 674516
+			}
+			create_pop = {
+				culture = han # nanfaren
+				size = 137479
+				religion = mahayana
+			}
+			create_pop = {
+				culture = korean
+				size = 135333
+			}
+			create_pop = {
+				culture = mongol
+				size = 21592
+			}
+			create_pop = {
+				culture = siberian
+				size = 67800
+			}
+		}
+	}
+	s:STATE_TTX_ANWON = {
+		region_state:NKR = {
+			create_pop = {
+				culture = manchu
+				size = 610000
+			}
+			create_pop = {
+				culture = siberian
+				size = 8000
+			}
+			create_pop = {
+				culture = mongol
+				size = 86404
+			}
+		}
+	}
+	s:STATE_TTX_CHEOLLI = {
+		region_state:NKR = {
+			create_pop = {
+				culture = manchu
+				size = 730000
+			}
+			create_pop = {
+				culture = siberian
+				size = 14000
+			}
+			create_pop = {
+				culture = mongol
+				size = 50000
+			}
+		}
+	}
+	s:STATE_TTX_MAKGIL = {
+		region_state:NKR = {
+			create_pop = {
+				culture = manchu
+				size = 1481200
+			}
+			create_pop = {
+				culture = siberian
+				size = 10000
+			}
+			create_pop = {
+				culture = mongol
+				size = 100000
 			}
 		}
 	}

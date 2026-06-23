@@ -352,10 +352,10 @@ assign_state_name_region_manchuria = {
     if = {
         limit = {
             state_region = {
-                s:STATE_OUTER_MANCHURIA ?= this
+                s:STATE_TTX_HEUKSU ?= this
             }
         }
-        STATE_OUTER_MANCHURIA_state_name_assign = yes
+        STATE_TTX_HEUKSU_state_name_assign = yes
     }
     if = {
         limit = {
@@ -1830,7 +1830,7 @@ STATE_KURNOOL_state_name_assign = {
     }
 }
 
-STATE_OUTER_MANCHURIA_state_name_assign = {
+STATE_TTX_HEUKSU_state_name_assign = {
     if = {
         limit = {
             owner = {
@@ -1840,7 +1840,7 @@ STATE_OUTER_MANCHURIA_state_name_assign = {
             }
         }
 
-        set_state_name = STATE_OUTER_MANCHURIA_russian
+        set_state_name = STATE_TTX_HEUKSU_russian
         set_hub_names = russian
     }
     else_if = {
@@ -1852,7 +1852,7 @@ STATE_OUTER_MANCHURIA_state_name_assign = {
             }
         }
 
-        set_state_name = STATE_OUTER_MANCHURIA_japanese
+        set_state_name = STATE_TTX_HEUKSU_japanese
         set_hub_names = japanese
     }
     else = {

@@ -12,8 +12,10 @@
 기존 한반도 소유권은 바닐라 고려를 유지했다.
 추가로 만주 3개 주를 고려에 배정했다.
 
-- `STATE_OUTER_MANCHURIA`
-- `STATE_SOUTHERN_MANCHURIA`
+- `STATE_TTX_GUNGNAE`
+- `STATE_TTX_JEONGSEO`
+- `STATE_TTX_BUYEO`
+- `STATE_TTX_HEUKSU`
 - `STATE_NORTHERN_MANCHURIA`
 
 ### 북연 `BEI`

@@ -285,18 +285,6 @@ POPS = {
 			}
 		}
 	}
-	s:STATE_OUTER_MANCHURIA = { #DONE
-		region_state:NKR = {
-			create_pop = {
-				culture = siberian
-				size = 67800
-			}
-			create_pop = {
-				culture = manchu
-				size = 8200
-			}
-		}
-	}
 	s:STATE_AMUR = { #DONE
 		region_state:NKR = {
 			create_pop = {

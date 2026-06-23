@@ -1,4 +1,4 @@
-﻿BUILDINGS={
+BUILDINGS={
 	s:STATE_DZUNGARIA={
 		region_state:CHI={
 			create_building={
@@ -575,11 +575,7 @@
 		region_state:BEI={
 		}
 	}
-	s:STATE_OUTER_MANCHURIA={
-		region_state:NKR={
-		}
-	}
-	s:STATE_SOUTHERN_MANCHURIA={
+	s:STATE_TTX_GUNGNAE={
 		region_state:NKR={
 			create_building={
 				building="building_government_administration"
@@ -592,6 +588,14 @@
 				reserves=1
 				activate_production_methods={ "pm_horizontal_drawer_cabinets" "pm_professional_bureaucrats" "pm_religious_bureaucrats" }
 			}
+		}
+	}
+	s:STATE_TTX_JEONGSEO={
+		region_state:NKR={
+		}
+	}
+	s:STATE_TTX_BUYEO={
+		region_state:NKR={
 			create_building={
 				building="building_iron_mine"
 				add_ownership={
@@ -599,24 +603,11 @@
 						type="building_iron_mine"
 						country="c:NKR"
 						levels=4
-						region="STATE_SOUTHERN_MANCHURIA"
+						region="STATE_TTX_BUYEO"
 					}
 				}
 				reserves=1
 				activate_production_methods={ "pm_picks_and_shovels_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts"  }
-			}
-			create_building={
-				building="building_logging_camp"
-				add_ownership={
-					building={
-						type="building_logging_camp"
-						country="c:NKR"
-						levels=9
-						region="STATE_SOUTHERN_MANCHURIA"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_saw_mills"  "pm_no_equipment" "pm_road_carts" "pm_hardwood" }
 			}
 			create_building={
 				building="building_livestock_ranch"
@@ -625,7 +616,7 @@
 						type="building_manor_house"
 						country="c:NKR"
 						levels=3
-						region="STATE_SOUTHERN_MANCHURIA"
+						region="STATE_TTX_BUYEO"
 					}
 				}
 				reserves=1
@@ -633,7 +624,7 @@
 			}
 		}
 	}
-	s:STATE_NORTHERN_MANCHURIA={
+	s:STATE_TTX_HEUKSU={
 		region_state:NKR={
 			create_building={
 				building="building_logging_camp"
@@ -641,8 +632,59 @@
 					building={
 						type="building_logging_camp"
 						country="c:NKR"
-						levels=8
-						region="STATE_NORTHERN_MANCHURIA"
+						levels=9
+						region="STATE_TTX_HEUKSU"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_saw_mills"  "pm_no_equipment" "pm_road_carts" "pm_hardwood" }
+			}
+		}
+	}
+	s:STATE_TTX_ANWON={
+		region_state:NKR={
+			create_building={
+				building="building_logging_camp"
+				add_ownership={
+					building={
+						type="building_logging_camp"
+						country="c:NKR"
+						levels=2
+						region="STATE_TTX_ANWON"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_saw_mills"  "pm_no_equipment" "pm_road_carts" "pm_hardwood" }
+			}
+		}
+	}
+	s:STATE_TTX_CHEOLLI={
+		region_state:NKR={
+			create_building={
+				building="building_logging_camp"
+				add_ownership={
+					building={
+						type="building_logging_camp"
+						country="c:NKR"
+						levels=4
+						region="STATE_TTX_CHEOLLI"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_saw_mills"  "pm_no_equipment" "pm_road_carts" "pm_hardwood" }
+			}
+		}
+	}
+	s:STATE_TTX_MAKGIL={
+		region_state:NKR={
+			create_building={
+				building="building_logging_camp"
+				add_ownership={
+					building={
+						type="building_logging_camp"
+						country="c:NKR"
+						levels=2
+						region="STATE_TTX_MAKGIL"
 					}
 				}
 				reserves=1
@@ -655,7 +697,7 @@
 						type="building_manor_house"
 						country="c:NKR"
 						levels=2
-						region="STATE_NORTHERN_MANCHURIA"
+						region="STATE_TTX_MAKGIL"
 					}
 				}
 				reserves=1
