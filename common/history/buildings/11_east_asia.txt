@@ -1,4 +1,4 @@
-BUILDINGS={
+﻿BUILDINGS={
 	s:STATE_DZUNGARIA={
 		region_state:CHI={
 			create_building={
@@ -363,23 +363,33 @@ BUILDINGS={
 			}
 		}
 	}
-	s:STATE_HINGGAN={
+	s:STATE_TTX_CHAHAR={
 		region_state:MGL={
 			create_building={
 				building="building_livestock_ranch"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:MGL"
-						levels=1
-						region="STATE_HINGGAN"
-					}
-				}
+				add_ownership={ building={ type="building_manor_house" country="c:MGL" levels=1 region="STATE_TTX_CHAHAR" } }
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
 			}
 		}
 	}
+	s:STATE_TTX_WUCHUAN={
+		region_state:MGL={
+			create_building={
+				building="building_livestock_ranch"
+				add_ownership={ building={ type="building_manor_house" country="c:MGL" levels=1 region="STATE_TTX_WUCHUAN" } }
+				reserves=1
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
+			}
+		}
+	}
+	s:STATE_TTX_YUNZHONG={
+		region_state:BEI={
+			create_building={ building="building_coal_mine" add_ownership={ building={ type="building_coal_mine" country="c:BEI" levels=2 region="STATE_TTX_YUNZHONG" } } reserves=1 activate_production_methods={ "pm_picks_and_shovels_building_coal_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
+			create_building={ building="building_iron_mine" add_ownership={ building={ type="building_iron_mine" country="c:BEI" levels=1 region="STATE_TTX_YUNZHONG" } } reserves=1 activate_production_methods={ "pm_picks_and_shovels_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" } }
+		}
+	}
+
 	s:STATE_GUANGXI={
 		region_state:JIN={
 			create_building={
@@ -560,6 +570,54 @@ BUILDINGS={
 					}
 				}
 				activate_production_methods={ "pm_naval_fortification_basic"  }
+			}
+		}
+	}
+
+	s:STATE_JEHOL={
+		region_state:BEI={
+			create_building={
+				building="building_wheat_farm"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:BEI"
+						levels=2
+						region="STATE_JEHOL"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_simple_farming" "pm_tools_disabled" "pm_citrus_orchards" }
+			}
+			create_building={
+				building="building_logging_camp"
+				add_ownership={
+					building={
+						type="building_logging_camp"
+						country="c:BEI"
+						levels=2
+						region="STATE_JEHOL"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_saw_mills" "pm_no_hardwood" "pm_no_equipment" "pm_road_carts" }
+			}
+		}
+	}
+	s:STATE_YOBUK={
+		region_state:BEI={
+			create_building={
+				building="building_livestock_ranch"
+				add_ownership={
+					building={
+						type="building_manor_house"
+						country="c:BEI"
+						levels=1
+						region="STATE_YOBUK"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
 			}
 		}
 	}
@@ -2035,50 +2093,39 @@ BUILDINGS={
 			}
 		}
 	}
-	s:STATE_ULIASTAI={
+	s:STATE_TTX_KHOVD={
 		region_state:MGL={
 			create_building={
 				building="building_livestock_ranch"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:MGL"
-						levels=3
-						region="STATE_ULIASTAI"
-					}
-				}
+				add_ownership={ building={ type="building_manor_house" country="c:MGL" levels=1 region="STATE_TTX_KHOVD" } }
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
 			}
 		}
 	}
-	s:STATE_URGA={
+	s:STATE_TTX_URGA={
 		region_state:MGL={
 			create_building={
 				building="building_livestock_ranch"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:MGL"
-						levels=5
-						region="STATE_URGA"
-					}
-				}
+				add_ownership={ building={ type="building_manor_house" country="c:MGL" levels=4 region="STATE_TTX_URGA" } }
 				reserves=1
-				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated"  }
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
 			}
 			create_building={
 				building="building_wheat_farm"
-				add_ownership={
-					building={
-						type="building_manor_house"
-						country="c:MGL"
-						levels=3
-						region="STATE_URGA"
-					}
-				}
+				add_ownership={ building={ type="building_manor_house" country="c:MGL" levels=3 region="STATE_TTX_URGA" } }
 				reserves=1
-				activate_production_methods={ "pm_simple_farming"  "pm_tools_disabled" "pm_no_secondary" }
+				activate_production_methods={ "pm_simple_farming" "pm_tools_disabled" "pm_no_secondary" }
+			}
+		}
+	}
+	s:STATE_TTX_ONON={
+		region_state:MGL={
+			create_building={
+				building="building_livestock_ranch"
+				add_ownership={ building={ type="building_manor_house" country="c:MGL" levels=3 region="STATE_TTX_ONON" } }
+				reserves=1
+				activate_production_methods={ "pm_open_air_stockyards" "pm_simple_ranch" "pm_standard_fences" "pm_unrefrigerated" }
 			}
 		}
 	}

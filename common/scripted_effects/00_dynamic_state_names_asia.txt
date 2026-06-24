@@ -344,14 +344,6 @@ assign_state_name_region_manchuria = {
     if = {
         limit = {
             state_region = {
-                s:STATE_AMUR ?= this
-            }
-        }
-        STATE_AMUR_state_name_assign = yes
-    }
-    if = {
-        limit = {
-            state_region = {
                 s:STATE_TTX_HEUKSU ?= this
             }
         }
@@ -372,6 +364,38 @@ assign_state_name_region_manchuria = {
             }
         }
         STATE_TTX_GUANDONG_state_name_assign = yes
+    }
+    if = {
+        limit = {
+            state_region = {
+                s:STATE_TTX_CHAHAR ?= this
+            }
+        }
+        STATE_TTX_CHAHAR_state_name_assign = yes
+    }
+    if = {
+        limit = {
+            state_region = {
+                s:STATE_TTX_WUCHUAN ?= this
+            }
+        }
+        STATE_TTX_WUCHUAN_state_name_assign = yes
+    }
+    if = {
+        limit = {
+            state_region = {
+                s:STATE_TTX_URGA ?= this
+            }
+        }
+        STATE_TTX_URGA_state_name_assign = yes
+    }
+    if = {
+        limit = {
+            state_region = {
+                s:STATE_TTX_ONON ?= this
+            }
+        }
+        STATE_TTX_ONON_state_name_assign = yes
     }
     if = {
         limit = {
@@ -1631,27 +1655,6 @@ STATE_WEST_JAVA_state_name_assign = {
     }
 }
 
-## Manchuria Region
-# Amur
-STATE_AMUR_state_name_assign = {
-    if = {
-        limit = {
-            owner = {
-                any_primary_culture = {
-                    has_discrimination_trait = language_east_slavic
-                }
-            }
-        }
-
-        set_state_name = STATE_AMUR_russian
-        set_hub_names = russian
-    }
-    else = {
-        reset_state_name = yes
-        reset_hub_names = yes
-    }
-}
-
 STATE_TTX_NAMGYEONG_state_name_assign = {
     if = {
         limit = {
@@ -1699,6 +1702,78 @@ STATE_TTX_GUANDONG_state_name_assign = {
         }
 
         set_state_name = STATE_TTX_GUANDONG_goryeo
+        reset_hub_names = yes
+    }
+    else = {
+        reset_state_name = yes
+        reset_hub_names = yes
+    }
+}
+
+STATE_TTX_CHAHAR_state_name_assign = {
+    if = {
+        limit = {
+            OR = {
+                owner = c:SKR
+                owner = c:NKR
+            }
+        }
+
+        set_state_name = STATE_TTX_CHAHAR_goryeo
+        reset_hub_names = yes
+    }
+    else = {
+        reset_state_name = yes
+        reset_hub_names = yes
+    }
+}
+
+STATE_TTX_WUCHUAN_state_name_assign = {
+    if = {
+        limit = {
+            OR = {
+                owner = c:SKR
+                owner = c:NKR
+            }
+        }
+
+        set_state_name = STATE_TTX_WUCHUAN_goryeo
+        reset_hub_names = yes
+    }
+    else = {
+        reset_state_name = yes
+        reset_hub_names = yes
+    }
+}
+
+STATE_TTX_URGA_state_name_assign = {
+    if = {
+        limit = {
+            OR = {
+                owner = c:SKR
+                owner = c:NKR
+            }
+        }
+
+        set_state_name = STATE_TTX_URGA_goryeo
+        reset_hub_names = yes
+    }
+    else = {
+        reset_state_name = yes
+        reset_hub_names = yes
+    }
+}
+
+STATE_TTX_ONON_state_name_assign = {
+    if = {
+        limit = {
+            OR = {
+                owner = c:SKR
+                owner = c:NKR
+            }
+        }
+
+        set_state_name = STATE_TTX_ONON_goryeo
         reset_hub_names = yes
     }
     else = {

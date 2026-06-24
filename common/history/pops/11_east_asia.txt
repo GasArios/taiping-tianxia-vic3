@@ -1,4 +1,4 @@
-POPS = {
+﻿POPS = {
 	s:STATE_DZUNGARIA = {
 		region_state:CHI = {
 			# Based off estimates by James Millward and Wang Xilong
@@ -260,33 +260,43 @@ POPS = {
 			}
 		}
 	}
-	# Renamed Monan
-	s:STATE_HINGGAN = {
+	s:STATE_TTX_CHAHAR = {
 		region_state:MGL = {
-			create_pop = {
-				culture = mongol
-				size = 1123002
-			}
-			create_pop = {
-				culture = manchu
-				size = 4412
-			}
-			create_pop = {
-				culture = han
-				size = 797003
-			}
-			create_pop = {
-				culture = han
-				religion = mahayana
-				size = 200000
-			}
-			create_pop = {
-				culture = han # hui
-				size = 11000
+			create_pop = { culture = mongol size = 520000 }
+			create_pop = { culture = manchu size = 1500 }
+			create_pop = { culture = han size = 120000 }
+			create_pop = { culture = han religion = mahayana size = 30000 }
+			create_pop = { culture = han # hui
+				size = 2000
 				religion = sunni
 			}
 		}
 	}
+	s:STATE_TTX_WUCHUAN = {
+		region_state:MGL = {
+			create_pop = { culture = mongol size = 280000 }
+			create_pop = { culture = manchu size = 1000 }
+			create_pop = { culture = han size = 180000 }
+			create_pop = { culture = han religion = mahayana size = 45000 }
+			create_pop = { culture = han # hui
+				size = 2000
+				religion = sunni
+			}
+		}
+	}
+	s:STATE_TTX_YUNZHONG = {
+		region_state:BEI = {
+			create_pop = { culture = mongol size = 100000 }
+			create_pop = { culture = manchu size = 1000 }
+			create_pop = { culture = han size = 320000 }
+			create_pop = { culture = han religion = mahayana size = 75000 }
+			create_pop = { culture = han # hui
+				size = 4000
+				religion = sunni
+			}
+		}
+	}
+
 	s:STATE_GUANGXI = {
 		region_state:JIN = {
 			create_pop = {
@@ -335,21 +345,71 @@ POPS = {
 		region_state:BEI = {
 			create_pop = {
 				culture = han # nanfaren
-				size = 11597600
+				size = 7000000
 			}
 			create_pop = {
 				culture = han # nanfaren
-				size = 3001021
+				size = 1800000
 				religion = mahayana
 			}
 			create_pop = {
 				culture = han # nanfaren
 				religion = sunni
-				size = 348400
+				size = 180000
 			}
 			create_pop = {
 				culture = manchu
-				size = 81994
+				size = 40000
+			}
+		}
+	}
+
+
+	s:STATE_JEHOL = {
+		region_state:BEI = {
+			create_pop = {
+				culture = han # nanfaren
+				size = 4597600
+			}
+			create_pop = {
+				culture = han # nanfaren
+				size = 1201021
+				religion = mahayana
+			}
+			create_pop = {
+				culture = han # nanfaren
+				religion = sunni
+				size = 168400
+			}
+			create_pop = {
+				culture = manchu
+				size = 41994
+			}
+		}
+	}
+	s:STATE_YOBUK = {
+		region_state:BEI = {
+			create_pop = {
+				culture = han
+				size = 177003
+			}
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 50000
+			}
+			create_pop = {
+				culture = mongol
+				size = 223002
+			}
+			create_pop = {
+				culture = manchu
+				size = 912
+			}
+			create_pop = {
+				culture = han # hui
+				religion = sunni
+				size = 3000
 			}
 		}
 	}
@@ -1175,15 +1235,15 @@ POPS = {
 		}
 	}
 	# Population of Outer Mongolia should be somewhat over 600,000, but I could not find data for a more granular distribution in regards to West vs East. Due to the existence of more banners in the East, I have assumed this also means a somewhat higher population.
-	s:STATE_ULIASTAI = {
+	s:STATE_TTX_KHOVD = {
 		region_state:MGL = {
 			create_pop = {
 				culture = mongol
-				size = 270000
+				size = 155000
 			}
 			create_pop = {
 				culture = han
-				size = 623
+				size = 423
 			}
 			create_pop = {
 				culture = kazak
@@ -1191,7 +1251,15 @@ POPS = {
 			}
 		}
 	}
-	s:STATE_URGA = {
+	s:STATE_TTX_GOBI = {
+		region_state:MGL = {
+			create_pop = {
+				culture = mongol
+				size = 20000
+			}
+		}
+	}
+	s:STATE_TTX_URGA = {
 		region_state:MGL = {
 			create_pop = {
 				culture = mongol
@@ -1200,6 +1268,18 @@ POPS = {
 			create_pop = {
 				culture = han
 				size = 996
+			}
+		}
+	}
+	s:STATE_TTX_ONON = {
+		region_state:MGL = {
+			create_pop = {
+				culture = mongol
+				size = 95000
+			}
+			create_pop = {
+				culture = han
+				size = 200
 			}
 		}
 	}

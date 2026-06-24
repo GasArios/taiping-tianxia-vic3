@@ -285,19 +285,51 @@ POPS = {
 			}
 		}
 	}
-	s:STATE_AMUR = { #DONE
+	s:STATE_TTX_SHILWI = { # TTX Amur split
 		region_state:NKR = {
 			create_pop = {
 				culture = siberian
-				size = 81123
+				size = 18000
 			}
 			create_pop = {
 				culture = manchu
-				size = 1040
+				size = 300
 			}
 			create_pop = {
 				culture = russian
-				size = 450
+				size = 120
+			}
+		}
+	}
+	s:STATE_TTX_SUKSIN = { # TTX Amur split
+		region_state:NKR = {
+			create_pop = {
+				culture = siberian
+				size = 46000
+			}
+			create_pop = {
+				culture = manchu
+				size = 500
+			}
+			create_pop = {
+				culture = russian
+				size = 200
+			}
+		}
+	}
+	s:STATE_TTX_BUKHAE = { # TTX Amur split
+		region_state:NKR = {
+			create_pop = {
+				culture = siberian
+				size = 17123
+			}
+			create_pop = {
+				culture = manchu
+				size = 240
+			}
+			create_pop = {
+				culture = russian
+				size = 130
 			}
 		}
 	}
